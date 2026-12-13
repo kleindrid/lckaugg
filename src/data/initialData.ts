@@ -641,7 +641,7 @@ export const CH4_JAEHYUK_GRASS_STORY: IgStoryItem = {
 export const CH4_SIWOO_LIBRARY_STORY: IgStoryItem = {
   id: 'ig-story-siwoo-ch4',
   accountId: 'siwoo',
-  imageUrl: resolveAssetUrl('/assets/aistudio/image_a2444541.png')!,
+  imageUrl: resolveAssetUrl('/assets/media/image_a2444541.png')!,
   caption: '',
   time: '3h',
 };
@@ -649,7 +649,7 @@ export const CH4_SIWOO_LIBRARY_STORY: IgStoryItem = {
 export const CH4_DOHYEON_CAT_STORY: IgStoryItem = {
   id: 'ig-story-dohyeon-ch4',
   accountId: 'dohyeon',
-  imageUrl: resolveAssetUrl('/assets/aistudio/image_a256f4e9.png')!,
+  imageUrl: resolveAssetUrl('/assets/media/image_a256f4e9.png')!,
   caption: '',
   time: '1h',
 };
