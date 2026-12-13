@@ -1,0 +1,99 @@
+# Voice Memos Script — Chapter 11 Shin Eunhee Precinct Questioning (11:44 AM)
+# Loaded by contentLoader.ts and opened automatically after Chapter 11 precinct narration.
+
+id: chapter11_eunhee_interrogation
+title: Central Precinct — Shin Eunhee Statement
+date: Sat, Oct 31 · 11:44
+
+---
+speaker: Audio File · Interrogation Log
+atSeconds: 0
+text: [AUDIO FILE — INTERROGATION LOG]
+Date/Time: Saturday, 11:44 AM
+Location: Central Precinct — Intake Interview Room
+Present: Inspector Kang, Shin Eunhee
+
+---
+speaker: Inspector Kang
+atSeconds: 3
+text: What is the exact reason for requesting to maintain the restraining order against Han Wangho, and what is making you feel unsafe now?
+
+---
+speaker: Shin Eunhee
+atSeconds: 10
+text: He keeps showing up around the house, trying to get close to Geumjae. I don't feel safe with someone acting like that without clear boundaries.
+
+---
+speaker: Inspector Kang
+atSeconds: 17
+text: Right. Except, before we deal strictly with the request for the order, we need to ask a few more questions about your past and your family's history.
+
+---
+speaker: Shin Eunhee
+atSeconds: 24
+text: My past has nothing to do with his behavior today.
+
+---
+speaker: Inspector Kang
+atSeconds: 29
+text: It actually does, especially when inconsistencies show up in official records. Let's talk in detail about Geumjae's adoption: how was the process done, at which shelter did it take place, and why does it only show up in late 2009?
+
+---
+speaker: Shin Eunhee
+atSeconds: 39
+text: It was a legal process, within the legal timeframe, and with all the documentation required at the time. The date is there because that's when the paperwork was finalized and he came to live with us.
+
+---
+speaker: Inspector Kang
+atSeconds: 47
+text: And what about your biological son? What actually happened during that incident at the beach in 2002?
+
+---
+speaker: Shin Eunhee
+atSeconds: 54
+text: We never found the body. But I'd rather believe he died than think he was kidnapped by someone evil.
+
+---
+speaker: Inspector Kang
+atSeconds: 61
+text: You know firsthand what it feels like to lose a child. Don't you feel any empathy or compassion for the pain Wangho is carrying?
+
+---
+speaker: Shin Eunhee
+atSeconds: 68
+text: I don't care about him. My husband and I took great care of Geumjae and gave him a good life. We don't need another traumatized boy messing with his head.
+
+---
+speaker: Inspector Kang
+atSeconds: 76
+text: Even if tests and the investigation prove that Geumjae really is Wangho's lost brother, will you still insist on maintaining this restraining order?
+
+---
+speaker: Shin Eunhee
+atSeconds: 83
+text: Yes. That changes absolutely nothing for me.
+
+---
+speaker: Inspector Kang
+atSeconds: 88
+text: The thing is, Geumjae is already an adult. Any restraining order filed by you applies strictly to you, not him. If the boy wants to see Wangho or talk to him, you have no legal ground to stop him.
+
+---
+speaker: Shin Eunhee
+atSeconds: 96
+text: What?! What do you mean it doesn't apply to him?!
+
+---
+speaker: Inspector Kang
+atSeconds: 101
+text: It's the law. The decision to keep in touch or not belongs exclusively to Geumjae now.
+
+---
+speaker: Shin Eunhee
+atSeconds: 107
+text: Then I don't need this piece of trash order for anything! If that's how it is, we're leaving this cursed town anyway. I won't stay another day in this disgusting place.
+
+---
+speaker: Inspector Kang
+atSeconds: 115
+text: Good luck.

@@ -1,0 +1,24 @@
+id: ch14-kang-thanking-mail
+type: inbox
+from: Inspector Kang Minhyeok · GGPD
+email: kang.minhyeok@ggpd.gov.kr
+subject: Thank You, Officer Lee Sanghyeok — Case Closure & Final Handover
+preview: Before you leave Gyeong-gwan tonight, I wanted to thank you properly on behalf of our entire unit for everything you did to bring this case to an end.
+time: 18:45
+unread: true
+body: Officer Lee Sanghyeok,
+
+Before you board back Seoul tonight, I wanted to send a proper thank-you on behalf of the Special Investigation Unit and everyone here at Central Precinct.
+
+Looking back over every report from the past week, none of this would have ended the way it did without you. From the moment you first reached out after losing the Chief Lieutenant, you noticed connections the rest of the precinct missed—including the missing Dorm 304 keys on Minhyung's case file, the hidden link to Cold Case #GG-0814, and the quiet pattern tying Park Jaehyuk and his grandmother back to 2008.
+
+Most officers sent undercover stop the moment command orders them to stand down. You stayed inside Dorm 304, looked after those students when they had nobody else left to trust, and walked into the northern woods before dawn knowing how thin the margin was. Because of you, Kim Hyukkyu made it home alive, Park Suhwan was finally returned to his family after eighteen years, and Park Jaehyuk will stand trial for every life he stole.
+
+The Chief Lieutenant—and the three officers we lost on that transport—would be deeply proud to have served alongside you. Your final field report and Seoul transfer clearance have both been signed off cleanly on my desk; there is nothing left keeping you tied down here.
+
+Thank you again, Sanghyeok. Take a long rest when you get back to the capital, and don't carry the weight of the people we couldn't reach in time. If Gyeong-gwan ever owes an officer a debt it can't repay, it's you.
+
+With deepest respect and gratitude,
+
+Inspector Kang Minhyeok
+Special Investigation Unit · Gyeong-gwan

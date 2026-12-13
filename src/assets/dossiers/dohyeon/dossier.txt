@@ -1,0 +1,35 @@
+id: dohyeon
+name: Park Dohyeon
+age: 26
+role: Party Host · Gyeong-gwan Hills
+residence: Gyeong-gwan Hills Villa
+attendedParty: true
+status: alive
+alibi: Remained inside the villa hosting over 80 guests; security staff stationed at front driveway gate.
+interrogationSummary: Dismissive of police authority; emphasized his family's influence and insisted the wooded slope behind his villa is outside his private fence line.
+detectiveNotes: Hosted the party despite police safety warnings. Precinct sources note unusual access near restricted records—verify his family's contacts.
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:30
+title: Property Perimeter Inspection
+text: Rear garden gate leading into the wooded slope was found unlatched by crime-scene unit despite private security at the main entrance.
+
+---
+chapter: 4
+time: Oct 25 · 08:30
+title: Camera & Possible Phone Passcode Handed Over (Destroyed)
+text: Came to the precinct on Oct 24 night to hand over Lee Minhyung's camera—which had stayed behind with him inside the house when Minhyung stepped out—along with other party recordings, and suggested what the passcode might be for Minhyung's locked phone recovered by police at the crime scene. All devices taken home by the Chief Lieutenant (including the camera and the still-locked phone) were smashed before dawn, leaving nobody with real access to the videos on Minhyung's phone.
+
+---
+chapter: 6
+trigger: ch6_morning_call
+time: Oct 26 · 08:15
+title: Precinct Incident & Unauthorized Access
+text: Stormed the precinct demanding investigative rights. Sanghyeok observed that Dohyeon has been using his father's police badge and credentials to probe local police patrols while acting on his own. Claimed another person died last night before any precinct report was filed.
+
+---
+if_dead: dohyeon
+time: Nov 1 · 07:30
+title: Found Deceased in the Woods
+text: Recovered from the wooded ridge after chasing the masked attacker out of Kyu's upper-floor window on Oct 31 night. Preliminary coroner findings indicate he died from severe blunt trauma after falling from height onto unstable terrain in the woods.

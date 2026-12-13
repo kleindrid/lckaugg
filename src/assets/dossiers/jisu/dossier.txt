@@ -1,0 +1,10 @@
+id: jisu
+name: Ahn Jisu
+age: 24
+role: Literature Senior · Party Guest
+residence: Seongnam-ro · Apt 204
+attendedParty: true
+status: alive
+alibi: Arrived at Dohyeon's villa around 22:25 with graduate peers and walked back down to Main Avenue at 00:55 to catch a cab; smart-lock audit logs her apartment entry at 01:14.
+interrogationSummary: Former high school upperclassman of several Old District guests. Stated she stayed near the dining bar all evening and noticed Dohyeon's hired guards never patrolled behind the pool terrace.
+detectiveNotes: Smart-lock audit (01:14) and cab fare timestamp corroborate alibi.

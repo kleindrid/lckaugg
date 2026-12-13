@@ -1,0 +1,137 @@
+# Wangho — Instagram Posts
+# Edit Caption (or Description), Likes, and Comments below. Separate posts with ---
+# Comment format: accountId | Author Name | ig_handle | time | Comment text
+
+Chapter: 13
+Location: Gyeong-gwan
+Time: 10m
+Likes: 2140
+Saved: false
+Images: /assets/media/image_9e61e0a6.png, /assets/media/image_e8a1fb4c.png, /assets/media/image_a52e4afa.png, /assets/media/image_8737a648.png
+Palette: #64748b, #94a3b8, #e2e8f0
+Caption: You were my best friend, and for a long time, you were my love. Today dawned clear and quiet, in a way I hadn't known in days; when I looked up at the bright morning sky, I felt something different. I felt that you were okay, in spite of everything. It's hard to accept that the world is going to keep turning or that life is going to keep happening—it doesn't feel fair, or even survivable.
+
+I miss you in the little details. None of it fades away, and it doesn't need to. Even though we grew apart over time, the memories we built together remain a permanent part of who I am. I deeply regret not having been more present this past year, and I'm sorry for letting my own personal struggles affect you. I want to believe that all the pain or anxiety you had is long gone, and that whatever peace you found is real and lasting.
+
+I'll carry on from here, taking what was good with me, holding onto the friend you were and the love that existed between us with affection. Thank you for everything we were. Rest in peace. 🤍
+Comments:
+wooje | Wooje | wooje.days | 7m | always right here with you hyung. 🤍
+jihoon | Jihoon | jihoonjjjj | 4m | rest in peace, dohyeon.
+minseok | Minseok | rminseokk | 2m | sending you all the strength today, hyung. 🤍
+hyunjun | Hyunjoon | hyunjoon.c00 | 2m | he really cared about you, wangho hyung. i'm so sorry. please let us be there for you.
+siwoo | Siwoo | siwoo.afterhours | 1m | still can't believe he's gone. rest easy, dohyeon.
+geumjae | Geumjae | sgeumjaenew | 1m | stay close to wooje today, hyung. we're all praying for you.
+suhwan | Suhwan | suhwan.p | 1m | he'll always be remembered, hyung. take care of yourself.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: Gyeong-gwan
+Time: 7 DAYS AGO
+Likes: 1245
+Saved: false
+Image: /assets/media/image_b2ea0840.png
+Palette: #1e293b, #475569, #cbd5e1
+Caption: rare quiet afternoon
+Comments:
+dohyeon | Dohyeon | dohyeon.vip | 7d | saving that look for the camera now?
+wangho | Wangho | wangho.han | 7d | didn't realize you were keeping track.
+jihoon | Jihoon | jihoonjjjj | 6d | suspiciously calm for once
+hyunjun | Hyunjoon | hyunjoon.c00 | 6d | honestly thought this was a movie still at first
+wooje | Wooje | wooje.days | 6d | why does hyung always look this photogenic without trying
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: Gyeong-gwan
+Time: 14 DAYS AGO
+Likes: 980
+Saved: false
+Image: /assets/media/image_7d3e1318.png
+Palette: #27272a, #3f3f46, #d4d4d8
+Caption: too cold to walk back without a jacket now
+Comments:
+dohyeon | Dohyeon | dohyeon.vip | 14d | then stop refusing rides when it's past midnight
+wangho | Wangho | wangho.han | 14d | funny, you didn't seem to mind dropping me off last time
+wooje | Wooje | wooje.days | 13d | wait hyung let me borrow that jacket someday
+geumjae | Geumjae | sgeumjaenew | 13d | literally grabbed my hoodie before leaving the dorm today
+minseok | Minseok | rminseokk | 13d | text us next time!! dohyeon hyung is basically your personal chauffeur anyway
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: The Bund, Shanghai
+Time: 34 DAYS AGO
+Likes: 1580
+Saved: false
+Image: /assets/media/image_f6899e96.png
+Tagged: dohyeon | @dohyeon.vip
+Palette: #09090b, #1e1b4b, #a855f7
+Caption: still thinking about that midnight walk by the river @dohyeon.vip
+Comments:
+dohyeon | Dohyeon | dohyeon.vip | 34d | you only caught this angle because I stood still long enough
+wangho | Wangho | wangho.han | 34d | and yet you stayed out there two hours with me anyway
+siwoo | Siwoo | siwoo.afterhours | 33d | wait you two went to Shanghai without saying anything??
+wooje | Wooje | wooje.days | 33d | and you didn't bring me back snacks either?!
+jihoon | Jihoon | jihoonjjjj | 32d | peak travel dump honestly
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: Gyeong-gwan Campus Path
+Time: 200 DAYS AGO
+Likes: 845
+Saved: false
+Image: /assets/media/wanghopost1_5ebab974.jpg
+Palette: #4338ca, #1e1b4b, #64748b
+Caption: 
+Comments:
+wooje | Wooje | wooje.days | 200d | Wait up next time hyung.
+jihoon | Jihoon | jihoonjjjj | 200d | as usual.
+hyunjun | Hyunjoon | hyunjoon.c00 | 200d | Let's grab dinner after class tonight hyung.
+dohyeon | Dohyeon | dohyeon.vip | 199d | Wait for me by the main gate after 4.
+minseok | Minseok | rminseokk | 199d | Spring fits already!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: Campus 
+Time: 42 DAYS AGO
+Likes: 1120
+Saved: false
+Image: /assets/media/wanghopost2_b6adb0d0.jpg
+Palette: #1e293b, #334155, #64748b
+Caption: webcam pic
+Comments:
+dohyeon | Dohyeon | dohyeon.vip | 42d | Text meeee aaaargg
+wangho | Wangho | wangho.han | 42d | check your phone then lol
+jihoon | Jihoon | jihoonjjjj | 42d | hey I didnt like this picture
+wooje | Wooje | wooje.days | 41d | Best hyung on campus.
+minseok | Minseok | rminseokk | 41d | why do all of you actually look good on a crusty laptop cam 😭
+kwanghee | Kwanghee | kwanghee.k | 41d | accidental album cover of the year
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: Gyeong-gwan
+Time: 20 DAYS AGO
+Likes: 790
+Saved: false
+Image: /assets/media/wanghopost4_7aafdbb8.jpg
+Palette: #0f172a, #1e293b, #64748b
+Caption: 
+Comments:
+hyunjun | Hyunjoon | hyunjoon.c00 | 20d | wooow
+dohyeon | Dohyeon | dohyeon.vip | 19d | I already saw it you can delete.
+wangho | Wangho | wangho.han | 19d | keeping it up just to annoy you
+wooje | Wooje | wooje.days | 19d | do NOT delete!!
+minhyung | Lee Minhyung | minhyung.lee | 19d | lighting is actually insane here
+---
+Chapter: 4, 5, 6
+Location: Gyeong-gwan Old District
+Time: 2 DAYS AGO
+Likes: 684
+Saved: false
+Image: /assets/media/wanghopost8_20309af7.jpg
+Palette: #1e293b, #334155, #475569
+Caption: Lately, it’s been hard to shake the weight in my chest. Some days the loneliness just sits on you, heavy and hollow, no matter how hard you try to keep moving forward. But it’s more than just the silence getting to me this week. The same shadow that took everything from me years ago is creeping around again, stirring up old nightmares I thought were buried. I want to believe everything will be ok, anyway, stay safe.
+Comments:
+wooje | Wooje | wooje.days | 2d | Hyung, answer my texts please.
+jihoon | Jihoon | jihoonjjjj | 2d | Let me know when you get home tonight.
+hyunjun | Hyunjoon | hyunjoon.c00 | 2d | Call me if you need someone to walk back with you.
+minseok | Minseok | rminseokk | 2d | don't stay up alone tonight hyung, call any of us
+suhwan | Suhwan | suhwan.p | 1d | please stay safe out there wangho hyung

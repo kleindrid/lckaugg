@@ -1,0 +1,305 @@
+# Chapter 13 — The Clearing: The Grandmother & The Fire (02:08)
+
+id: narration-ch13-woods-backstory
+chapter: 13
+title: The Clearing — The Grandmother & The Fire
+location: Campus Woods · Moonlit Clearing
+dateTime: Mon, Nov 2 · 02:08
+summary: Jaehyuk breaks down confessing how his grandmother's obsession, forced antidepressants, nightmares, and the diary drove him to steal the station keys from Dohyeon, set fire to the band's garage, and silence the woman who saw him—while Wangho realizes Suhwan is truly his lost brother Yunho.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "My grandmother... she used to cry all the time. Constantly."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "She kept repeating the same thing over and over... like a mantra."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "She said the people who hurt my mother were out there, living freely, mocking us."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "She told me that one day we would go back and get our revenge... and she asked if I’d be big and strong enough to help her."
+
+---
+kind: narration
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: He wipes his eyes with the back of his sleeve, unable to look Suhwan in the eye.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/She_tried_to_take_her_own_life.._1c514ab3.
+text: "When I grew up, things only got worse. She tried to take her own life..."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/She_tried_to_take_her_own_life.._1c514ab3.
+text: "She told me to take care of Suhwan because she couldn't stand living while those people had happy families..."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/She_tried_to_take_her_own_life.._1c514ab3.
+text: "...while we were trapped in that bottomless pit."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_isolated_myself_completely._I_didn_t_talk_to_anyone_at_school_55f9653e.png
+text: "She took antidepressants, and she forced me to take them too. I isolated myself completely."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_isolated_myself_completely._I_didn_t_talk_to_anyone_at_school_55f9653e.png
+text: "I didn't talk to anyone at school. I was terrified people would hurt me, so I stayed locked at home with her."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_isolated_myself_completely._I_didn_t_talk_to_anyone_at_school_55f9653e.png
+text: "She said it wasn't right for us to enjoy life when we had unresolved spiritual debts."
+
+---
+kind: narration
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: Jaehyuk chokes back a sob.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: "I heard it so many times... it messed with my head. I couldn't sleep. And when I did, I had nightmares..."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: "...about a ritual where the people I loved were burned alive. Then the voices started. I buried myself in pills."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: "I thought... I thought it was my mother’s voice, telling me she would never rest until I got revenge."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "And when I read the diary... the things written in there made me feel absolute disgust for human existence."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "I didn't want to live in this world anymore. I wanted to die just to stop thinking about it."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "I started studying hard, I got to college, graduated, but I still couldnt shake that feeling off. Every class about the human body, I would just focus on the blood, the wounds, the causes and consequences."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "Then... I decided I was ready. I told my grandmother we were going back."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_band_was_popular_if_I_hit_them_first__it_would_spread_panic__and_everyone_would_know_the_Rabbit_was_back._adb6166c.png
+text: "I was just graduated and got a intership at the hospital, there, I could know people more deeply and have acess to differents things."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_band_was_popular_if_I_hit_them_first__it_would_spread_panic__and_everyone_would_know_the_Rabbit_was_back._adb6166c.png
+text: "Exactly eight monts passed, but I couldn't take it anymore. I wanted to start that very night."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_band_was_popular_if_I_hit_them_first__it_would_spread_panic__and_everyone_would_know_the_Rabbit_was_back._adb6166c.png
+text: "The band was popular—if I got them first, it would spread panic, and everyone would know the Rabbit was back."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_got_close_to_Dohyeon_because_he_had_access_to_the_station_keys._He_trusted_me_too_much._At_a_party_at_his_place__I_stole_the_keys._The_next_night__I_sneaked_in_and_stole_the_costume._Nobody_saw_me._That_was_th_91aef253.png
+text: "I got close to Dohyeon because he had access to the station keys. He trusted me too much."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_got_close_to_Dohyeon_because_he_had_access_to_the_station_keys._He_trusted_me_too_much._At_a_party_at_his_place__I_stole_the_keys._The_next_night__I_sneaked_in_and_stole_the_costume._Nobody_saw_me._That_was_th_91aef253.png
+text: "At a party at his place, I stole the keys. The next night, I sneaked in and stole the costume. Nobody saw me."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_got_close_to_Dohyeon_because_he_had_access_to_the_station_keys._He_trusted_me_too_much._At_a_party_at_his_place__I_stole_the_keys._The_next_night__I_sneaked_in_and_stole_the_costume._Nobody_saw_me._That_was_th_91aef253.png
+text: "That was the moment I realized how weak the security was... and I felt like I could do anything."
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "Didn't that just make you feel worse?"
+
+---
+kind: narration
+text: Mingyu asks, his voice tight.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "You'd think so."
+
+---
+kind: narration
+text: Jaehyuk whispers bitterly, tears blurring his vision.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "But after I left the band's garage... the voices finally stopped. For the first time in my life, I actually felt at peace."
+
+---
+kind: narration
+text: He takes a ragged breath.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Except_for_that_woman_in_the_car._She_wasn_t_supposed_to_be_there._But_she_saw_me_leaving_the_garage._Three_weeks_later_03239a60.png
+text: "Except for that woman in the car. She wasn't supposed to be there. But she saw me leaving the garage."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Except_for_that_woman_in_the_car._She_wasn_t_supposed_to_be_there._But_she_saw_me_leaving_the_garage._Three_weeks_later_03239a60.png
+text: "Three weeks later, she called my grandmother and told her. When I got home, my grandmother was furious—she screamed at me, called me weak..."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Except_for_that_woman_in_the_car._She_wasn_t_supposed_to_be_there._But_she_saw_me_leaving_the_garage._Three_weeks_later_03239a60.png
+text: "...said I couldn't handle it and that I should just give up. So... I went out and got rid of her. Before she could go to the police."
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Oh god... it was you the whole time. You lied about everything..."
+
+---
+kind: narration
+text: Suhwan murmurs, horror washing over him.
+
+---
+kind: narration
+text: Wangho’s jaw tightens, looking between Jaehyuk and Suhwan.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "So you went after people because of a story your grandmother fed you? You hurt innocent people—you took my brother—"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I took care of him!"
+
+---
+kind: narration
+text: Jaehyuk screams, his voice echoing off the trees before breaking into a desperate sob.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "He's my brother too! Do you understand that?! Even if blood says otherwise, I raised him!"
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "I'm sorry for mugging you that day."
+
+---
+kind: narration
+text: Suhwan says softly to Wangho. 
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "I needed money... I know it wasn't right, but..."
+
+---
+kind: narration
+text: Wangho stares at Suhwan, realizing.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Oh god... you really are Yunho. What did they do to you? Your eyes, your face... How did I never see it?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I realized the test was false. But I couldn't prove Suhwan was your brother until we found Eunhee's son. That's when the pieces connected."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I just wanted to protect you…"
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Why, hyung? Why didn't you tell me? Look at what you've become!!"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I was terrified she would ruin your childhood too! I made her promise she would never tell you anything!"
+
+---
+kind: narration
+text: Jaehyuk cries out, reaching toward Suhwan before pulling his hand back in shame.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "So it could all end like this?! Look at you!"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "She used you. She planted that hatred in you to do what she was too weak to do herself."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "She's the real mother of the killer. But neither of you belongs to that family."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I DO! What makes me any different from them?! That doesn't erase what I did! I made my own choices!"
+
+---
+kind: narration
+text: Jaehyuk snaps, though his voice breaks. He bows his head, trembling as he continues his confession.

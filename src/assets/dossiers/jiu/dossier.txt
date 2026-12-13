@@ -1,0 +1,10 @@
+id: jiu
+name: Jeon Jiu
+age: 28
+role: Arts Senior · Party Guest
+residence: Gyeong-gwan Old District
+attendedParty: false
+status: alive
+alibi: Remained at her Old District residence after closing the municipal gallery exhibition hall at 20:00; alarm disarm logs and neighbor sightings confirm she stayed home.
+interrogationSummary: Supervised studio showcases where Fine Arts and Media students occasionally overlapped with Dohyeon's crowd. Had no contact with any attendees on Friday night.
+detectiveNotes: Verified gallery alarm log and residential alibi.

@@ -1,0 +1,144 @@
+# Voice Memos Script — Chapter 10 Night Precinct Interrogation (03:42 AM)
+# Loaded by contentLoader.ts for the opening of Chapter 10.
+
+id: chapter10_interrogation
+title: Central Precinct — Interview Room 02
+date: Fri, Oct 30 · 03:42
+
+---
+speaker: Audio File · Interrogation Log
+atSeconds: 0
+text: [AUDIO FILE — INTERROGATION LOG]
+Date/Time: Friday, 03:42 AM
+Location: Central Precinct — Interview Room 02
+Present: Inspector Kang, Investigative Agent, Choi Hyunjoon, Lee Sanghyeok, Park Jinseong
+
+---
+speaker: Hyunjoon
+atSeconds: 3
+text: Please, you have to let me go. I want to leave this city. I don't want to die inside that dorm! (screaming)
+
+---
+speaker: Inspector Kang
+atSeconds: 9
+text: Security cameras have already been installed inside the dormitory. And we'll have officers stationed outside all day.
+
+---
+speaker: Hyunjoon
+atSeconds: 15
+text: I don't know if I can trust that system! Moon didn't have any protection at all after giving his statement!
+
+---
+speaker: Inspector Kang
+atSeconds: 21
+text: But the situation is different now. Including the fact that in his statement, he accused Sanghyeok of being the killer.
+
+---
+speaker: Sanghyeok
+atSeconds: 27
+text: He was losing his mind.
+
+---
+speaker: Hyunjoon
+atSeconds: 30
+text: Sanghyeok! I don't even know anymore. Everything he said that night makes sense. You always disappear and someone dies!
+
+---
+speaker: Sanghyeok
+atSeconds: 37
+text: Hyunjoon… You're just as suspicious as I am.
+
+---
+speaker: Hyunjoon
+atSeconds: 41
+text: Oh, yeah?! I'm not hiding a box inside my room…
+
+---
+speaker: Investigative Agent
+atSeconds: 45
+text: ENOUGH! (sharp slam on the table) I'm the one who gets to yell in here. The officer assigned to investigate this supposed box is already on his way.
+
+---
+speaker: Audio Cue
+atSeconds: 53
+text: (tense silence)
+
+---
+speaker: Jinseong
+atSeconds: 57
+text: Well, I'm the cleanest one here. I went to university, I don't have a problem with anyone, so I guess I can go now, right?
+
+---
+speaker: Investigative Agent
+atSeconds: 64
+text: You can stay right where you are.
+
+---
+speaker: Jinseong
+atSeconds: 68
+text: Ah, but the ones who skipped university yesterday were those two. (muffled laugh)
+
+---
+speaker: Hyunjoon
+atSeconds: 74
+text: STOP! Stop saying I didn't go! (scream, voice breaking) I DID go to university yesterday! I stayed inside the lab!
+
+---
+speaker: Jinseong
+atSeconds: 82
+text: Well... I stopped by there and didn't see you.
+
+---
+speaker: Hyunjoon
+atSeconds: 87
+text: Stop talking about me like that! I'm being serious! I was in the lab yesterday, I was interning until late!
+
+---
+speaker: Audio Cue
+atSeconds: 95
+text: (silence for several long seconds)
+
+---
+speaker: Sanghyeok
+atSeconds: 101
+text: Hyunjoon, do you know what I found out? That you lie. 
+
+---
+speaker: Hyunjoon
+atSeconds: 106
+text: What…? (crying) You're all pinning things on me… I'm telling the truth… I was at my internship yesterday…
+
+---
+speaker: Audio Cue
+atSeconds: 113
+text: (door opening with a metallic click)
+
+---
+speaker: Police Officer
+atSeconds: 117
+text: Inspector.
+
+---
+speaker: Inspector Kang
+atSeconds: 120
+text: So, what was inside the box?
+
+---
+speaker: Police Officer
+atSeconds: 123
+text: I searched the entire dorm, checked every single room. There was no box at all.
+
+---
+speaker: Hyunjoon
+atSeconds: 129
+text: What…? (gasp of shock)
+
+---
+speaker: Sanghyeok
+atSeconds: 133
+text: See? 
+
+---
+speaker: Audio Cue
+atSeconds: 137
+text: (cuts out.)

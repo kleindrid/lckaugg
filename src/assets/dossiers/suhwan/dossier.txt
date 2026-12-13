@@ -1,0 +1,27 @@
+id: suhwan
+name: Suhwan
+age: 20
+role: Computer Science Freshman · Party Guest
+residence: Seongnam Residential Block
+attendedParty: true
+status: alive
+alibi: Went to Dohyeon's party with Jihoon's circle briefly, then walked home before 01:30.
+interrogationSummary: Polite and concise. Confirmed his brother was at home before him.
+detectiveNotes: Lives with Jaehyuk (Older brother) and Kang Minju (Grandmother). Family links back to Seoul.
+
+---
+chapter: 11
+trigger: ch11_spy_wooje_suhwan
+time: Oct 31 · 11:07
+title: Transport Ambushed — Suhwan Missing
+text: After being arrested outside his home on Friday evening for alleged street muggings, Suhwan's two-cruiser police transport was ambushed—leaving all three officers dead (one in the front cruiser with Suhwan and two others in the back cruiser a few meters behind) and Suhwan missing. Police suspect Suhwan killed the three officers and fled, though Minseok noted Suhwan was handcuffed in the back.
+
+---
+chapter: 11
+trigger: ch11_suhwan_birth_cert
+time: Oct 31 · 11:09
+title: Archived X Post — Late Birth Registration
+text: Sanghyeok uncovered an archived X post from 330 days earlier in which Suhwan wrote that he was registered much later because his grandmother supposedly lost his birth certificate—a stark parallel to the 2008 late-registration pattern flagged in Geumjae's file.
+
+
+

@@ -1,0 +1,54 @@
+id: jinseong
+name: Park Jinseong
+age: 28
+role: Media & Film Senior · Party Guest
+residence: Dorm 303
+attendedParty: true
+status: alive
+alibi: Attended Dohyeon's villa party as a friend of Kwanghee, Siwoo, and Dohyeon. In his formal statement, Jinseong insisted he stayed inside the main living room for the entire party before walking back to Dorm 303—however, videos submitted by other guests show repeated pans of the living room with Jinseong nowhere in frame.
+interrogationSummary: Brought in during the AllStar band arson-homicide investigation after officers flagged a pattern of X activity showing an intense fixation on AllStar—repeatedly complaining about their excessive rehearsal noise and posting that he hated the band so much he would set them on fire if he could. Jinseong openly confessed he tweeted it, adding flatly that if he were actually going to burn or kill someone, he sure wouldn't put on a bunny suit to do it. Maintained the same blunt, unbothered demeanor when questioned about Dohyeon's party and insisted he never left the living room.
+detectiveNotes: 28-year-old university student living right next door to Lee Sanghyeok in Dorm 303. Other students describe him as strange and aloof, though not a bad person. Very close to Kwanghee, Dohyeon, and especially Son Siwoo—the two are constantly seen together around campus. His X timeline reflects an outspoken obsession with hating the AllStar band's noise. Flagged discrepancy: his claim of staying in the living room all night is directly contradicted by guest videos showing the room empty of him for long stretches. Also flagged: a prior campus feud with Lee Minhyung reported by a Media & Lab colleague (see Jang Haeun's file). Archive cross-checks link his extended family to 2008 victims Park Daehyun (42) and Park Jiyeon (39)—his paternal uncle and aunt (not his parents).
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:50
+title: 2008 Family Link — Park Daehyun & Park Jiyeon (Uncle & Aunt)
+text: Gyeong-gwan 2008 case files identify Park Daehyun (killed May 7, 2008) as Park Jinseong's paternal uncle and Park Jiyeon (killed May 14, 2008) as his aunt by marriage. The 2008 housemaid worked live-in domestic shifts at their home in 2007–2008 and carried on a secret affair with Uncle Daehyun. When Aunt Jiyeon discovered the affair, violent fights erupted—Jiyeon publicly humiliated the maid and threw her out without pay while Daehyun cut her off to protect the family name. Jinseong frequently stayed at their house as a child before both relatives were killed a week apart.
+
+---
+if_dead: minhyung
+time: Oct 24 · 21:55
+title: Party Video Discrepancy — Missing from Living Room
+text: Cross-checking his statement against short phone videos submitted by other party guests (including Baek Chaewon's clips and wide shots of the main speakers) revealed that despite Jinseong swearing he remained in the living room throughout the entire night, he does not appear in a single clip recorded between 23:20 and 00:45. Investigators have not yet placed where he actually moved during that window.
+
+---
+if_dead: minhyung
+time: Oct 24 · 22:25
+title: Media & Lab Feud with Lee Minhyung
+text: Film Lab assistant Jang Haeun flagged a bitter falling-out between Park Jinseong and Lee Minhyung after a group media project went sideways earlier in the year. What began as a petty argument escalated until the two stopped speaking completely—followed by a plagiarism accusation filed over a separate assignment.
+
+---
+chapter: 4
+trigger: ch4_hyunjun_clue
+time: Oct 25 · 09:05
+title: Dorm 303 Neighbor & Siwoo Sighting
+text: Cross-checks confirm Park Jinseong and Son Siwoo are nearly inseparable around off-campus spots and Dorm 303's alley. Despite sharing a hallway wall with Dorm 304, Jinseong rarely interacts with Hyunjoon or Moon and keeps his headphones on around the dorm.
+
+---
+chapter: 7
+trigger: ch7_minseok_statement
+time: Oct 27 · 10:20
+title: Reaction to Kwanghee's Disappearance
+text: Campus witnesses spotted Jinseong sitting alone on the steps outside Dorm 303 for hours after word spread that Kwanghee was missing. Declined to speak to reporters, though he checked in repeatedly with Siwoo.
+
+---
+chapter: 8
+time: Oct 28 · 13:10
+title: Dorm 303 Adjacent Hallway Check
+text: Following Moon Hyeonjun's precinct report about seeing the Bunny Killer through the window trying to get into Dorm 304, patrol logs note Park Jinseong was inside Dorm 303 wearing headphones and saw no one near the side entrance.
+
+---
+if_dead: jinseong
+time: Nov 1 · 07:30
+title: Found Deceased in the Woods
+text: Discovered dead inside the woods on the morning of November 1st after the chaos of October 31st. Preliminary examination attributes his death to a fatal wound—contrasting sharply with Park Dohyeon's fall-induced blunt trauma and leading investigators to doubt the killer is acting alone.

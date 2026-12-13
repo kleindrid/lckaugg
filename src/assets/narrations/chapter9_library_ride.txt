@@ -1,0 +1,194 @@
+# Chapter 9 — Technology Center Library & Ride Home (Minseok's Unlocked Phone)
+
+id: narration-ch9-library-ride
+chapter: 9
+title: Technology Center — The Unlocked Phone
+location: GGU Library & Minseok's Neighborhood
+dateTime: Thu, Oct 29 · 12:00
+summary: At noon, Sanghyeok brings Minhyung's bag to the university library, glimpses Jaehyuk hurrying away from a terminal displaying a medical article, and drives Minseok home—only for Minseok to rush into a corner minimarket and leave his unlocked phone on the passenger seat.
+image: /assets/media/tecnologycenter_42bb148d.jpg
+
+---
+kind: narration
+text: The car engine shut off, yet Sanghyeok's mind was still racing. He parked in the university courtyard, adjusting his coat before stepping out into the cold afternoon air. His objective was simple: hand over the bag with Minhyung's belongings that had been left behind at Dorm 304.
+
+---
+kind: narration
+text: Crossing through the heavy doors of the central library, the shift in temperature hit immediately. The silence of the building was broken only by the distant rustle of turning pages.
+
+---
+kind: narration
+text: He didn't just look for Minseok; his eyes swept the room. Passing the archives section and the open research terminals, something caught his attention.
+
+---
+kind: narration
+text: A male figure moved hurriedly away from the back of the aisle, turning the corner with brisk steps. Sanghyeok recognized the face immediately—Siwoo.
+
+---
+kind: narration
+text: Sanghyeok approached slowly, keeping the neutral posture of an ordinary student. On the terminal where he had been sitting seconds earlier, the computer screen was still lit. It was a chemical article; nothing out of the ordinary at a glance.
+
+---
+kind: narration
+text: Before Sanghyeok could look back toward him again, a familiar voice called out louder than a library really warranted.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Ah... hey, hyung. Everything okay?”
+
+---
+kind: narration
+text: Sanghyeok turned slowly, composing his expression. Ryu Minseok stood there between two bookshelves with a shoulder bag slung over him and visibly exhausted eyes.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Hey, Minseok. I brought Minhyung's things that were left at the dorm. They're in the car.”
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Thank you...”
+
+---
+kind: narration
+text: The two walked out to the parking lot in silence. Sanghyeok popped the trunk and handed over the bag of personal belongings. Minseok hugged the luggage against his chest, stealing a glance toward the passenger seat.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Do you have class this afternoon? Could you maybe give me a ride home?”
+
+---
+kind: narration
+text: Sanghyeok raised an eyebrow, taking his time before answering.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Uh... yeah, I can give you a ride...”
+
+---
+kind: dialogue
+speaker: Minseok
+text: “It's just... it's really too much to carry all on my own. Kyu doesn't give me rides anymore because of his hospital shifts. And, well... as you know, Kwanghee died.”
+
+---
+kind: narration
+text: The casual mention of Kwanghee's name dropped between them like a stone. The almost icy matter-of-factness in Minseok's voice set off Sanghyeok's internal alarm.
+
+---
+kind: narration
+text: Sanghyeok unlocked the driver's door and stepped inside before answering.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “You seem pretty calm about all of this.”
+
+---
+kind: narration
+text: Minseok walked around the car, set the bag on the back seat, and climbed into the passenger side, shutting the door before replying.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “What do you mean by that?”
+
+---
+kind: narration
+text: Sanghyeok shifted smoothly into drive and pulled slowly out of the parking lot.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Nothing. I just wanted to see how you're holding up with everything. A lot has happened in just a few days. If I were in your shoes, I think I'd be completely losing my mind.”
+
+---
+kind: narration
+text: Minseok rested his head against the window glass, watching the campus buildings fall behind them.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “I think I'm just dissociated. It feels like I'm not really living through this. I don't really know what to think... I'm just running on autopilot.”
+
+---
+kind: narration
+text: Sanghyeok kept his eyes fixed on the road ahead, yet tossed out a direct question, testing the limits of the boy beside him:
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “And how do you trust me enough to accept a ride like this? We barely even know each other.”
+
+---
+kind: narration
+text: Minseok turned his face toward him. His expression was unreadable, completely devoid of any flinch.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “I'm the only person alive who came face to face with the Bunny Killer. I know it isn't you.”
+
+---
+kind: narration
+text: Sanghyeok eased off the gas at the intersection, pressing further.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Why are you so certain it's not me?”
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Because I just am.”
+
+---
+kind: narration
+text: Minseok kept his gaze locked onto him without blinking.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Just like I'm certain Kwanghee is dead, even though the police can't find his body.”
+
+---
+kind: narration
+text: A thick, heavy silence settled inside the car cabin. Sanghyeok didn't push further. He simply gave a faint nod and focused on driving.
+
+---
+kind: narration
+text: As they neared the neighborhood where Minseok lived with Jihoon and Kyu, the boy pointed toward a lit storefront on the corner.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Can you pull over at that quick minimarket over there? I need to grab something before heading inside.”
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Sure.”
+
+---
+kind: narration
+text: Sanghyeok pulled up to the curb; Minseok unbuckled his seatbelt, pushed the door open, and hurried out—leaving his phone forgotten on the passenger seat.
+
+---
+kind: narration
+text: The car door clicked shut and Sanghyeok was left alone. He looked out toward the bright storefront of the minimarket, then lowered his eyes to the seat beside him. Minseok's phone screen glowed in the dim cabin—completely unlocked.
+
+---
+kind: narration
+text: What is going through this kid's head?, Sanghyeok thought, his detective instincts weighing the opportunity.
+
+---
+kind: narration
+text: That phone sitting out in the open was a direct bridge into the daily routine inside that house. Minseok shared a roof with Kyu and Jihoon. On Kyu, Sanghyeok already had several pieces. But on Jihoon—the kid caught on McDonald's surveillance during the exact window the crime took place—Sanghyeok knew practically nothing.
+
+---
+kind: narration
+text: Reaching out slowly, Sanghyeok picked up the phone and rolled up the car windows.

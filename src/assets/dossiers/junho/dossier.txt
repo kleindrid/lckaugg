@@ -1,0 +1,10 @@
+id: junho
+name: Kang Junho
+age: 26
+role: Sound Studio Engineer · Party Guest
+residence: Gyeong-gwan Old District
+attendedParty: true
+status: alive
+alibi: Wrapped an evening mixing session at 22:35, dropped by Dohyeon's villa from 23:00 until 01:10, and returned home to Old District at 01:27; studio log and dashcam footage match.
+interrogationSummary: Checked out the speaker setup on Dohyeon's terrace at Kwanghee's request. Recalled the outdoor floodlights cutting out around 01:05 right before he walked out to his car in the front driveway.
+detectiveNotes: Studio client testimony, vehicle dashcam, and residential parking gate log verify alibi. Note alignment on 01:05 floodlight outage.

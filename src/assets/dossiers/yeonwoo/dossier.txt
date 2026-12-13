@@ -1,0 +1,10 @@
+id: yeonwoo
+name: Shin Yeonwoo
+age: 22
+role: Fine Arts Junior · Party Guest
+residence: Dorm 500 · East Courtyard
+attendedParty: true
+status: alive
+alibi: Arrived at 22:40 and departed at 01:10 with two Dorm 500 hallmates; campus gate log places her cab inside university grounds at 01:26.
+interrogationSummary: Said the villa hallway grew unusually quiet around 00:30 when guests moved downstairs toward the pool speakers, leaving the upper landing empty.
+detectiveNotes: Campus gate CCTV corroborates return time.

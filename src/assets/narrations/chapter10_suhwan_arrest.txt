@@ -1,0 +1,39 @@
+# Chapter 10 — Evening Street. (18:22)
+
+id: narration-ch10-suhwan-arrest
+chapter: 10
+title: Evening Streets 
+location: Gyeong-gwan Residential Street
+dateTime: Fri, Oct 30 · 18:22
+summary: Sanghyeok walked through the city streets that late afternoon. On the way back to his own place, he passed by Suhwan's residence.
+image: /assets/media/Chapter10eveningStreets_88bdc7e2.jpg
+
+---
+kind: narration
+text: The chill evening air hit Sanghyeok as soon as he stepped outside, carrying the damp smell of concrete after dusk. He zipped up his jacket and started walking toward the places he knew Wangho liked to go.
+
+---
+kind: narration
+text: It was a little inefficient to look for him that way, but he couldn't just sit still if Wangho truly was missing. Sanghyeok went over to his house, but there was nothing there either.
+
+---
+kind: narration
+text: Taking a shortcut through the narrow residential lane toward the next block, Sanghyeok froze halfway down the sidewalk as red and blue strobes cut across the wet asphalt ahead.
+
+---
+kind: narration
+text: Parked right in front of Suhwan's house, a lead police cruiser sat idling with its rear door swung open, bathing the porch gate in harsh flashing light.
+
+---
+kind: narration
+text: Sanghyeok stopped short and stepped quietly into the shadow of the brick wall, keeping his distance so no one on the street would notice him watching.
+
+---
+kind: narration
+text: Near the gate, Suhwan's elderly grandmother clung to the doorframe, trembling and pleading desperately with the officer blocking the steps. Right beside her stood Jaehyuk, gesturing and trying to get the police to listen.
+
+---
+kind: narration
+text: Behind them, a second officer held a firm grip on Suhwan's arm, guiding the boy roughly toward the cruiser and pushing his shoulder down into the back seat. Suhwan didn't resist, his face looked pale and hollow for a split second under the siren lights before the heavy car door slammed shut.
+
+

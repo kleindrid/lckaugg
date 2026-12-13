@@ -1,0 +1,10 @@
+id: haerin
+name: Bae Haerin
+age: 24
+role: Boutique Café Manager · Party Guest
+residence: Gyeong-gwan Old District
+attendedParty: true
+status: alive
+alibi: Closed her Commercial Street café at 22:30, arrived at Dohyeon's villa around 23:05, and took a metered cab back to Old District at 01:12; card receipt and apartment keypad confirm arrival at 01:29.
+interrogationSummary: Knows Dohyeon and Kwanghee as weekend regulars. Told officers the driveway entrance was chaotic around midnight and recalled Kwanghee stepping outside onto the porch twice to answer calls.
+detectiveNotes: Café alarm log (22:34), taxi receipt, and apartment entry PIN (01:29) verify full timeline.

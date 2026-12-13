@@ -1,0 +1,284 @@
+# Chapter 13 — Deep Woods Standoff & The Truth (01:46)
+
+id: narration-ch13-woods-standoff
+chapter: 13
+title: The Clearing — Standoff & The Truth
+location: Campus Woods · Moonlit Clearing
+dateTime: Mon, Nov 2 · 01:46
+summary: Sanghyeok creeps up to the clearing where Wangho and the masked killer are arguing, steps out when the killer aims a gun at Wangho, reveals that Shin Eunhee—not the original Rabbit Killer—is his real mother and Geumjae is not his brother, before Mingyu bursts out of the trees shouting Siwoo's name.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: The mud of the old forest road crunches beneath Sanghyeok's boots as the canopy closes in overhead, swallowing the last faint glow of the town behind him.
+
+---
+kind: narration
+text: Following the fresh tire grooves off the straight stretch near campus, he pushes deeper into the dark woods, breathing hard in the cold night air. Ahead, voices cut through the quiet of the trees.
+
+---
+kind: narration
+text: Sanghyeok slows down, dropping low behind a thick trunk as he spots Wangho and the masked killer arguing just meters away.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "It's always the same questions; who are you? What do you want with me? Where's the originality?"
+
+---
+kind: narration
+text: The killer says, flat and cold. Wangho doesn't back down, jaw tight despite the danger pressing in from the dark.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "I stopped eating, I stopped sleeping, and I lost the will to live. Because of you people!"
+
+---
+kind: dialogue
+speaker: Wangho
+text: "The same pain you had, your mother caused to everyone else! She took my whole family from me."
+
+---
+kind: narration
+text: Wangho screamed. The killer's posture stiffens, anger snapping beneath the mask.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Enough! She had reasons to do what she did!"
+
+---
+kind: dialogue
+speaker: Wangho
+text: "And what were they? She killed a 15-year-old girl! How messed up is that?"
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Shut up! You people humiliated her, I saw all the awful things this town did to her in the diary. They made her get an abortion, made her think she couldn't be a mother, treated her like an animal."
+
+---
+kind: dialogue
+speaker: Wangho
+text: "And did she happen to tell you that baby belonged to a married man with 3 kids? She always knew what she was doing! Nobody here is guilty of anything, what kind of revenge is this? What was the point of killing these people? Which one of them did anything to you or her? You're just a psycho."
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Not true, she was always blamed for things she didn't do."
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Like what? Besides murders, kidnappings, arson, homicides that she actually caused."
+
+---
+kind: narration
+text: The barrel of a gun rises steadily in the dim light, aimed straight at Wangho.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Either you shut your mouth or I'm going to end you right here!"
+
+---
+kind: narration
+text: Sanghyeok quickly steps out from behind the tree, hands visible, eyes locked on the gun and the standoff between them.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Lower the gun, I know who you are and I have things to tell you."
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "I don't want to hear it."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "You're not the villain in this story."
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Shut up!"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "If you pull the trigger, you're just proving to yourself again that you're what you don't want to be."
+
+---
+kind: narration
+text: A cold silence dropped between them.
+
+---
+kind: narration
+text: The killer's hand trembles a little, voice dropping under the weight of the night.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "It's too late now. They're all dead, I killed all of them."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "But you can stop it right now, put the gun down. Enough."
+
+---
+kind: narration
+text: Slowly, the killer lowers the gun. For a second, it looks like the standoff might let up—until Sanghyeok's phone rings sharp and loud in the quiet woods. Right away, the killer brings the gun back up, aiming straight at Sanghyeok.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Listen to what I'm saying, I'm not going to get you in trouble."
+
+---
+kind: narration
+text: Sanghyeok says quietly, keeping his voice level as he pulls the phone out and answers.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Hello Inspector, no, no sign of the killer, if I get anything I'll call you back."
+
+---
+kind: narration
+text: He hangs up and lowers the phone slowly, the silence settling back in.
+
+---
+kind: narration
+text: The killer keeps the sight on him, voice low.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Why are you doing this?"
+
+---
+kind: narration
+text: Sanghyeok lets out a quiet breath, looking straight at him.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I don't know."
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "You don't need to feel sorry for me, I did all this."
+
+---
+kind: narration
+text: Sanghyeok takes a breath and says it plainly into the clearing.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Except you're not the rabbit killer's son."
+
+---
+kind: narration
+text: The gun barely moves, though everything in the killer's stance shifts.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "What?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Exactly, you've been lied to this whole time."
+
+---
+kind: narration
+text: Sanghyeok steps a little closer, keeping his tone steady.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "My team and I pulled records on the original killer, including medical files. She was never pregnant—she couldn't have been. Your real mother is Shin Eunhee."
+
+---
+kind: narration
+text: The killer freezes, the gun dipping just a fraction.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "What..."
+
+---
+kind: narration
+text: His voice drops, tight and rough, visibly shaken beneath the mask.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Your father confirmed everything. Birth certificates, photos, documents, even old videos. Blood type and facial features matched."
+
+---
+kind: narration
+text: Wangho frowns, glancing between them.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "What the fuck does that even mean? That would be a massive coincidence, considering Eunhee was with Geumjae."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Geumjae isn't your brother. He never was."
+
+---
+kind: narration
+text: The killer's jaw clenches, a harsh bark of a laugh cutting through the cold air.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "The test was rigged. I switched the results."
+
+---
+kind: narration
+text: Before anyone can react, a voice shouts out of the darkness. Branches snap as Mingyu stumbles toward the edge of the clearing, pointing wildly.
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "Siwoo! Take off that mask!"
+
+---
+kind: narration
+text: The killer looks to the floor, trembling.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Get out of here."
+
+---
+kind: narration
+text: Mingyu doesn't stop, yelling back as he pushes forward.
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "I knew it was you the whole time! What the hell is wrong with you?!"
+
+---
+kind: narration
+text: The killer's voice turns sharp, dangerous.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "Mingyu, get out of here."

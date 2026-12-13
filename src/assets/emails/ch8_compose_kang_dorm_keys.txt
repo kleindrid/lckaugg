@@ -1,0 +1,16 @@
+id: ch8-mail-kang-dorm-keys
+type: compose
+to: kang.minhyeok@ggpd.gov.kr
+subject: Urgent Question: Lee Minhyung Crime Scene & Dorm 304 Keys
+time: 22:02
+body: Inspector Kang,
+
+Sorry to message at night, but something alarming came up at Dorm 304 earlier.
+
+My roommate Moon came back from the station convinced the Bunny Killer has been visiting our dorm, claiming he looked through the window last night and saw the Bunny Killer trying to get inside before turning back.
+
+When forensics processed the site where Lee Minhyung's body was found, did they recover his Dorm 304 keys among his belongings? If the keys weren't found at the scene, the Bunny Killer might have stolen Minhyung's dorm keys to get inside here.
+
+Please let me know as soon as you can check the property log.
+
+Lee Sanghyeok

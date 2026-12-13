@@ -1,0 +1,16 @@
+id: seojun
+name: Cho Seojun
+age: 23
+role: Media & Film Junior · Party Guest
+residence: Dorm 400 · North Wing
+attendedParty: false
+status: alive
+alibi: Spent Friday evening at Dorm 400 rendering project footage with roommates; dorm turnstile records show no exits after 20:15.
+interrogationSummary: Classmate of Lee Minhyung and Shin Geumjae in morning lectures. Noted Minhyung abruptly stopped attending casual coffee meetups after Thursday afternoon.
+detectiveNotes: Campus dorm records confirm alibi.
+
+---
+if_dead: minhyung
+time: Oct 24 · 22:35
+title: Equipment Cage Record
+text: Confirmed Minhyung checked out a spare handheld audio recorder on Thursday afternoon and never returned it to the Media Dept equipment cage.

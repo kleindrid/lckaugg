@@ -1,0 +1,57 @@
+# Chapter 11 — Central Precinct: Request (11:35)
+
+id: narration-ch11-precinct-eunhee
+chapter: 11
+title: Central Precinct — Request
+location: Central Precinct
+dateTime: Sat, Oct 31 · 11:35
+summary: Sitting at his precinct desk, Sanghyeok hears someone in the lobby.
+image: /assets/media/Precintchap11_1bb5c10a.jpg
+
+---
+kind: narration
+text: Sanghyeok sat at his desk inside Central Precinct, elbows resting over a stack of case folders and handwritten notes, eyes fixed on the new pieces of the puzzle he had been assembling.
+
+---
+kind: narration
+text: The conflicting dates on the birth certificates, the late adoption, the son who had supposedly drowned at the beach in 2002, the ties reaching back before 2008, and Suhwan's abrupt disappearance alongside his own late birth registration testimony all wove together in Sanghyeok's mind.
+
+---
+kind: narration
+text: Suddenly, raised voices echoed from the main lobby as a woman walked through the precinct entrance. Inspector Kang stepped out of the office to handle the intake while Sanghyeok stayed near the open doorway, listening closely.
+
+---
+kind: narration
+text: From the hall, the woman's voice carried clearly—insisting she wanted to keep her restraining order active against Han Wangho, claiming he had been acting like a creep around her son and declaring she did not care how much money he had.
+
+---
+kind: narration
+text: Sanghyeok's chest tightened. She was a central piece of the board—possibly a suspect, or someone who knew far more than she let on.
+
+---
+kind: narration
+text: He could not simply let her walk back out the front door as if it were just another routine bureaucratic filing. At the same time, Sanghyeok was not the kind of detective to act on impulse or point fingers without solid ground.
+
+---
+kind: narration
+text: Accusing a woman without concrete proof—especially in a case so delicate and full of traps—would be a grave mistake. He needed method, caution, and a clean move played strictly within the rules of the game.
+
+---
+kind: narration
+text: With a barely perceptible breath, Sanghyeok squared his shoulders, composed his serene expression, and stepped out toward Inspector Kang.
+
+---
+kind: narration
+text: Approaching quietly, he kept his tone low and measured.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Inspector Kang, excuse the interruption. I just heard a woman in the main hall asking to uphold a restraining order against Han Wangho. Considering what we're looking into regarding her background and the connections to this case, I don't think it's wise to close this intake as routine without checking her full record and the real reason behind the request first. Can we take a look at this together before she leaves?”
+
+---
+kind: narration
+text: For Sanghyeok, it was the smartest way to hold the situation without raising unnecessary suspicion: put official procedure to work for the investigation, buy time, and watch every step the woman took before she could disappear again.
+
+
+

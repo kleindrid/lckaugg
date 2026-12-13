@@ -1,0 +1,174 @@
+- id: j1
+  chapter: 1
+  title: Arrival and Room 304
+  date: Monday, Sep 28
+  mood: Focused
+  body: Arrived in Gyeong-gwan early and settled into the dorm with my roommates; Choi Hyunjoon, Moon Hyeonjun, and Lee Minhyung. The town looks like a college town haunted by old brick-factory days, still tense after the AllStar band tragedy and the theft of the bunny costume tied to the 2008 case. Hid the revolver under the mattress before unpacking the rest of my bags. Hyunjoon greeted me with coffee and nervousness; Moon and Minhyung seem cautious.
+
+- id: j2
+  chapter: 1
+  title: Observing the Routine
+  date: Tuesday, Sep 29
+  mood: Observant
+  body: Spent the day mapping out my roommates' habits. Moon is laid-back, eats well, takes pictures of himself, and stays on his phone. Minhyung is quieter and more suspicious, always on his laptop editing videos. Hyunjoon stays busy reading computer books, coding, talking on the phone, or tidying up the room repeatedly. Hard to picture any of them behind the murders.
+
+- id: j3
+  chapter: 1
+  title: First Classes on Campus
+  date: Wednesday, Sep 30
+  mood: Alert
+  body: First day officially walking around campus as a transfer student. The university is modest, with little prestige, but the atmosphere among students feels heavy. Kept a low profile, listening more than speaking and watching how they react whenever the conversation turns back to the AllStar band.
+
+- id: j4
+  chapter: 1
+  title: The Old Streets of Gyeong-gwan
+  date: Thursday, Oct 1
+  mood: Reflective
+  body: Walked around the outskirts after class to understand the town's geography. You can see the impact of the old brick factory that shut down around the 2000s: neighborhoods frozen in time, few children, lots of older folks, and transient students. In small towns like this, secrets tend to put down deep roots.
+
+- id: j5
+  chapter: 1
+  title: Precinct
+  date: Friday, Oct 2
+  mood: Cautious
+  body: Mentally reviewed the points from the 2008 case file—the former maid executed that same year after confessing—and compared them with the loose comments I've heard this week. Whenever the police show up openly around here, doors shut fast. My role now is just to be another ordinary face in the crowd.
+
+- id: j6
+  chapter: 1
+  title: Campus
+  date: Saturday, Oct 3
+  mood: Analytical
+  body: Quieter Saturday at the dorm, though I can't let my guard down. Noted everyone's coming and going times and watched how groups on campus divide up. There is still a lot left unexplained about how the mask and costume vanished from the precinct three nights before the band case. Next door in Room 303 live Park Jinseong and two other guys whose full names I haven't learned yet; he seems much older than the other two and always greets me in the morning, though it never goes past that. Judging by social media, Jinseong seemed to hate the band.
+
+- id: j7
+  chapter: 1
+  title: Notes
+  date: Sunday, Oct 4
+  mood: Quiet
+  body: Rainy, quiet Sunday. Used the time to organize my notes without drawing attention. Minhyung spent hours on his laptop; Hyunjoon switched between code and his phone; Moon seemed in his own world. At night, they held a meeting in our dorm's common area with at least three other guys there. Still looking into them—their names are Ryu Minseok, Park Jaehyuk, and Jung Jihoon.
+
+- id: j8
+  chapter: 1
+  title: Routine
+  date: Monday, Oct 5
+  mood: Steady
+  body: The second week started with the academic routine taking shape. Tried to get closer without forcing familiarity, letting conversations flow naturally.
+
+- id: j9
+  chapter: 1
+  title: Rumors in the Hallways
+  date: Tuesday, Oct 6
+  mood: Wary
+  body: Between classes, I overheard clipped comments about what happened to the members of AllStar. Nobody is sure of anything, though there are rumors the band held auditions for a replacement drummer the week before the attack. That raises suspicion.
+
+- id: j10
+  chapter: 1
+  title: Early Hours
+  date: Wednesday, Oct 7
+  mood: Tired
+  body: Woke up in the middle of the night with the hallway acting up and muffled sounds from the house. After coming off a heavy kidnapping case in Seoul, my brain still has trouble truly switching off. Still, it was good I woke up—during the night, I managed to hear Hyunjoon talking on the phone in the room next door. He mentioned "Jaehyuk hyung," so I figure it's the same guy who was here the other night. The conversation itself was trivial, though, just about games.
+
+- id: j11
+  chapter: 1
+  title: Crossing Glances
+  date: Thursday, Oct 8
+  mood: Tense
+  body: Realized I'm not the only one paying close attention to details inside the house. There's a subtle tension in the air even when nobody is arguing. For some reason, Minhyung doesn't seem to get along well with the neighbor next door—I heard his name come up in a conversation in the common area, and when I walked over, Moon and Minhyung changed the subject.
+
+- id: j12
+  chapter: 1
+  title: Old Factory
+  date: Friday, Oct 9
+  mood: Curious
+  body: Talked briefly about local history and the economic decline after the brick factory closed with a classmate from my Business class—Park Yuna. She seems to know a lot about the subject even though she's a freshman. Families that once thrived fell behind or lost ground, while the university props up much of the activity now. Context matters just as much as physical evidence.
+
+- id: j13
+  chapter: 1
+  title: Weekend
+  date: Saturday, Oct 10
+  mood: Guarded
+  body: Currently trying to trace family connections between the students and the 2008 victims, while the precinct focuses on profiling older residents. Checked out students from other dorms and found out Joo Mingyu openly talks about being rejected by the band again. Also, Siwoo is his roommate and has some aggressive tweets.
+
+- id: j14
+  chapter: 1
+  title: Dohyeon
+  date: Sunday, Oct 11
+  mood: Focused
+  body: Park Dohyeon is the son of a prominent police officer who has access to the keys to the storage room where the original bunny costume was kept; supposedly, his dad is on a mission in the south of the country right now.
+
+- id: j15
+  chapter: 1
+  title: Dohyeon
+  date: Monday, Oct 12
+  mood: Serious
+  body: The theft of the costume and mask from the precinct three nights before the attack on the band still bothers me. Why isn't the precinct investigating Dohyeon?
+
+- id: j16
+  chapter: 1
+  title: Half-Heard Conversations
+  date: Tuesday, Oct 13
+  mood: Attentive
+  body: Snippets of conversation around campus reveal more about people's emotional state than big speeches do. Everyone is trying to go on with normal life, but there's a collective exhaustion that won't go away.
+
+- id: j17
+  chapter: 1
+  title: Surveillance
+  date: Wednesday, Oct 14
+  mood: Sharp
+  body: Normal day today. Met a few more classmates, superficially.
+
+- id: j18
+  chapter: 1
+  title: Nothing New
+  date: Thursday, Oct 15
+  mood: Skeptical
+  body: Still don't have concrete proof tying the students to the crimes, except for Dohyeon.
+
+- id: j19
+  chapter: 1
+  title: Friday
+  date: Friday, Oct 16
+  mood: Uneasy
+  body: The week ends with the feeling that we're all walking on thin ice. The town looks calm on the outside, but it only takes one detail for the mood to turn heavy again. Kept my routine intact and avoided drawing attention.
+
+- id: j20
+  chapter: 1
+  title: Observation Saturday
+  date: Saturday, Oct 17
+  mood: Focused
+  body: Another Saturday keeping up with the dorm's rhythm and movement around it. Physical fatigue is setting in, but my head stays locked on the case and the connections that still need to click.
+
+- id: j21
+  chapter: 1
+  title: Sunday
+  date: Sunday, Oct 18
+  mood: Cautious
+  body: Calm Sunday on the surface, but heavy with expectation. Tried to rest a bit before starting the week, knowing the investigation probably won't stay quiet for long.
+
+- id: j22
+  chapter: 1
+  title: Hyunjoon
+  date: Monday, Oct 19
+  mood: Alert
+  body: Today, Hyunjoon came to wake me up so we could go to the market. He walked into my room without permission and stood looking around everything before realizing I was awake. Yet when I woke up, he didn't look nervous like he usually does. Maybe it's just a habit of his…
+
+- id: j23
+  chapter: 1
+  title: Questions
+  date: Tuesday, Oct 20
+  mood: Tense
+  body: A month after the AllStar murders, it raises the question of whether this case is really like 2008—why would someone steal a bunny costume to kill a band and vanish?
+
+- id: j24
+  chapter: 1
+  title: Hyunjoon
+  date: Wednesday, Oct 21
+  mood: On Edge
+  body: Slept poorly, came home and my room was all tidied up again; I think it was Hyunjoon. The gun is still in the same place, and I need to figure out what he wants.
+
+- id: j25
+  chapter: 1
+  title: Eyes
+  date: Thursday, Oct 22
+  mood: Focused
+  body: I feel like the eyes around me are watching more and more closely.

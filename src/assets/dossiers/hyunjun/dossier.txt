@@ -1,0 +1,24 @@
+id: hyunjun
+name: Choi Hyunjoon
+age: 26
+role: Computer Science Senior · Party Guest
+residence: Dorm 304 
+attendedParty: true
+status: alive
+alibi: Attended Dohyeon's party and insisted he stayed near the main living room before heading back home to Dorm 304 early, claiming he left around 00:55 and was in bed shortly after 01:00. However, another guest's Instagram Story timestamped after 02:00 AM shows him still inside the party.
+interrogationSummary: Visibly shaken during questioning. Repeatedly gave inconsistent times when pressed on when he actually left Dohyeon's villa.
+detectiveNotes: High anxiety spikes day and night. Urged everyone to lock the dorm gates on Day 2, then insisted going to a crowded party was safer. Major timeline conflict: his stated departure time (~00:55) clashes directly with an Instagram Story posted after 02:00 AM that clearly catches him still at the party.
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:15
+title: Interrogation Follow-Up (After Minhyung's Death)
+text: Broke down when shown Lee Minhyung's case photo. Admits he lost sight of Minhyung around 00:45 near the back patio at Dohyeon's house, then claimed again that he walked home alone right before 01:00.
+
+---
+if_dead: minhyung
+time: Oct 24 · 21:50
+title: Conflicting Timeline — 02:07 AM Party Story
+text: A saved Instagram Story posted by another party attendee at 02:07 AM clearly shows Hyunjoon standing near the kitchen hallway inside Dohyeon's villa—over an hour after the time he swore he had already returned home to Dorm 304.
+
+

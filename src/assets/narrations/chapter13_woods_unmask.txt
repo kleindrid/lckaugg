@@ -1,0 +1,84 @@
+# Chapter 13 — The Clearing: Unmasked (01:55)
+
+id: narration-ch13-woods-unmask
+chapter: 13
+title: The Clearing — Unmasked
+location: Campus Woods · Moonlit Clearing
+dateTime: Mon, Nov 2 · 01:55
+summary: Mingyu keeps shouting as Wangho slips over to Sanghyeok's side, Suhwan stands pale and frozen, and Siwoo bursts into the clearing furious that he was tied up and his car was stolen—until the masked killer pulls off the mask, revealing Jaehyuk dropping his gun in tears as Suhwan breaks down beside him.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: Mingyu doesn't back down, pointing straight at the masked figure.
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "GO! KILL EVERYONE"
+
+---
+kind: narration
+text: Taking advantage of the distraction, Wangho slips away and rushes over to Sanghyeok's side. Sanghyeok leans in slightly, asking in a low whisper if he's alright. Wangho just gives a quick, tense nod, his eyes fixed on the clearing as Mingyu keeps shouting.
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "I'm ashamed to even call you my friend!"
+
+---
+kind: narration
+text: Right behind Mingyu stands Suhwan, looking just as terrified—maybe even more than anyone else out there, pale and frozen in the dim light.
+
+---
+kind: narration
+text: Then another voice cuts through the trees.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "OH MY GOD! GET AWAY FROM HIM!"
+
+---
+kind: narration
+text: Siwoo stumbles out from behind Mingyu, breathing hard.
+
+---
+kind: narration
+text: Mingyu blinks, turning his head.
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "What..."
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "He tied me up in my room AND STOLE MY CAR!"
+
+---
+kind: narration
+text: Siwoo yells, fury and panic mixing in his voice.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "I can't believe it's him, fuck! I helped this asshole! He stole my car!"
+
+---
+kind: narration
+text: In the middle of the clearing, the masked killer finally pulls the mask off and breaks down, starting to cry.
+
+---
+kind: narration
+text: Beside Mingyu and Siwoo, Suhwan loses his composure completely, voice trembling with sheer dread.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Ah... hyung… take that costume off, they're going to think it's you.... please..."
+
+---
+kind: narration
+text: Jaehyuk continues crying and throws his gun on the floor. Suhwan starts to cry too.

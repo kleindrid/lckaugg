@@ -1,0 +1,109 @@
+# Voice Memos Script — Chapter 5 Riverside Bistro Meeting
+# Each line reveals at `atSeconds` while Voice Memos is actively recording.
+
+id: chapter5_bistro
+title: Riverside Bistro — Corner Booth
+date: Oct 25 · 21:15
+
+---
+speaker: Han Wangho
+atSeconds: 1
+text: Hi… I honestly wasn't sure if you'd show up.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 6
+text: I read Inspector Kang's encrypted briefing. He vouched for you.
+
+---
+speaker: Han Wangho
+atSeconds: 12
+text: Right. Kang always does what he thinks is best.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 18
+text: Hm… Do you actually have information? Why did you wanna meet?
+
+---
+speaker: Han Wangho
+atSeconds: 22
+text: Well, the original killer took my baby brother somewhere, and I’m still looking for him.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 30
+text: I read the case notes.
+
+---
+speaker: Han Wangho
+atSeconds: 33
+text: Then you did the math. If he's alive, he'd be twenty right now. University age.
+
+---
+speaker: Han Wangho
+atSeconds: 39
+text: Look… I didn't ask to meet just to hand you theories. I want your help with my new neighbor, Shin Geumjae.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 47
+text: Shin Geumjae? They just moved there not long after the AllStar band tragedy, right?
+
+---
+speaker: Han Wangho
+atSeconds: 53
+text: Yeah. His mom mentioned he was adopted, he's twenty years old, and when I saw him, he looked a little like the memories I have of my brother.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 61
+text: Did you bring this to Inspector Kang?
+
+---
+speaker: Han Wangho
+atSeconds: 66
+text: I did, and he didn't trust it at all, he has a ton of things to look for, and my missing sibling who we dont even know if he's alive or in the country is not a priority right now... Plus, I know Geumjae goes to the university.
+
+---
+speaker: Han Wangho
+atSeconds: 74
+text: You're undercover on campus… you can get close to him without raising alarms, see if there's anything real behind what I'm feeling.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 81
+text: You seem to know quite a bit about my assignment.
+
+---
+speaker: Han Wangho
+atSeconds: 85
+text: I pay attention. Especially when it comes to my neighbors.
+
+---
+speaker: Han Wangho
+atSeconds: 92
+text: I know it's just a theory of mine, but whoever did that to the AllStar band and to Minhyung must be linked to the original killer somehow.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 97
+text: I've actually had that same theory. If that's true, I'll have to dig into everyone's past in this town… and that's going to take a while.
+
+
+---
+speaker: Han Wangho
+atSeconds: 106
+text: Inspector Kang told me you have above-average intelligence, so I thought… maybe you could help me.
+
+---
+speaker: Lee Sanghyeok
+atSeconds: 112
+text: I don't know if I can help by getting close to him, he's not a direct suspect in the case. But I can try looking into–
+
+---
+speaker: Unknown Voice
+atSeconds: 117
+text: Wangho hyung?! Wait, why didn't you tell me you were here?!
+
+

@@ -1,0 +1,10 @@
+order: 3
+id: hyunjun
+name: Choi Hyunjoon
+relation: Acquaintance 
+whereWeMet: Met him around Gyeong-gwan University and through Minhyung when I used to drop by the Dorms or run into him near campus labs.
+closeness: Not super close, more of a polite campus colleague. He texts occasionally to check if I'm safe, especially when things get bad.
+recently: Completely paranoid since Minhyung's death and even worse after Moon. He's terrified of staying in that dorm and says he's been pulling late hours in the university lab.
+routine: Lab internships and engineering classes from morning through late evening (claims he stays in the campus lab past 20:00 most weekdays). Rarely goes out alone at night anymore.
+hangsOutWith: Usually sticks to lab partners. But its a mutual friend of almost everyone I've mention; Dohyeon, Wangho, Suhwan, Kyu, Siwoo and Minhyung/Hyeonjun...
+notes: Skittish and high-strung, though he gets weirdly defensive whenever anyone questions his alibi or timeline.

@@ -1,0 +1,10 @@
+id: chaerin
+name: Lim Chaerin
+age: 23
+role: Communications Senior · Party Guest
+residence: Dorm 500 · East Courtyard
+attendedParty: true
+status: alive
+alibi: Attended the villa gathering from 22:00 to 00:45; Uber receipt confirm entry at 01:04.
+interrogationSummary: Confirmed Dohyeon had hired two guards solely for the main driveway entrance while guests freely used the garden smoking area.
+detectiveNotes: Receipt and dorm scan align. No suspicious contact reported after leaving the villa.

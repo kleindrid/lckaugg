@@ -1,0 +1,36 @@
+id: nov2-killer-captured
+order: 14
+source: gyeonggwan-herald.kr · Case Closed
+headline: KILLER CAPTURED & KIM HYUKKYU FREED IN OPERATION LED BY POLICE PRIVATE DETECTIVE AS 2008 MISSING CHILD RETURNS HOME
+byline: By Kim K. & Jang Yoora · Gyeong-gwan Crime Desk (Monday, Nov 2 · 08:30)
+
+---
+heading: HOSTAGE FREED IN PREDAWN OPERATION 
+text:
+SEONGNAM-RO, GYEONG-GWAN — Gyeong-gwan woke up to overwhelming relief on Monday morning after police confirmed that the perpetrator behind the city's serial murders. He was captured in a predawn operation while holding an hostage at an abandoned brick kiln on the eastern edge of town.
+
+According to Central Precinct officials, the tactical operation to apprehend the killer and secure the hostage's release was led by a police private detective, who tracked the suspect through the northern woods overnight and coordinated the approach without triggering explosives reportedly planted around the site.
+
+The hostage was rescued alive without serious injuries. Medical staff confirmed that he remains under routine observation at Gyeong-gwan National Hospital as a precaution and is expected to make a full recovery.
+
+---
+heading: WOMAN KILLED AT SCENE AS SUSPECT RECEIVES TREATMENT BEFORE TRIAL
+text:
+Investigators also confirmed the death of the perpetrator’s grandmother , who authorities say had orchestrated the final ambush and held the hostage inside the brick kiln. Police stated that the grandmother was murdered by the perpetrator himself inside the compound prior to his arrest.
+
+During the confrontation, the perpetrator sustained gunshot wounds. He was subdued at the scene, placed under heavy police guard, and transported to Gyeong-gwan National Hospital, where he is currently receiving medical treatment before being transferred to face formal prosecution and trial.
+
+---
+heading: 2008 BACKSTORY REVEALED AS MISSING CHILD RETURNS HOME
+text:
+In a morning press briefing, authorities briefly recounted the years-long backstory behind the crimes: following the 2008 AllStar incident, the perpetrator was raised in strict isolation by his grandmother, who fueled a bitter obsession over unresolved grievances from that night and kept him cut off from the outside world under heavy medication.
+
+Crucially, police confirmed that the child reported missing since 2008 (Cold Case #GG-0814)—who had been secretly taken and raised in the same household under the name Park Suhwan—was safely recovered during the night. After nearly two decades of uncertainty, the boy lost in 2008 has finally returned home to his family.
+
+---
+heading: MURDER MYSTERY OFFICIALLY CLOSED AS CITY PREPARES FOR NORMALCY
+text:
+With the killer arrested, all hostages rescued, and no outstanding accomplices remaining at large, the Gyeong-gwan Police Department officially declared the city's serial murder mystery closed.
+
+The continuous emergency alert and armed roadblocks along Seongnam-ro and the campus perimeter have been lifted. Authorities stated that Gyeong-gwan is expected to steadily return to normal over the coming days as university classes, public transit, and neighborhood life resume.
+

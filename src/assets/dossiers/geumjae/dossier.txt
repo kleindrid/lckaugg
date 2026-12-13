@@ -1,0 +1,39 @@
+id: geumjae
+name: Shin Geumjae
+age: 20
+job: Computer Science Freshman 
+residence: Gyeong-gwan Old District
+attendedParty: false
+status: alive
+alibi: Stayed home unpacking boxes; heard sirens on the ridge road early Saturday morning.
+interrogationSummary: Anxious first-year resident with no prior links. Only recently arrived in Gyeong-gwan.
+detectiveNotes: Shares exact age (20) matching the timeline of the infant abducted in 2008. Worth quiet background verification.
+
+---
+chapter: 6
+trigger: ch6_wangho_geumjae
+time: Oct 26 · 10:52
+title: Wangho Claim & Mother's Precinct Complaint
+text: Han Wangho is convinced Geumjae is his abducted infant brother from 2008, citing matching age and neighborhood timelines. Geumjae's mother sought a restraining order at the precinct to keep Wangho away; Sanghyeok advised Wangho to respect Geumjae's choice if he refuses contact.
+
+---
+chapter: 6
+trigger: ch6_missing_baby_archive
+time: Oct 26 · 10:56
+title: Online Archive Match — 2008 Missing Baby Bulletins
+text: Searching "2008 missing children south korea" revealed Cold Case #GG-0814 and archived bulletins describing a woman seen carrying a bundled toddler near the rail overpass two days after the attack. Geumjae's adoptive mother is now flagged for priority verification.
+
+---
+chapter: 10
+trigger: ch10_wangho_night
+time: Oct 30 · 20:42
+title: Birth Certificate Discrepancy & Mother's 2002 Son Claim
+text: Geumjae told Wangho his birth certificate states July 2006 and that he was adopted from a shelter in late 2009. Wangho also recalled Geumjae's adoptive mother claiming on move-in day that she knew the original killer (having worked at her home before leaving town) and had a son around Wangho's age who allegedly drowned at the beach in 2002. Sanghyeok flagged her and the supposed deceased son for an immediate precinct background investigation.
+
+---
+chapter: 11
+trigger: ch11_eunhee_interrogation
+time: Oct 31 · 11:46
+title: Precinct Hearing — Shin Eunhee Refuses Answer & Threatens to Leave Town
+text: Shin Eunhee came to Central Precinct demanding to keep her restraining order against Wangho active. Under Inspector Kang's questioning—initiated after Sanghyeok stepped in to hold the filing—she claimed Geumjae's late 2009 adoption was completely legal and admitted her biological son's body was never found in the 2002 beach incident. When Kang informed her the restraining order could not bind Geumjae because he is an adult, Eunhee snapped, threw out the order, and declared she and her family are leaving Gyeong-gwan immediately.
+

@@ -1,0 +1,31 @@
+id: tenente
+chapter: 3
+order: 1
+trigger: living_room_recorded
+name: Chief Lieutenant
+number: +82 10-4402-0100
+avatar: police
+unread: 2
+
+---
+sender: them
+time: 21:05
+initial: true
+text: Sanghyeok, one last update before you turn in. Dohyeon just came by the precinct and turned over Minhyung's camera—which had been left inside his house when Minhyung stepped out—along with other party recordings, and told us what he thinks the passcode might be for Lee Minhyung's locked phone recovered at the crime scene.
+
+---
+sender: them
+time: 21:05
+initial: true
+text: Dohyeon said Minhyung was filming inside the house for his channel before heading out, though his phone from the scene is still locked. I'm taking the camera, the party recordings, and Minhyung's locked phone home tonight to try the passcode and review every clip myself.
+
+---
+sender: me
+time: 21:06
+text: Understood, Lieutenant. Call me the second you manage to unlock his phone or spot anyone.
+
+---
+sender: them
+time: 21:07
+delay: 4800
+text: Get some rest—by tomorrow morning this ends.

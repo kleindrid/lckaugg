@@ -1,0 +1,16 @@
+id: ch5-wangho-mail
+type: inbox
+from: Inspector Kang Minhyeok · GGPD
+email: kang.minhyeok@ggpd.gov.kr
+subject: Protected Contact: Han Wangho
+preview: If an unknown number reached out mentioning my name, that is almost certainly my protégé Han Wangho.
+time: 16:40
+unread: true
+body: Officer Lee Sanghyeok,
+
+You were likely just contacted by an unverified number asking to speak privately. Before you assume it is a trap, that message almost certainly came from my protégé and former ward, Han Wangho. After the 2008 home invasion claimed his parents and the original killer died in that final fire, I took Wangho in as my legal ward and cared for him until he turned eighteen—so I know firsthand how sharp his instincts are when it comes to who is hiding behind murders.
+
+He can be a decisive asset to your investigation, provided you keep any meeting strictly in a safe, crowded public space and never expose your cover.
+
+Inspector Kang Minhyeok
+Special Investigation Unit · Gyeong-gwan

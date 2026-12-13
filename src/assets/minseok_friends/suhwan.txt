@@ -1,0 +1,10 @@
+order: 6
+id: suhwan
+name: Suhwan
+relation: Close Friend 
+whereWeMet: Met him through Jihoon, he lives just down the street with his older brother Jaehyuk and their grandmother.
+closeness: Pretty close. He's quiet and polite, so I check in on him whenever he posts sad stuff online. Wooje really likes him too.
+recently: Been spiraling online with cryptic posts ever since everything started, and spent Tuesday night wandering with Jihoon to McDonald's and Mingyu's place looking for Jaehyuk. 
+routine: Attends university classes during the day, comes straight back to Seongnam Residential Block to help take care of his grandmother Kang Minju.
+hangsOutWith: Jihoon (practically glued together lately), his brother Jaehyuk, and sometimes Wooje or me. Also knows THE HyunjoonS
+notes: Polite to a fault, which makes it hard to tell when he's actually panicking inside. I have no idea what the cops could possibly be arresting him for.

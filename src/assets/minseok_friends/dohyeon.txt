@@ -1,0 +1,10 @@
+order: 5
+id: dohyeon
+name: Dohyeon
+relation: Distant Acquaintance · Gyeong-gwan Hills Villa
+whereWeMet: Met him through Minhyung and campus circles—everyone knows his family owns the huge villa up in Gyeong-gwan Hills and throws massive parties.
+closeness: Not close at all. Honestly, he creeps me out a little. He acts like rules don't apply to him because of his family's money and police connections.
+recently: Ever since his party where Minhyung died, he's been flashing influence around the precinct, supposedly using his father's old credentials to poke around the case. Also been spending quiet time around Wangho lately.
+routine: Doesn't follow a normal student schedule—mostly stays up at his villa in Gyeong-gwan Hills, drives around late at night, or shows up unannounced at campus and the station.
+hangsOutWith: Wangho (they go way back) Hyunjoon and Jihoon. Keeps guys like Siwoo at arm's length.
+notes: Had Minhyung's camera and other party footage after the night of the murder. Never trust someone who acts that calm when bodies keep dropping.

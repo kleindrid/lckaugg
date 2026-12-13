@@ -1,0 +1,10 @@
+id: dain
+name: Jung Dain
+age: 20
+role: Literature Junior · Party Guest
+residence: Dorm 400 · North Wing
+attendedParty: true
+status: alive
+alibi: Arrived at Dohyeon's villa around 22:20 with lower-division classmates and claimed she rode a shared taxi back to Dorm 400 at 00:50.
+interrogationSummary: Told officers guests were crowding the living room speakers around midnight and remembered seeing someone tall in a dark coat slip past the side hall without greeting anyone.
+detectiveNotes: Conflicting alibi: her roommate's taxi app receipt shows the shared ride was not hailed until 01:28, leaving nearly 40 minutes unaccounted for. When briefly reached by phone, Dain changed her story to say she stepped outside to wait near the dark side garden.

@@ -1,0 +1,105 @@
+# Kwanghee — X (Twitter) Posts
+# Add new posts separated by ---
+# Drop images in this folder and set Image: filename.jpg (or Image: none)
+
+Chapter: 1, 2, 3, 4
+Time: 1d
+Likes: 5
+Reposts: 2
+Image: none
+Text: See you at Dohyeon’s party tonight.
+Comments:
+ghost | dj taeyang | @dj_taeyang99 | 23h | bringing two cases for the main speaker deck, see you at 7
+jaehyuk | Jaehyuk | @jh2912 | 22h | Save some energy, you still promised to help move boxes tomorrow morning.
+ghost | rina | @rina_afterdark | 21h | finally someone with sense, see you tonight!!
+
+---
+Chapter: 2, 3, 4
+Time: 19h
+Likes: 5
+Reposts: 3
+Image: none
+Text: Honestly, being in a huge crowd sounds way safer than sitting alone in a dark apartment.
+Comments:
+ghost | juno | @juno_club | 18h | facts, nobody's sneaking up on a hundred people lol
+ghost | minji | @minji_party | 17h | tell Dohyeon to keep the patio lights on tonight
+
+---
+Chapter: 4
+Time: 35m
+Likes: 5
+Reposts: 4
+Image: none
+Text: I deleted every story from Dohyeon's party, none of us were safe there.
+Comments:
+ghost | jay | @jay_k_night | 28m | Wait the police actually told you to delete them or did you wipe your phone yourself??
+ghost | vince | @vince_00 | 19m | Nobody from that night is sleeping right now man.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 3d
+Likes: 5
+Reposts: 1
+Image: none
+Text: Told three different groups "omw!! just parking!" while I am literally still in bed deciding whose snacks look better tonight.
+Comments:
+siwoo | Siwoo | @sihaos | 3d | fake as hell lmao u should die
+kyu | Kyu | @kyu_gg | 3d | You told me twenty minutes ago you were finishing an oil change at the shop.
+jaehyuk | Jaehyuk | @jh2912 | 3d | Tell me when you actually leave the house so I know when to start walking.
+kwanghee | Kwanghee | @kwanghee_live | 3d | multitasking babe!!
+jinseong | Park Jinseong | @jinseong_p | 3d | ?
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 5d
+Likes: 4
+Reposts: 1
+Image: none
+Text: "omg I miss you guys so much let's catch up soon" translation: I am only coming if someone else covers the tab and the music isn't your playlist.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 5d | HEY!! my playlist had four whole streams yesterday!!
+dohyeon | Dohyeon | @dohyeon_v | 5d | At least you're honest about freeloading.
+jaehyuk | Jaehyuk | @jh2912 | 5d |  stop complaining about my playlist too.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 8d
+Likes: 4
+Reposts: 0
+Image: none
+Text: Love being everyone's favorite hype man right up until the second somebody expects me to keep a secret without making it funny.
+Comments:
+jaehyuk | Jaehyuk | @jh2912 | 8d | hahahabwtf
+kyu | Kyu | @kyu_gg | 8d | Just keep your voice down in the hallway after midnight and we're good.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 12d
+Likes: 5
+Reposts: 1
+Image: none
+Text: Dropped by Jaehyuk's clinic with cold tangerines like a model friend and he literally checked my pulse and told me to drink actual water. Zero gratitude smh.
+Comments:
+jaehyuk | Jaehyuk | @jh2912 | 12d | Your resting heart rate was 108 
+minseok | Minseok | @minseok_keria | 12d | HAHAHA nurse hyung caught you immediately!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 18d
+Likes: 4
+Reposts: 0
+Image: none
+Text: Singing karaoke alone in the garage while tuning an old scooter engine counts as therapy
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 18d | Stay away from my patio speakers with that mic.
+jaehyuk | Jaehyuk | @jh2912 | 18d | yeah keep going no one needs to sleep
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 120d
+Likes: 3
+Reposts: 0
+Image: none
+Text:  hits different when nobody has 8 AM classes tomorrow.
+Comments:
+jaehyuk | Jaehyuk | @jh2912 | 120d | Still have the receipt if you want to pay me back for the ice cream.

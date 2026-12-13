@@ -1,0 +1,10 @@
+id: minah
+name: Song Minah
+age: 27
+role: Convenience Store Cashier · Party Guest
+residence: Seongnam-ro · Officetel 8F
+attendedParty: true
+status: alive
+alibi: Returned on the 22:10 Seoul train, stopped by Dohyeon's villa from 23:15 to 01:18, and scanned into her Seongnam-ro officetel lobby at 01:36.
+interrogationSummary: Confirmed Dohyeon invited her circle from Seoul and Gyeong-gwan. Recalled the kitchen hallway getting crowded past midnight and noticed two unfamiliar dark-coated guests slipping toward the rear hedge path around 00:50.
+detectiveNotes: Rail transit card, rideshare receipt, and officetel lobby log verify departure and arrival times.

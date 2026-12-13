@@ -1,0 +1,234 @@
+# Atualizações e notas adicionadas ao Journal durante o decorrer da história
+# Cada bloco é separado por --- e possui id: e text:
+
+id: ch6_wangho
+text: Update (10:52): Wangho insists Geumjae is his missing brother and suspects Geumjae's adoptive mother may be tied to the original killer.
+
+---
+
+id: ch6_safari
+text: Update (10:56): Searched online for the 2008 missing children records in South Korea. Archived bulletins describe a woman seen carrying a bundled toddler near the rail overpass two days after the attack. Wangho's suspicion about that resident can't be dismissed anymore.
+
+---
+
+id: ch6_kang_hyunjun
+text: Update (17:13): Kang replied that neither he nor his colleagues have anything beyond published records, noted the woman at the station wanted a restraining order because Wangho kept following her family asking for a DNA test, and stressed our priority is identifying the Bunny Killer. However, Jang Miyeon stated that the killer was infertile. If that statment is true, then the Killer couldnt be his biological kid, which enhances my suspicious that the stolen Shin’s kid must be the killer.
+
+---
+
+id: ch6_kyu
+text: Update (17:45): Kim Hyukkyu refused to take anything from a stranger at first until I explained I was Minhyung’s dormmate, posed no danger, and offered to meet elsewhere at another time. Kyu then admitted Minseok has been missing since yesterday, he suspects Minseok fled with Kwanghee after an intense fight between them, and says he has no idea where Minseok is or whether he’ll ever come back.
+
+---
+
+id: ch7_minseok_dm
+text: Update (16:10): Minseok finally replied to my Instagram DM at 16:00. Confirmed he still wants Minhyung's belongings. 
+
+---
+
+id: ch7_kang_report
+text: Update (16:12): Jihoon allegedly being at McDonald's with Suhwan on Sunday night, and Son Siwoo being out with Park Dohyeon at 4:00 AM Monday. I asked Kang to check whether Kyu was at the hospital even though Minseok said he had just returned from his shift, and to pull the McDonald's security camera footage to verify when Jihoon arrived and left.
+
+---
+
+
+
+---
+
+id: ch7_hospital
+text: Update (19:10): Met Wangho outside the blood draw room at Gyeong-gwan General Hospital at 19:00 while Geumjae went inside for the DNA test. Keeping watch near the glass doors, I caught Wooje lurking behind an outpatient brochure pillar– either tailing Wangho or acting as a lookout. I also spotted Son Siwoo at the ER pharmacy desperately trying to push through an unsigned controlled-medication prescription with crumpled bills and loose change before bolting past me prior to security arriving. 
+
+
+---
+
+id: ch8_minseok_dm
+text: Update (08:18): Minseok messaged me on Instagram asking if I could bring Minhyung's belongings to university campus today since he feels safer meeting there than at his house.
+
+---
+
+id: ch8_twinskulls
+text: Update (12:04): Hyunjoon is terrified (?)  the Bunny Killer isn't even hiding anymore and will destroy this city.
+
+---
+
+id: ch8_dorm_moon
+text: Update (15:10): Moon Hyeonjun accused one of us of killing Minhyung and revealed he went to the police station to report looking through the window last night and seeing the Bunny Killer outside trying to get into the dorm before turning back once he spotted Moon inside. Moon pointed straight at our skipped classes and late absences, and declared he already found a new place and is heading to the university to transfer out today. If his testimony is real, the killer seems to have our dorm’s keys.
+
+
+---
+
+id: ch8_wangho_final
+text: Update (22:12): Geumjae's DNA results aren't out yet, and Wangho admitted he was mugged earlier today walking back from the market by a young guy with a kitchen knife who only took his watch and accessories, though Wangho swears he recognized those eyes from campus. He's too afraid of drawing police attention right now. (???0
+
+---
+
+id: ch9_hyunjun_guards
+text: Update (08:39): Hyunjun seems scared that there are guards near the dorms now? 
+
+---
+
+id: ch9_minseok_dm
+text: Update (08:44): Minseok asked for more things from Minhyung. 
+
+---
+
+id: ch9_library_ride
+text: Update (12:24): Drove to campus at noon with Minhyung's belongings. Inside the central library, I spotted Siwoo  hurrying away from a research terminal still displaying a chemical article. Minseok says he trusts me. 
+
+---
+
+id: ch6_wangho_night
+text: Update (22:08): Messaged Wangho back at 22:00 to tell him neither online records nor my police contacts turned up anything more about his brother, though I promised to do everything I can to persuade Geumjae into taking a DNA test just to give everyone peace of mind. Wangho opened up more than ever—admitting he feels lost, surprised I trusted him so fast, and grateful to finally speak freely with someone his own age without pressure or judgment. Turning in for the night now; there is still far too much left to uncover tomorrow.
+
+---
+
+id: ch7_wangho_night
+text: Update (19:51): Returned to Dorm 304 after the hospital. Wangho texted thanking me for coming and worried over not knowing when Geumjae's DNA results would come out; I told him lab matches can take a few days and urged him not to stress tonight. For a few moments that quiet closeness between us crept back in again before he said he was heading out to game with Wooje and we promised to talk tomorrow. Still—I can't shake what Wooje was actually doing lurking in that hospital hallway earlier, even if Wangho told me not to suspect him.
+
+---
+
+id: ch7_kang_night
+text: Update (19:56): Inspector Kang just sent a confidential email ordering me to meet him at precinct headquarters tonight—sending an unmarked unit to escort me quietly so nobody catches us together. They pulled the McDonald's security cameras along with CCTV from several nearby establishments and caught clear suspect movement. Heavy work ahead before dawn.
+
+---
+
+id: ch8_kang_keys_mail
+text: Update (22:02): Woke up around 10 PM in my bedroom at Dorm 304 thinking back to what Moon said—claiming the Bunny Killer has been visiting our dorm. I emailed Inspector Kang right away to ask whether police recovered Minhyung's dorm keys at the site where his body was found. If the keys weren't there, the Bunny Killer could have stolen them straight off Minhyung to enter Dorm 304 freely.
+
+---
+
+id: ch9_minseok_return
+text: Update (12:34): I locked Minseok's phone and returned it to the passenger seat right before he got back from the minimarket. When we parked outside his building, he didn't move to leave—he looked straight at me and said he knows I'm investigating everything. He swore he's someone I can trust, that the Bunny Killer took away two people he loved deeply and scarred him mentally and physically, and that all he wants is revenge and an end to this nightmare. I couldn't risk blowing my cover, so I stayed silent. Before stepping out toward his house, his voice dropped lower than usual: 'I'll give you one more chance.'
+
+---
+
+id: ch9_wangho_dna
+text: Update (14:18): Back at the dorm at 14:00, Wangho messaged me in complete shock—the DNA test came back positive. Geumjae is really his missing younger brother. I had to talk him down from confronting Geumjae or tipping off the woman raising him; if Geumjae was kidnapped or bought, she's directly tied to a major crime and could put both of them in danger if she realizes Wangho knows. Wangho asked me to come over to his place right away to calm down and show me a few things. I agreed to stop by briefly before heading back to my own investigation.
+
+---
+
+id: ch9_night
+text: Update (22:00 — Wangho's Residence): Han Wangho received the DNA test results. The lab report came back positive for a sibling match with Geumjae. I carried out a detailed visual inspection of the document (letterhead, formatting, signatures, and protocol data): at first glance, no formal irregularities or obvious signs of tampering were detected. The paperwork appears legitimate. Despite the documentary validation, I maintain strong analytical reservations. There is a dissonance in the timeline and broader context that triggers a manipulation alert. I chose not to voice my suspicions for now: the subject (Wangho) is in a state of extreme emotional vulnerability and euphoria. An immediate challenge without solid material evidence would destabilize him. I spent the afternoon at the subject's residence. He showed me personal files, childhood photos, and health records from his original family. During the review of the infant photographic material, I performed a preliminary phenotypic comparison. I found no anatomical correspondence or distinct facial markers between the child in the photos and Geumjae's current bone structure. However, the visual examination was superficial. I need to investigate this further.
+
+---
+
+id: ch10_wooje_dm
+text: 18:00 Update: Woke up from a heavy sleep to an Instagram DM from Wooje asking if I know where Wangho went. He hasn't heard from him either—guessing he might be with Dohyeon—and added that his friend Suhwan isn't answering his phone either.
+
+---
+
+id: ch10_suhwan_arrest
+text: 18:35 Update: Checked the spots Wangho usually goes around town—no sign of him anywhere. Walking back through the residential lane past Suhwan's house, I saw two patrol cars outside with flashing lights. Suhwan's grandmother and Jaehyuk were pleading with two officers out front while the third officer pushed Suhwan into the back of the lead cruiser, with the second car waiting just meters behind. I stayed back in the shadows and didn't intervene—just logged every detail mentally.
+
+---
+
+id: ch10_minseok_suhwan
+text: 18:42 Update: Messaged Minseok on Instagram to let him know Suhwan was arrested right in front of his grandmother and Jaehyuk. Minseok said Wooje had just texted him saying Suhwan had vanished. When he asked what I needed to know about his friends and offered access to his phone, he dropped his WhatsApp number so he could send everything directly.
+
+---
+
+id: ch10_minseok_pdf
+text: 18:52 Update: Moved over to WhatsApp with Minseok. Within minutes he sent over a compiled PDF covering Jihoon, Kyu, Hyunjoon, Wooje, Dohyeon, Suhwan, and Jaehyuk—laying out how they met, how close they actually are, their routines, schedules, and who hangs out with who.
+
+---
+
+id: ch10_wangho_night
+text: 20:42 Update: After going through Minseok's files back at the dorm, Wangho finally checked his phone at 20:14. He spent the day walking with Geumjae while his parents were in Seoul for work and learned Geumjae's birth certificate lists July 2006 (only months off from Wangho's brother in December 2005) and that his mom told him he was adopted from a shelter in late 2009 with no info on his biological parents. Even more alarming, Wangho remembered Geumjae's mother told him on move-in day that she knew the original killer—having worked at her house around that time before moving away well before 2008—and claimed she had a son Wangho's age who died at the beach in 2002. If that son didn't actually die, he could be our killer. Heading to the police station to dig into her past and open a formal case.
+
+---
+
+id: ch10_minseok_spy
+text: 21:16 Update: Minseok messaged again at 21:00 asking if I had read his file and ended up sending me 'Spy'—a cloned remote-sync app mirroring his own WhatsApp chats—so I can check his conversations whenever I want. He even teased that he knows I looked through his phone earlier, calling me slick and a stalker while offering full access to help dig up any leads among his friends.
+
+---
+
+id: ch11_suhwan_x
+text: 11:09 Update: After reading Wooje and Minseok's messages about Suhwan vanishing, something clicked and I checked Suhwan's X profile. Scrolling back 330 days, I found a post where Suhwan wrote that he was registered way later because his grandma supposedly 'lost' his birth certificate—and Jihoon joked asking how anyone loses a whole birth certificate. Geumjae's birth certificate was altered from December 2005 to July 2006. Now Suhwan turns out to have been registered late too. I screenshotted the post immediately. Could Suhwan be connected to this case?!
+
+---
+
+id: ch11_eunhee
+text: 11:46 Update: Back at the precinct connecting the birth certificate discrepancies and Suhwan's disappearance, I overheard Geumjae's adoptive mother—Shin Eunhee—in the main hall demanding to keep her restraining order against Wangho. I stepped out and quietly suggested Inspector Kang review her file with me before letting her walk away. During questioning, she insisted Geumjae's adoption was completely legal and claimed her biological son's body was never found at the beach in 2002—saying she'd rather believe he drowned than think someone evil took him.  What if she didn't just lose a child in 2002, what if she took Wangho's brother too, and her biological son is alive and behind the killings? Kang decided to let her leave under unmarked police surveillance so she lowers her guard and makes a mistake. Worse, housing registry records show Eunhee was the very last resident to move back onto that block—just one week before the band garage arson started the murders again. When I asked about her missing son's birth certificate, Kang said she claimed she destroyed all his documents years ago. 
+
+---
+
+id: ch11_wangho_afternoon
+text: 16:40 Update: At 16:15, right as I reached out to Wangho, he messaged at the exact same instant in a panic—Geumjae had just texted him that Shin Eunhee snapped and ordered him to pack his bags to leave town. I calmed Wangho down and explained that Eunhee came by the precinct earlier and that an unmarked police cruiser is already set to tail her every move. When I laid out our suspicion that her biological son from 2002 might still be alive—fitting the 26–30 age range on our dossiers (Dohyeon, Hyunjoon, Junho, Sohee, Jaehyuk, Kiin, Minah, Siwoo, Haeun, Jinseong, Jiu, and Kwanghee), though anyone can falsify an age on paper. I asked him to send over the clinic's online DNA test file, and he forwarded both pages of the GGUH Labs full-siblings DNA analysis report.
+
+---
+
+id: ch11_minseok_investigate
+text: 18:28 Update: Messaged Minseok at 18:23 instructing him to casually reach out to Jihoon—first to feel out what Suhwan had been mixed up in or where he might be hiding, and then to slip in a question about Siwoo supposedly being spotted at the hospital and whether he is sick or on heavy medication. Minseok agreed to probe Jihoon right away while I monitor the conversation through Spy.
+
+---
+
+id: ch11_kang_father_mail
+text: 18:29 Update: We cannot let Shin Eunhee slip out of town while claiming all her missing son's documents were destroyed. I emailed Inspector Kang urging him to approach Geumjae's father separately and push him hard for information about their biological son—his real birth year, any hidden records or photos, and what really happened in 2002—because getting answers on that boy right now is crucial.
+
+---
+
+id: ch11_spy_jihoon
+text: 18:39 Update: Monitoring Minseok's cloned WhatsApp live via Spy paid off. At 18:30, Minseok messaged Jihoon asking about Suhwan—and Jihoon admitted he had just spoken with Suhwan and is currently on his way with Mingyu to meet him and bring food and supplies. Jihoon refused to share the location and warned Minseok to stay put with Wooje. When Minseok slipped in the question about Siwoo acting strange at the hospital or taking heavy medication, Jihoon claimed he had no clue and had never heard anything about that before heading out to meet Suhwan.
+
+---
+
+id: ch11_spy_kyu
+text: 18:46 Update: At 18:40, right after Jihoon stopped replying, Kyu messaged Minseok on Spy in a panic; saying Jihoon vanished too and that Dohyeon is lurking outside Kyu's house right now. 
+
+---
+
+id: ch11_minseok_kyu_alert
+text: 18:53 Update: At 18:47, Since I'm still tracking Jihoon and Mingyu's trail to Suhwan, we split up: Minseok is covering Kyu and promised to update me as soon as he gets inside—or call me first if anything goes wrong.
+
+---
+
+id: ch11_kyu_rescue
+text: 19:43 Update: Over the line, I heard the Bunny Killer smash down the locked bathroom door where Minseok and Kyu were hiding—before a heavy blow hit the floor and Dohyeon's voice told them to run downstairs and call the police. I screeched up outside just in time to see the Bunny Killer leap from the upper window into the woods with Dohyeon sprinting right after him. Kyu and Minseok broke into a furious argument on the sidewalk before I forced Minseok to stay with Kyu and take him straight to the police station.
+
+---
+
+id: ch11_night_minseok
+text: 23:20 Update: Hours of searching the woods turned up no sign of the Bunny Killer, though we found a body near the entrance of the trees. 
+
+
+
+---
+
+id: ch12_spy_suhwan
+text: 04:19 Update: Reading Suhwan's Spy messages changed the entire board. Mingyu is a suspect ?
+
+---
+
+id: ch12_spy_jihoon
+text: 04:31 Update: Pressed on where Mingyu went, Jihoon admitted Mingyu is probably at Jaehyuk's house, spiraling badly and terrified he might hurt himself after everything happening to Suhwan. 
+
+---
+
+id: ch12_nov1_news
+text: 07:30 Update: Police confirmed they found the bodies of both Park Dohyeon and Park Jinseong in the woods. Dohyeon's cause of death appeared to be trauma from falling from height onto unstable terrain, while Jinseong died from a direct fatal wound. Because the victims and methods of killing no longer follow any strict pattern, investigators openly doubt the killer is acting alone.
+
+
+
+---
+
+id: ch12_kang_jaewon_mail
+text: 16:05 Update: Inspector Kang replied after reaching out to Geumjae's father, Shin Jaewon, separately—forwarding Jaewon's formal submission detailing how their biological son, Shin Seungmin, vanished at the coast twenty-two years ago while the housekeeper was employed by their family, along with hospital birth records, baby footprints, and childhood photographs. Kang asked me to come down to the precinct immediately so we can examine the documents together in person.
+
+---
+
+id: ch12_spy_hyunjun
+text: 17:15 Update: Hyunjoon has been tailing me for days—he spotted me at the sharehouse and caught me outside Jaehyuk's front door before chasing me back to campus. I cant lose time right now so I’m letting Minseok deal w him. 
+
+---
+
+id: ch12_spy_suhwan_evening
+text: 19:20 Update: At 19:00, Suhwan got signal again after Jaehyuk brought him a portable battery and texted Minseok. He said Hyunjoon had just run into them panicking that I'm the killer, while Suhwan insisted it is Mingyu and declared he is heading straight to Siwoo's place to confront him instead of leaving town. Worse still—Suhwan confessed to Minseok that he was the one who killed Jinseong, claiming Jinseong charged at him with a knife and he acted in self-defense. 
+
+---
+
+id: ch12_spy_kyu
+text: 21:22 Update: Minseok sent increasingly desperate messages pleading for any sign that he was safe, but Kyu never read or answered a single one.
+
+
+
+

@@ -1,0 +1,91 @@
+# WhatsApp Script — Chapter 9 Morning Dormitory Watch (08:37, after closing Inspector Kang's email)
+# Hyunjoon texts Sanghyeok unsettled about police guards patrolling the college dorms.
+
+id: hyunjun
+chapter: 9
+order: 1
+trigger: ch9_kang_mail_read
+name: Hyunjoon
+number: +82 10-8812-3041
+avatar: hyunjun
+unread: 1
+
+---
+sender: them
+time: 08:37
+initial: true
+text: Did you see?
+
+---
+sender: me
+time: 08:37
+text: What?
+
+---
+sender: them
+time: 08:38
+delay: 2800
+text: Apparently the police sent guards to watch over the college dorms. They're patrolling all the blocks, especially ours... these guys creep me out.
+
+---
+sender: me
+time: 08:38
+text: You should feel safer now.
+
+---
+sender: them
+time: 08:39
+delay: 2600
+text: Honestly, I feel like I'm being watched all day.
+
+---
+sender: them
+time: 08:39
+delay: 2500
+text: I really don't like having guards hovering around every corner. Makes it hard to even step out for a minute without someone staring at your back.
+
+---
+sender: me
+time: 08:40
+text: They're just doing their job after everything that happened.
+
+---
+sender: them
+time: 08:40
+delay: 2700
+text: Yeah, I know. Still, having them around all the time just puts me on edge.
+
+---
+sender: them
+time: 08:41
+delay: 2900
+text: I've been feeling really sick lately too... like my stomach is constantly twisting and I can barely keep anything down.
+
+---
+sender: them
+time: 08:41
+delay: 2600
+text: Haven't slept properly in days either. Every little sound outside makes me jump.
+
+---
+sender: them
+time: 08:41
+delay: 2400
+text: I really need them gone, it's honestly scary having them right outside our door like that.
+
+---
+sender: me
+time: 08:42
+text: Are you sure you're okay? Maybe you should get some rest today.
+
+---
+sender: them
+time: 08:42
+delay: 2800
+text: Hard to rest when your own head won't shut up and there are uniformed eyes everywhere you look.
+
+---
+sender: them
+time: 08:43
+delay: 2400
+text: Anyway... don't mind me. Just needed to vent before I lose it in here.

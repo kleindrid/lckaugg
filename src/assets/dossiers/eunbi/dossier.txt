@@ -1,0 +1,16 @@
+id: eunbi
+name: Kwon Eunbi
+age: 22
+role: Psychology Junior · Campus Resident
+residence: Dorm 600 · Riverside Annex
+attendedParty: false
+status: alive
+alibi: Stayed in Dorm 600 all night on a video call with family; roommate corroborated she never left the floor.
+interrogationSummary: Acquainted with Moon Hyeonjun through general-education seminars. Contacted campus security after seeing police tape near the upper dorm path Saturday morning.
+detectiveNotes: Routine witness check complete; no link to the villa gathering.
+
+---
+chapter: 4
+time: Oct 25 · 13:50
+title: Campus Departure Notice
+text: Packed belongings at Dorm 600 after family insisted she return home until checkpoints along Seongnam-ro clear.

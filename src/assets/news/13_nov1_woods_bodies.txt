@@ -1,0 +1,29 @@
+id: nov1-woods-murders
+order: 13
+source: gyeonggwan-herald.kr · Breaking Crime
+headline: CITY ON CONTINUOUS ALERT AFTER OCT 31 CHAOS: BODIES OF PARK DOHYEON AND PARK JINSEONG FOUND IN WOODS AS POLICE DOUBT LONE KILLER
+byline: By Kim K. & Jang Yoora · Gyeong-gwan Crime Desk (Sunday, Nov 1 · 07:30)
+
+---
+heading: TWO MORE BODIES RECOVERED AFTER HALLOWEEN NIGHT CHAOS
+text:
+SEONGNAM-RO, GYEONG-GWAN — Gyeong-gwan woke up to deepening panic Sunday morning after police confirmed that the bodies of two more young men—26-year-old Park Dohyeon and 28-year-old university student Park Jinseong—were discovered in separate sectors of the dense woods following the chaotic events of October 31st.
+
+Saturday had already left the city reeling after an ambushed police transport left three officers fatally shot—one in the front cruiser and two others in a second cruiser a few meters behind followed by a violent night-time intrusion at a residence bordering the treeline. Search units swept the wooded ridge for hours until dawn before forensic teams sealed off two distinct recovery sites.
+
+---
+heading: CONTRASTING CAUSES OF DEATH CHALLENGE LONE-KILLER THEORY
+text:
+Preliminary coroner findings have raised urgent new questions inside Central Precinct. Investigators stated that Park Dohyeon's cause of death appeared to be a fall from height across steep, unstable terrain deep in the woods, resulting in fatal trauma.
+
+By contrast, Park Jinseong died from a direct fatal wound, with forensic examiners noting no sign of an accidental fall or terrain impact. Detectives say the stark differences in causes of death, victim profiles, and crime locations have forced investigators to doubt whether the Bunny Killer is acting alone, as there no longer appears to be any strict pattern of victims or methods.
+
+---
+heading: CITY REMAINS ON CONTINUOUS HIGH ALERT
+text:
+With deaths across Gyeong-gwan now spanning targeted arson, precise stabbings, the fatal shooting of three police officers, a lethal wound, and a deadly plunge in the woods, authorities warned that one killer—or multiple accomplices—may still be moving freely around the city.
+
+Gyeong-gwan remains on continuous high alert this morning. Armed checkpoints remain active along Seongnam-ro and every access road bordering the woods, university classes stay suspended indefinitely, and officials are urging all residents to remain indoors and lock every entrance.
+
+
+

@@ -1,0 +1,565 @@
+# Case Victims Registry — Updated Chapter by Chapter
+# Tracks every confirmed/presumed victim across chapters as Sanghyeok uncovers updates.
+
+exactChapter: 1
+unless_trigger: ch1_burned_vehicle
+title: Victims Registry — Case Log
+updatedAt: Oct 22 · 04:00
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+
+---
+
+exactChapter: 1
+trigger: ch1_burned_vehicle
+title: Victims Registry — Case Log
+updatedAt: Oct 22 · 23:55
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+---
+
+exactChapter: 2
+title: Victims Registry — Case Log
+updatedAt: Oct 23 · 08:30
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+---
+
+exactChapter: 3
+if_alive: minhyung
+title: Victims Registry — Case Log
+updatedAt: Oct 24 · 08:00
+body: GYEONG-GWAN CASE — VICTIM REGISTRY
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+---
+
+exactChapter: 3
+if_dead: minhyung
+title: Victims Registry — Case Log
+updatedAt: Oct 24 · 10:15
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+---
+
+exactChapter: 4
+title: Victims Registry — Case Log
+updatedAt: Oct 25 · 08:30
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+---
+
+exactChapter: 5, 6
+title: Victims Registry — Case Log
+updatedAt: Oct 25 · 21:20
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+
+---
+
+exactChapter: 7
+unless_trigger: ch7_minseok_statement
+title: Victims Registry — Case Log
+updatedAt: Oct 27 · 08:00
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+
+---
+
+exactChapter: 7
+trigger: ch7_minseok_statement
+title: Victims Registry — Case Log
+updatedAt: Oct 27 · 10:05
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+
+---
+
+exactChapter: 8
+unless_trigger: ch8_twinskulls
+title: Victims Registry — Case Log
+updatedAt: Oct 28 · 06:15
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+
+---
+
+exactChapter: 8
+trigger: ch8_twinskulls
+title: Victims Registry — Case Log
+updatedAt: Oct 28 · 12:00
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+
+---
+
+exactChapter: 9
+title: Victims Registry — Case Log
+updatedAt: Oct 29 · 08:35
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+---
+
+exactChapter: 10
+if_alive: moon
+title: Victims Registry — Case Log
+updatedAt: Oct 30 · 03:45
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+
+---
+
+exactChapter: 10
+if_dead: moon
+title: Victims Registry — Case Log
+updatedAt: Oct 30 · 09:45
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+DORMITORY BLOCK 304 (Oct 30 · 09:45)
+- Moon Hyeonjun (23) — Cause of death: Homicide by sharp force injury (heavy blood loss; entrance guards vanished overnight)
+
+
+---
+
+exactChapter: 11
+unless_trigger: ch11_spy_wooje_suhwan
+title: Victims Registry — Case Log
+updatedAt: Oct 31 · 10:50
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+DORMITORY BLOCK 304 (Oct 30 · 09:45)
+- Moon Hyeonjun (23) — Cause of death: Homicide by sharp force injury (heavy blood loss; entrance guards vanished overnight)
+
+
+
+---
+
+exactChapter: 11
+trigger: ch11_spy_wooje_suhwan
+title: Victims Registry — Case Log
+updatedAt: Oct 31 · 10:54
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+DORMITORY BLOCK 304 (Oct 30 · 09:45)
+- Moon Hyeonjun (23) — Cause of death: Homicide by sharp force injury (heavy blood loss; entrance guards vanished overnight)
+
+
+HIJACKED POLICE TRANSPORT (Oct 30–31)
+- GGPD Front Cruiser Officer — Cause of death: Fatal gunshot wound in the front cruiser with detainee Suhwan (detainee vanished)
+- GGPD Rear Cruiser Officer #1 — Cause of death: Fatal gunshot wound in the back cruiser a few meters behind the first cruiser
+- GGPD Rear Cruiser Officer #2 — Cause of death: Fatal gunshot wound in the back cruiser a few meters behind the first cruiser
+
+
+
+---
+
+exactChapter: 12
+if_alive: dohyeon
+title: Victims Registry — Case Log
+updatedAt: Nov 1 · 07:00
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+DORMITORY BLOCK 304 (Oct 30 · 09:45)
+- Moon Hyeonjun (23) — Cause of death: Homicide by sharp force injury (heavy blood loss; entrance guards vanished overnight)
+
+
+HIJACKED POLICE TRANSPORT (Oct 30–31)
+- GGPD Front Cruiser Officer — Cause of death: Fatal gunshot wound in the front cruiser with detainee Suhwan (detainee vanished)
+- GGPD Rear Cruiser Officer #1 — Cause of death: Fatal gunshot wound in the back cruiser a few meters behind the first cruiser
+- GGPD Rear Cruiser Officer #2 — Cause of death: Fatal gunshot wound in the back cruiser a few meters behind the first cruiser
+
+
+---
+
+exactChapter: 12
+if_dead: dohyeon
+title: Victims Registry — Case Log
+updatedAt: Nov 1 · 07:30
+body: GYEONG-GWAN CASE — VICTIM REGISTRY 
+
+ALLSTAR BAND (Sept 20 · Rehearsal Garage Arson & Murders)
+- Hwang Mina (20) — Cause of death: Smoke inhalation asphyxiation
+- Choi Jiwon (22) — Cause of death: Smoke inhalation asphyxiation
+- Park Taemin (21) — Cause of death: Prolonged physical torture and fatal blood loss
+- Kang Seojin (23) — Cause of death: Fatal stab wound to the chest prior to ignition
+- Yoon Hajun (21) — Cause of death: Prolonged physical torture and fatal blood loss
+
+
+GYEONG-GWAN PARK SECTOR (Oct 22 · 23:45)
+- Elderly Female Resident — Cause of death: Burned alive inside locked car (intentional accelerant arson)
+
+SEONGNAM RIDGE WOODS —  VILLA PERIMETER (Oct 24 · 08:30)
+- Lee Minhyung (24) — Cause of death: Blunt-force trauma 
+
+
+PRECINCT CHIEF RESIDENCE (Oct 25 · Pre-Dawn)
+- Chief Lieutenant (58) (Homicide Task Force) — Cause of death: Fatal assault injuries during targeted home intrusion
+- Chief Lieutenant's Wife (55)  — Cause of death: Fatal assault injuries during targeted home intrusion
+
+ABANDONED OUTSKIRTS (Oct 26 Night)
+- Kim Kwanghee (29) — Status: Missing / Presumed Dead (According to statement.) Cause of death: Firearm projectile injury
+
+
+CAMPUS WOODS (Oct 28 · 03:48)
+- TwinSkulls Host #1 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+- TwinSkulls Host #2 (@TwinSkullsLive) — Cause of death: Precise, fatal stab wounds inside camping tent
+
+DORMITORY BLOCK 304 (Oct 30 · 09:45)
+- Moon Hyeonjun (23) — Cause of death: Homicide by sharp force injury (heavy blood loss; entrance guards vanished overnight)
+
+
+HIJACKED POLICE TRANSPORT (Oct 30–31)
+- GGPD Front Cruiser Officer — Cause of death: Fatal gunshot wound in the front cruiser with detainee Suhwan (detainee vanished)
+- GGPD Rear Cruiser Officer #1 — Cause of death: Fatal gunshot wound in the back cruiser a few meters behind the first cruiser
+- GGPD Rear Cruiser Officer #2 — Cause of death: Fatal gunshot wound in the back cruiser a few meters behind the first cruiser
+
+SEONGNAM WOODS RECOVERY SITES (Nov 1 · 07:30)
+- Park Dohyeon (26) — Cause of death: Severe blunt-force trauma from fatal fall across steep, unstable terrain in the woods
+- Park Jinseong (28) — Cause of death: Direct fatal wound inside the woods.
+

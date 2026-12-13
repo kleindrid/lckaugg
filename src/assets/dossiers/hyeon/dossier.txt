@@ -1,0 +1,10 @@
+id: hyeon
+name: Go Hyeon
+age: 23
+role: Economics Junior · Party Guest
+residence: Dorm 400 · South Annex
+attendedParty: true
+status: alive
+alibi: Arrived with two Economics classmates at 22:30 and claimed he left on foot toward the bus stop at 00:50; Dorm 400 access log shows entry at 01:14.
+interrogationSummary: Stayed around the indoor bar counter all night, claiming the villa was too loud to hear anything outside along the back fence. Denied stepping out near the driveway before leaving.
+detectiveNotes: Dorm swipe record confirms 01:14 arrival, but another guest's clip catches him still near the indoor bar at 01:02—leaving only 12 minutes to cross town on foot, which does not match his 00:50 departure claim. Needs follow-up on whether someone gave him a ride or he stepped out toward the side driveway earlier.

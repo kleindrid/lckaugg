@@ -1,0 +1,43 @@
+# Hyunjoon — Instagram Posts
+# Edit Caption (or Description), Likes, and Comments below.
+# Comment format: accountId | Author Name | ig_handle | time | Comment text
+
+Chapter: 15
+Location: Campus Sidewalk
+Time: 1 DAY AGO
+Likes: 194
+Saved: false
+Image: /assets/media/hyunjuninstapost_cb9bf917.jpg
+Palette: #334155, #1e293b, #94a3b8
+Caption: stopped on my walk to campus and ended up staring at these two for ten minutes
+Comments:
+minseok | Minseok | rminseokk | 22h | wait 😭
+eunji | Choi Eunji | eunji.care | 19h | didn't know you were a cat person hyunjoon!!
+
+
+---
+Chapter: 15
+Location: Gyeong-gwan
+Time: 4 DAYS AGO
+Likes: 342
+Saved: false
+Image: /assets/media/hyunjuninstapostthanksfriends_5ce8b00c.jpg
+Palette: #18181b, #27272a, #f59e0b
+Caption: thanks, friends. we still think about you every day. 🕯️
+Comments:
+minseok | Minseok | rminseokk | 4d | always with us. 🤍
+wooje | Wooje | wooje.days | 3d | missing them so much.
+eunji | Choi Eunji | eunji.care | 3d | sending you warmth, hyunjoon.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Location: Commercial St Gift Shop
+Time: 36 DAYS AGO
+Likes: 112
+Saved: false
+Image: /assets/media/hyunjunpost1_f2665dcd.jpg
+Palette: #475569, #0f172a, #334155
+Caption: 
+Comments:
+eunji | Choi Eunji | eunji.care | 35d | Cute!! 
+hyunjun | Hyunjoon | hyunjoon.c00 | 5d | tysm!

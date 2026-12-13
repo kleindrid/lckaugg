@@ -1,0 +1,62 @@
+# Chapter 9 — Minseok's Return & Quiet Ride Home (12:34)
+
+id: narration-ch9-minseok-return
+chapter: 9
+title: Outside His Building — One More Chance
+location: Outside Minseok's Building
+dateTime: Thu, Oct 29 · 12:34
+summary: Sanghyeok locks Minseok's phone and sets it back on the passenger seat seconds before he returns from the minimarket. Outside his building, Minseok drops his detached act—admitting he knows Sanghyeok is investigating, swearing he only wants revenge for the two people he lost, and giving Sanghyeok one more chance.
+image: /assets/media/onemorechance_91dbc1ae.jpg
+
+---
+kind: narration
+text: Minseok was coming back, carrying a plastic bag in his hand. Before the boy's hand could touch the door handle, Sanghyeok locked the phone screen and set it back onto the passenger seat exactly as it had been.
+
+---
+kind: narration
+text: When Minseok got inside, Sanghyeok shifted into drive and continued the ride in complete silence, processing the weight of those revelations.
+
+---
+kind: narration
+text: Upon parking in front of Minseok's building, the boy didn't move to get out. He stared at Sanghyeok with his wide eyes.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “I know you're investigating all of this.”
+
+---
+kind: narration
+text: Minseok's voice was steady, stripped of the dissociation from earlier. Sanghyeok kept up the mask of a confused student, slowly turning his face toward him.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “What are you talking about?”
+
+---
+kind: narration
+text: Minseok gave a sad smile, shaking his head.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “It's okay... I figured you wouldn't believe me. But I'm someone you can trust. And I want to help.”
+
+---
+kind: dialogue
+speaker: Minseok
+text: “Because the Bunny Killer took away two people I loved deeply... and hurt me both mentally and physically. I just want to get revenge for all of this and put an end to this whole story.”
+
+---
+kind: narration
+text: His sincerity left Sanghyeok speechless. There, in front of Minseok's unmistakable pain, his facade of an indifferent student wavered. Unable to confirm anything, afraid of compromising his mission, he simply remained silent.
+
+---
+kind: dialogue
+speaker: Minseok
+text: “I'll give you one more chance.”
+
+---
+kind: narration
+text: Minseok finished in a voice deeper than usual, and stepped out of the car toward his house.

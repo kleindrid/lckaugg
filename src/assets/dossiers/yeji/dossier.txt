@@ -1,0 +1,10 @@
+id: yeji
+name: Hwang Yeji
+age: 25
+role: Autonomous Hairstylist · Party Guest
+residence: Gyeong-gwan Old District
+attendedParty: true
+status: alive
+alibi: Attended the villa gathering from 22:30 until 00:55; called a rideshare from the main gate and paid via app at 01:02.
+interrogationSummary: Recalled seeing Siwoo and Dohyeon step away from the music deck around midnight and noted that a side gate behind the hedges was left propped open with a brick.
+detectiveNotes: Rideshare dispatch confirms pickup at main avenue outside the villa at 01:02.

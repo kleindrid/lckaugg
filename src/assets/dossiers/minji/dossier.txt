@@ -1,0 +1,10 @@
+id: minji
+name: Im Minji
+age: 24
+role: Nursing Senior · Party Guest
+residence: Dorm 600 · Riverside Annex
+attendedParty: true
+status: alive
+alibi: Arrived at Dohyeon's villa around 22:15 with Kwanghee's club circle and left at 00:40; convenience store CCTV near Dorm 600 logged her at 01:02.
+interrogationSummary: Told officers the patio lights flickered off earlier than usual and remembered Kwanghee joking that nobody could sneak past a hundred guests at the villa.
+detectiveNotes: Store CCTV and Dorm 600 keycard verify return before 01:15.

@@ -1,0 +1,20 @@
+id: ch9-kang-keys-reply-mail
+type: inbox
+from: Inspector Kang Minhyeok · GGPD
+email: kang.minhyeok@ggpd.gov.kr
+subject: Re: Urgent Question: Lee Minhyung Crime Scene & Dorm 304 Keys
+preview: Only Minhyung's phone was found hidden inside an inner coat pocket—no dorm keys or other items are listed on the scene reports.
+time: 08:35
+unread: true
+body: Officer Lee Sanghyeok,
+
+I reviewed the crime scene property log and forensics inventory from Lee Minhyung's case first thing this morning.
+
+The only item recovered on Minhyung's body was his cell phone—it was well hidden inside an inner pocket of his coat, almost as if he knew he was going to be attacked and tried to keep it concealed. There is no mention of dorm keys or any other objects anywhere in the reports.
+
+You make a very good point. If his Dorm 304 keys weren't at the scene, the Bunny Killer could have taken them straight off him. Also, the police are already aware of Moon Hyeonjun's report from yesterday, and extra security measures have been set around the college dormitories starting this morning.
+
+Stay alert and watch your back inside the dorm.
+
+Inspector Kang Minhyeok
+Special Investigation Unit · Gyeong-gwan

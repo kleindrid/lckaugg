@@ -1,0 +1,225 @@
+# Chapter 8 — Dorm 304 Afternoon Confrontation (Moon's Accusation)
+
+id: narration-ch8-dorm-moon
+chapter: 8
+title: Dorm 304 — Moon's Accusation
+location: Dorm 304 · Living Room
+dateTime: Wed, Oct 28 · 15:00
+summary: Returning to Dorm 304 exhausted at 15:00, Sanghyeok and Hyunjoon are confronted by Moon, who accuses them of being the Bunny Killer, admits he reported seeing the Bunny Killer through the window trying to get into the dorm, and declares he is moving out today.
+image: /assets/media/moonsacusation_98d47330.jpg
+
+---
+kind: narration
+text: Afternoon sunlight angled through the gaps in the blinds, painting pale stripes across the worn rug of the dorm living room. Sanghyeok lay stretched out on the sofa with an arm draped over his eyes, trying to recover the hours lost at the precinct, while Hyunjoon typed hard on his laptop in the corner armchair.
+
+---
+kind: narration
+text: Sanghyeok was just about to give in to exhaustion when the front door lock turned abruptly.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Hey, where were you?”
+
+---
+kind: narration
+text: Hyunjoon looked up from his computer, but Moon walked straight past without answering, his expression shut down and his footsteps heavy.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Moon, I'm talking to you.”
+
+---
+kind: narration
+text: Moon stopped in the middle of the living room, breathing hard, his eyes locked onto them with a harshness that didn't fit his usual reserved manner.
+
+---
+kind: dialogue
+speaker: Moon
+text: “What is it that you want?”
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Whoa—what's wrong? What happened?”
+
+---
+kind: narration
+text: Moon let out a dry, humorless laugh and took a step forward.
+
+---
+kind: dialogue
+speaker: Moon
+text: “I'm the one asking. What the hell is going on?”
+
+---
+kind: narration
+text: Hyunjoon blinked in confusion, slowly closing the laptop on his lap.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “What are you talking about?”
+
+---
+kind: narration
+text: Sanghyeok lifted his arm off his face, propping an elbow on the sofa cushion, his eyes half-narrowed as he sized up the sudden tension in the room.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “What are you talking about?”
+
+---
+kind: dialogue
+speaker: Moon
+text: “Which one of you killed Minhyung, huh?”
+
+---
+kind: narration
+text: Moon snapped the question out, his voice loaded with a mix of pent-up anger and paranoia.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Moon, are you losing your mind?”
+
+---
+kind: narration
+text: Hyunjoon shrank back slightly in the armchair, visibly shaken.
+
+---
+kind: dialogue
+speaker: Moon
+text: “Shut up. I'm not the crazy one here.”
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Moon, why are you talking like this?”
+
+---
+kind: dialogue
+speaker: Moon
+text: “Don't play dumb. I know the Bunny Killer is one of you.”
+
+---
+kind: narration
+text: Hyunjoon shook his head in disbelief.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “What???”
+
+---
+kind: dialogue
+speaker: Moon
+text: “Doesn't matter anymore. I already told the police the Bunny Killer lives in this house.”
+
+---
+kind: narration
+text: Hyunjoon's eyes went wide, the color draining slightly from his face.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “What? Moon, you were at the police station?”
+
+---
+kind: dialogue
+speaker: Moon
+text: “I was, and I told them everything I saw. Last night I looked through the window and saw the Bunny Killer right outside trying to get into the dorm. He only turned back and left when he saw me awake.”
+
+---
+kind: narration
+text: Hyunjoon let his laptop slip slightly to the side and shot to his feet in an impulse, raising both hands defensively.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “I can't believe you actually think it's us, Moon. Oh my god, they already think I'm a suspect! Why did you do that, Moon?”
+
+---
+kind: narration
+text: Hyunjoon began trembling, tears welling up as he started to cry.
+
+---
+kind: dialogue
+speaker: Moon
+text: “The Bunny Killer only comes in here to change clothes. I know it—it's one of you.”
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Moon, look—look at me. I would never do those things!”
+
+---
+kind: dialogue
+speaker: Moon
+text: “Don't come near me, Hyunjoon.”
+
+---
+kind: narration
+text: Moon's voice cut sharply enough to make Sanghyeok lose his patience. 
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Hey—what's going on here?”
+
+---
+kind: narration
+text: Moon turned his face toward him, pointing a finger almost like a direct accusation.
+
+---
+kind: dialogue
+speaker: Moon
+text: “You guys keep skipping college, and whenever I get back home you aren't here. And the very next day the homicide hits the news.”
+
+---
+kind: narration
+text: Sanghyeok kept his posture calm on the outside, though his gaze remained cold.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “You aren't thinking straight.”
+
+---
+kind: dialogue
+speaker: Moon
+text: “I already found a house. I'm leaving here today.”
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Why are you doing this, Moon?”
+
+---
+kind: narration
+text: Hyunjoon insisted, his voice cracking between shock and desperation.
+
+---
+kind: dialogue
+speaker: Moon
+text: “I'm going to the university to request a release from the dorm. I want distance from you both.”
+
+---
+kind: narration
+text: Moon turned his back without waiting for an answer and hurried toward his bedroom, leaving the door ajar behind him. Hyunjoon stood still in the center of the living room, looking from the bedroom door back to Sanghyeok, lost.
+
+---
+kind: dialogue
+speaker: Hyunjoon
+text: “Sanghyeok, what now?”
+
+---
+kind: narration
+text: Sanghyeok exhaled slowly, easing himself back onto the sofa with a tired and uninterested expression, hiding behind his student mask any real concern over what Moon might have just told the police.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “He's rattled. Just leave him alone.”

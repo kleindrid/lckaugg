@@ -1,0 +1,10 @@
+id: yujin
+name: Seo Yujin
+age: 21
+role: Design Junior · Campus Witness
+residence: Dorm 500 · East Courtyard
+attendedParty: false
+status: alive
+alibi: Remained inside Dorm 500 preparing midterm studio boards with roommates; floor swipe records show no late-night departures.
+interrogationSummary: Recalled spotting Moon and another Dorm 304 resident talking tensely outside the Arts Building earlier that week before both walked off in separate directions.
+detectiveNotes: Consistent with campus camera footage near the Arts walkway. Witness cleared of involvement.

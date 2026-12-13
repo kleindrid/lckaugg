@@ -1,0 +1,38 @@
+id: j32
+chapter: 8
+title: Overnight CCTV Log
+date: Wednesday, Oct 28
+mood: Exhausted
+prefilledText: Just walked out of the police precinct as the sun started rising. Spent the entire night with Inspector Kang going frame by frame through the surveillance footage pulled from McDonald's and the surrounding streets.
+
+[McDonald's & Public Streets Timeline — Sunday Night / Early Monday]
+
+• 22:30 – 23:58: Jihoon and Suhwan appear sitting at a table inside the diner. At 23:12, Jihoon takes the exact photo he posted on his Instagram story—proving it wasn't an old throwback, it was taken in real time.
+
+• 00:05: Traffic cameras pick both of them up walking along the main avenue, completely ignoring the curfew and the Bunny Killer warnings echoing over local radio.
+
+• 00:20: They cut past the 24-hour supermarket parking lot and head straight toward the gates of Gyeong-gwan University campus.
+
+• The Blind Spot: The campus has no internal CCTV on the cross paths. Jihoon and Suhwan vanish into the university's blind spots for more than four hours.
+
+• 04:45 – 05:00: The exact same supermarket and avenue cameras catch them making the reverse trip, walking back exhausted toward Suhwan's house. The McDonald's timestamp lines up with the story, yet that 00:20 to 04:45 gap inside a deserted, unlit campus during a curfew leaves a massive hole. What were two college students doing in there all night?
+
+
+[Gas Station Convenience Camera — Secondary Highway Exit]
+
+Inspector Kang scrubbed ahead on a poorly angled camera mounted outside a gas station convenience store near the secondary highway exit:
+
+• 03:40 AM: Two figures pull in on a motorcycle.
+
+• The Visual Match: From their build, posture, and the distinct luxury designer jacket, Kang and I confirmed they are Park Dohyeon and Son Siwoo. Records after matched that the motorcycle was indeed Dohyeon’s
+
+• The Strange Contact: The bike pulls up beside a dark sedan with heavily tinted windows. Siwoo climbs off the back seat and hands a thin envelope or small package through to the driver.
+
+• 04:55 AM: Just before 05:00 AM, the motorcycle accelerates around the camera's blind spot and disappears onto the secondary highway. This matches what I already found on X (coded posts at 04:00 AM from the gas station), proves a third party in the dark sedan is involved, and connects directly to Siwoo's desperate attempt at the ER pharmacy to buy controlled prescription painkillers with loose change.
+
+
+typedText: Kang also pulled one final clip: at 21:45, Kyu shows up at the convenience store two blocks from the hospital where he works, buying a coffee and a bottle of water—the only street footage of Kyu anywhere. After reviewing every file frame by frame until dawn, the police team found no other faces from the dossiers on public cameras. Heading back to Dorm 304 now with two secrets I didn't tell Kang: Wooje was at the hospital wearing Dohyeon's jacket and watching Wangho and Geumjae, and Siwoo tried to buy controlled prescription medication without a valid signature.
+
+body: Just walked out of the police precinct as the sun started rising. Spent the entire night with Inspector Kang going frame by frame through the surveillance footage pulled from McDonald's and the surrounding streets.
+
+

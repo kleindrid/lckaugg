@@ -1,0 +1,10 @@
+id: sohee
+name: Oh Sohee
+age: 26
+role: Dental Clinic Coordinator · Party Guest
+residence: Gyeong-gwan Central 
+attendedParty: true
+status: alive
+alibi: Stopped by Dohyeon's villa between 22:00 and 23:45 before heading home early for a Saturday morning shift; apartment elevator camera logged her arrival at 00:08.
+interrogationSummary: Left before midnight and saw no disturbance, though she noticed Kwanghee repeatedly checking his phone by the kitchen counter.
+detectiveNotes: Departed well ahead of the critical incident window; verified by residential CCTV.

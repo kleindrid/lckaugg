@@ -1,0 +1,23 @@
+id: minhyung
+name: Lee Minhyung
+age: 24
+role: Media & Film Senior · Party Guest
+residence: Dorm 304 · Seongnam-ro
+attendedParty: true
+status: Dead
+deadFromChapter: 3
+alibi: Left Dorm 304 before nightfall; failed to return after Dohyeon's party.
+interrogationSummary: Victim — body discovered in the wooded slope behind Dohyeon's residence on Saturday morning.
+detectiveNotes: Cause of death seems to be blunt trauma. Precinct archive cross-check connects Minhyung's extended family to the final 2008 murders: victims Lee Sora (33, May 9, 2008) and Lee Dohyun (45, May 16, 2008) were his paternal aunt and paternal uncle (his father's siblings, not his parents).
+
+---
+if_dead: minhyung
+time: Oct 24 · 19:30
+title: Forensics & Post-Mortem Note
+text: Confirmed deceased near Dohyeon's villa. Time of death estimated between 00:30 and 02:30 during the party. Transit maps and his locked phone were recovered by police at the crime scene; the locked phone was later taken home by the Chief Lieutenant and destroyed before anyone ever accessed the videos on it. 
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:50
+title: 2008 Family Link — Lee Sora & Lee Dohyun (Aunt & Uncle)
+text: 2008 records show Lee Sora (poisoned May 9, 2008) was Lee Minhyung's paternal aunt and Lee Dohyun (death May 16, 2008) was his paternal uncle. Sora briefly employed the 2008 housemaid while Dohyun managed the residential building where she rented a basement room. After catching the maid stealing prescription sedatives and cash, a bitter confrontation over unpaid rent, forged work references, and threats to expose private Lee family disputes ended with Dohyun evicting her and warning neighborhood employers away—making Sora and Dohyun the final targets of the 2008 spree. 

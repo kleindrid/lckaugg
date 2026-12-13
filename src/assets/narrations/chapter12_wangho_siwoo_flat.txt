@@ -1,0 +1,148 @@
+# Chapter 12 — Wangho's Call (22:10)
+
+id: narration-ch12-wangho-siwoo-flat
+chapter: 12
+title: Where are you?
+location: Dorm 500 · Siwoo's Apartment
+dateTime: Sun, Nov 1 · 22:10
+summary: Twenty minutes after chatting with Sanghyeok, Wangho calls secretly from outside Siwoo's apartment building.
+image: /assets/media/whereareyou_ffb68388.jpg
+
+---
+kind: narration
+text: Down the narrow hallway of Dorm 500, Wangho tucked the phone deep inside his coat pocket, muting the line as he raised his hand and knocked on Siwoo's apartment door.
+
+---
+kind: narration
+text: A beat later, the door cracked open. Siwoo stood behind the chain for half a second, scanning both ends of the dim corridor with tense eyes before locking onto Wangho's face.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "What the hell are you doing here at this hour?! Have you lost your mind?! It's dangerous as hell out here!"
+
+---
+kind: narration
+text: Wangho forced his breathing steady, clutching his collar as he tried to sound shaken enough to buy his way past the threshold.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "I... I had no one else to talk to. Just let me come inside, please."
+
+---
+kind: narration
+text: Siwoo hesitated in the doorway, jaw tight, before finally stepping back enough to wave him in and bolt the lock behind them.
+
+---
+kind: narration
+text: Inside the cramped living room, Wangho stayed standing near the sofa, subtly fishing for anything connecting Siwoo and Dohyeon before Dohyeon died.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "After what happened to Dohyeon... I'm losing my head. I just need something to shut my brain off, to calm down. You don't have anything left here from whatever you two were moving?"
+
+---
+kind: narration
+text: Siwoo's expression closed off instantly, shoulders stiffening on the defensive.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "I don't know what you're talking about. I don't know how to help you... Feels like everybody decided to come after me today."
+
+---
+kind: narration
+text: Wangho swallowed hard, pulse hammering in his throat as he pushed the bait a step further.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Hmm... are you sure? I've got plenty of money on me right now… I wont tell a thing, I just need to… Be okay for a while."
+
+---
+kind: narration
+text: Siwoo's eyes narrowed with cold suspicion. Without looking away from Wangho for a single second, he backed toward the hallway and said he was going into his bedroom to check for something.
+
+---
+kind: narration
+text: Left alone in the quiet living room, Wangho waited until Siwoo rounded the corner—then tore the phone out of his pocket, unmuted the call, and pressed it urgently to his ear.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Sanghyeok... I'm really nervous..."
+
+---
+kind: narration
+text: On the other end, Sanghyeok's voice came through in a tight, urgent whisper—not harsh, just pleading with everything he had.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Get out of there, Wangho. Seriously... Why did you leave?"
+
+---
+kind: dialogue
+speaker: Wangho
+text: "I needed to do something. I wasn't going to just sit there watching you do everything alone."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "That's my job, Wangho. Not yours. Get out."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Siwoo is extremely suspicious. You can't stay there for another second."
+
+---
+kind: narration
+text: They spoke in hushed, hurried whispers over the line.
+
+---
+kind: dialogue
+speaker: Han Wangho
+text: "I'm sorry, hyung... I had to come. I needed to know what was going on with Dohyeon."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "You already know. He and Siwoo were selling something to Kwanghee, and Kwanghee vanished before paying them."
+
+---
+kind: dialogue
+speaker: Han Wangho
+text: "He’s taking so long…"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Leave, please."
+
+---
+kind: dialogue
+speaker: Han Wangho
+text: "I... I don't know what to do."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I'm coming to pick you up."
+
+---
+kind: narration
+text: Before Wangho could reply, a sharp, heavy bang exploded over the line—the sickening thud of a body or object crashing hard onto the wooden floor.
+
+---
+kind: narration
+text: Seconds later, a deafening, distorted roar tore straight through the microphone—the unmistakable weight of someone's boot slamming down onto the phone with brutal force.
+
+---
+kind: narration
+text: A dry snap of splintering glass. And then, absolute silence.
+
+
+

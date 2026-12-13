@@ -1,0 +1,10 @@
+order: 7
+id: jaehyuk
+name: Jaehyuk
+relation: Neighborhood Friend · Nurse
+whereWeMet: Met him through Jihoon and the Seongnam neighborhood—he works as a nurse and lives nearby with Suhwan and his grandmother.
+closeness: Complicated. We used to be friendly and easygoing, even though he's older, but after finding out he was secretly seeing Kwanghee behind Kyu's back, things got super awkward.
+recently: Vanished right after Sunday night's huge fight with Kyu and Kwanghee—Jihoon said he slipped up and admitted he stayed at someone's house (probably Dohyeon's).
+routine: Works nursing shifts during the day; normally home evenings with Suhwan and his grandmother, though his late-night whereabouts are unknown
+hangsOutWith: Literally seems to know everyone in Gyeong-gwan—talks smoothly to Jihoon, Dohyeon, Wangho, and neighbors, even Siwoo who '''hates'' his guts. 
+notes: Always smiles and plays peacemaker in public, which makes it way harder to read what he's actually doing behind closed doors. Suhwan says he cries a lot, he seems to suffer with some kind of depression, but I didnt insiste on knowing about this, seem to be sensitive information, maybe Mingyu could know something about this since they're close.

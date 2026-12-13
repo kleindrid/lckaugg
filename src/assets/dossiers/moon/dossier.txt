@@ -1,0 +1,26 @@
+id: moon
+name: Moon Hyeonjun
+age: 23
+role: Computer Science Senior · Party Guest
+residence: Dorm 304 
+attendedParty: true
+status: alive
+deadFromChapter: 10
+alibi: Claims he kept watch near the front hallway of Dohyeon's villa and walked back to Dorm 304 around 02:00.
+interrogationSummary: Defensive throughout questioning. Accused Lee Sanghyeok of hiding secrets inside the republic instead of focusing on the questions.
+detectiveNotes: Nothing to add.
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:20
+title: Statement Regarding Lee Minhyung
+text: Claims Minhyung left the main floor alone after taking a phone call shortly after midnight.
+
+---
+if_dead: moon
+time: Oct 30 · 09:45
+title: Found Lifeless — Dormitory Block 304
+text: Found without life inside Dorm 304 after uniformed entrance guards vanished overnight, leaving a heavy pool of blood across the living room floor. Investigators treat the homicide as possibly another victim of the Bunny Killer.
+
+
+

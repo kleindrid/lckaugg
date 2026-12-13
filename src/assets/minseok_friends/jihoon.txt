@@ -1,0 +1,10 @@
+order: 1
+id: jihoon
+name: Jung Jihoon
+relation: Housemate 
+whereWeMet: Met him when I moved into Kyu's shared side-street house in Seongnam. He was already living there and studying at Gyeong-gwan University.
+closeness: Very close. Out of everyone, Jihoon is the one who actually talks things through calmly with me without shutting me out.
+recently: After the huge Sunday-night fight between Kyu, Kwanghee, and Jaehyuk, Jihoon ran out to check on Jaehyuk and ended up spending Tuesday night with Suhwan over at Mingyu's campus apartment. Lately he's been exhausted, barely sleeping, and walking on eggshells around Kyu.
+routine: Morning lectures around 09:00–12:30 on Mon/Wed/Fri, usually grabs cheap takeout near campus or heads straight back to the Seongnam house by late afternoon.
+hangsOutWith: Almost always with Suhwan or Mingyu lately. Sometimes crashes at Mingyu's place on campus. Has a good relation with everyone. Siwoo, Dohyeon, Wangho, Jaehyuk are his friends too. 
+notes: Always protects Suhwan like a little brother. Keeps quiet about other people's secrets unless it starts hurting someone he cares about. He's very chill and always says where he is, nothing sus about him at all.

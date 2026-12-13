@@ -1,0 +1,10 @@
+id: taeho
+name: Kim Taeho
+age: 24
+role: Economics Senior · Party Guest
+residence: Seongnam-ro 
+attendedParty: true
+status: alive
+alibi: Attended Dohyeon's party from 22:10 to 01:10 before claiming he drove straight to his Seongnam-ro studio; license plate reader on Main Avenue logged his car at 01:21.
+interrogationSummary: Friend of Dohyeon and Siwoo. Confirmed he saw Siwoo arguing quietly near the side entryway earlier in the night, though he claimed he drove straight out at 01:10 and never spoke with Park Jinseong.
+detectiveNotes: Traffic camera confirms his direction at 01:21, but two departing guests reported seeing his car idling briefly beside the unlit side alley behind the villa before pulling onto Main Avenue. Guest photos also contradict his claim that he did not interact with Jinseong near the stairs.

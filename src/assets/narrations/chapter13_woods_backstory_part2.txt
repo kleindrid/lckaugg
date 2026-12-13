@@ -1,0 +1,509 @@
+# Chapter 13 — The Clearing: The Whole Truth (Part II) (02:15)
+
+id: narration-ch13-woods-backstory-part2
+chapter: 13
+title: The Clearing — The Whole Truth (Part II)
+location: Campus Woods · Moonlit Clearing
+dateTime: Mon, Nov 2 · 02:15
+summary: Jaehyuk confesses every murder and mistake—from Minhyung and the Chief Lieutenant's home to Kwanghee's shed, the YouTubers, Hyeonjun, the patrol officers, Jinseong, and Dohyeon—before a ringing phone in his pocket shatters the silence: his grandmother is calling.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_tried_getting_close_to_the_people_at_the_college__669d6376
+text: "I got close to the people in the university, but she hated it. She said getting attached to this people would make me weak and lose focus."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_at_that_party_I_killed_Minhyung_9d37a540._
+text: "So at that party... I killed Minhyung. He was alone in the dark, the perfect target. I wasn't even in costume."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_at_that_party_I_killed_Minhyung_9d37a540._
+text: "I did it just to prove to her I wasn't weak and I could kill anyone I wanted to."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_at_that_party_I_killed_Minhyung_9d37a540._
+text: "When I followed him, he was recording the woods with his cellphone, he said 'You scared me,' before I attack him and smashed the cellphone."
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_I_went_to_the_lieutenant_s_house_that_night_807d6b84.
+text: "But the next day, Dohyeon told me Minhyung had been recording the whole party and the police recovered the cellphone still working. I couldn't afford a mistake."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_I_went_to_the_lieutenant_s_house_that_night_807d6b84.
+text: "So I went to the lieutenant's house that night and destroyed everything, killing everyone in the house."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_I_went_to_the_lieutenant_s_house_that_night_807d6b84.
+text: "I was lucky Minhyung hadn't uploaded the videos."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_After_that__my_grandmother_said_I_was_ready__29089a1f
+text: "After that, my grandmother said I was ready. I had been close to Kwanghee for a while, but I didn't realize how deep his connection to Hyukkyu was."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_After_that__my_grandmother_said_I_was_ready__29089a1f
+text: "Kwanghee wasnt working this day, so I spent the afternoon at their house studying their routine and spots in their house. But then everyone showed up."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_After_that__my_grandmother_said_I_was_ready__29089a1f
+text: "Hyukkyu lost his temper, and Kwanghee didn't stand up for me, he told me to leave and screamed at me."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_After_that__my_grandmother_said_I_was_ready__29089a1f
+text: "I was so angry... so full of rage that I ran off, promising to come back and finish them both."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_When_I_went_back_later__the_house_was_empty_bede8ec6
+text: "When I went back later, the house was empty, except for Minseok. He looked weak and scared, still processing Minhyung's death."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_When_I_went_back_later__the_house_was_empty_bede8ec6
+text: "I rang the doorbell and hid. When he stepped outside to look at the car parked in front of the house, I snuck inside."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_When_I_went_back_later__the_house_was_empty_bede8ec6
+text: "When Minseok got inside again, I knocked him out and called Kwanghee from Minseok's phone with a picture to prove I had him."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_When_I_went_back_later__the_house_was_empty_bede8ec6
+text: "I threatened to kill Minseok if he called the cops... but I was bluffing. I was terrified."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_waited_in_the_shed_for_hours_f35335df._When_Kwanghee_arrived
+text: "I took him to the shed and waited there for hours. When Kwanghee arrived, Minseok fought back, almost knocked me down. For a second, I was vulnerable."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_waited_in_the_shed_for_hours_f35335df._When_Kwanghee_arrived
+text: "Honestly... I wished Kwanghee had just shot me. It would've been so much easier. But he hesitated."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_waited_in_the_shed_for_hours_f35335df._When_Kwanghee_arrived
+text: "So I had to shoot him. Multiple times. I was angry, but I was also out of my mind with fear."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/Minseok_ran__and_I_let_him_go._I_didn_t_want_to_kill_him_either_24f8e384._
+text: "Minseok ran, and I let him go. I was too scared and I needed to go back. Since I was with Minhyung's keys, I went to his dorm and hid the costume behind and unused dresser in the storage room..."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/and_then_met_Siwoo_behind_the_campus_courts_7c166534._
+text: "...and then met Siwoo behind the campus courts. We talked until morning. He had no idea."
+
+---
+kind: narration
+image: none
+text: Jaehyuk pauses, looking at Siwoo, that looked at him back with anger on his face. 
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Those_YouTubers..._I_don_t_regret_them_20e0df41._
+text: "Those YouTubers... I don't regret them. They were always running their mouths."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Those_YouTubers..._I_don_t_regret_them_20e0df41._
+text: "When I saw they were doing a live stream in the woods, I knew killing them on camera would make my grandmother proud, since she was not happy I let Minseok go that day..."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Those_YouTubers..._I_don_t_regret_them_20e0df41._
+text: "...that would put the whole town on edge. So I stabbed them on camera."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_But_I_made_a_mistake_that_night__8b57f1e0
+text: "But I made a mistake that night..."
+
+---
+kind: narration
+image: /assets/media/_But_I_made_a_mistake_that_night__8b57f1e0
+text: He admits, his voice dropping to a whisper.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_But_I_made_a_mistake_that_night__8b57f1e0
+text: "When I went back to change, Hyeonjun was awake. I dont know why he was awake that late in the night, but he saw me through the window and hid."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_But_I_made_a_mistake_that_night__8b57f1e0
+text: "I ran before he could call the police, hid the costume somewhere else, and went home."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_afternoon__my_grandmother_found_out_e49e88b4
+text: "The next afternoon, my grandmother found out he had told the police. She told me to eliminate him right away to throw suspicion onto the rest of the house. So I did."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_afternoon__my_grandmother_found_out_e49e88b4
+text: "He wasn't on my list... but he got in the way. He didn't even fight back. He just asked what I wanted and why I was doing that."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_afternoon__my_grandmother_found_out_e49e88b4
+text: "I killed him in the living room, it was messy and bloody, I dragged to the bedroom, left by the backdoors and took the path in the woods to home."
+
+---
+kind: narration
+image: /assets/media/The_next_afternoon__my_grandmother_found_out_e49e88b4
+text: Suhwan covers his mouth, unable to stop crying.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_That_same_afternoon__the_police_showed_up_614c10a2._
+text: "That same afternoon, I got home and took a shower, then, the police showed up and took Suhwan."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_grabbed_the_gun_and_went_after_him_324276f4.
+text: "That's when I realized I was losing control. I grabbed the gun and the costume on a bag and went after him, didn't care about anything anymore."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_grabbed_the_gun_and_went_after_him_324276f4.
+text: "I hijacked a patrol car, shot the officer inside, and did the same when the other officer arrived."
+
+---
+kind: narration
+image: /assets/media/But_when_I_looked_in_the_mirror__354f040f
+text: He looks directly at Suhwan, his eyes filled with absolute heartbreak.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/But_when_I_looked_in_the_mirror__354f040f
+text: "But when I looked in the mirror, I saw how terrified you were. I couldn't pick you up wearing that rabbit mask. So I turned back."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/But_when_I_looked_in_the_mirror__354f040f
+text: "When I got home, Mingyu was there. He was calling you, saying he'd be right over."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/But_when_I_looked_in_the_mirror__354f040f
+text: "My grandmother hated when he came around, so I had no choice but to send him away."
+
+---
+kind: narration
+text: Siwoo steps forward, his face pale with disbelief.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "And Dohyeon? Did your dear grandmother order that too? He liked you so much! How could he have been so stupid?!"
+
+---
+kind: narration
+image: /assets/media/I_needed_to_find_Suhwan_tonight_0615a778._
+text: Jaehyuk flinches, fresh tears streaming down his face.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_needed_to_find_Suhwan_tonight_0615a778._
+text: "I needed to find Suhwan that night. My grandmother told me to find him fast before police find him."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_needed_to_find_Suhwan_tonight_0615a778._
+text: "I knew the forest, but when I was searching, I saw Suhwan picking a fight with a guy."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_needed_to_find_Suhwan_tonight_0615a778._
+text: "I watched everything, but I couldn't hear. I saw when you threw a stone at his head and ran away. Jinseong was still there—injured, but conscious. He was going to go after Suhwan. So I killed him right there."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/I_needed_to_find_Suhwan_tonight_0615a778._
+text: "Then it started raining, and I lost Suhwan."
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "No. He would never do that."
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "Jinseong would never hurt someone like that. He's not a pyscho like you."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I needed to protect Suhwan. I dont care about what he would or would not do."
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "Ah, sure... you're just rotten."
+
+---
+kind: narration
+image: /assets/media/_I_went_to_Kyu_s_house_to_end_this_once_and_for_all_30729bdf._
+text: He swallows the lump in his throat. Suhwan let out a deep sigh.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_went_to_Kyu_s_house_to_end_this_once_and_for_all_30729bdf._
+text: "After that, I went to Kyu's house to end this once and for all. Since he lived near the woods and I knew he wasnt on the hospital that night. But Minseok appeared, again, they locked themselves in the bathroom. Then Dohyeon appeared and tackled me to the ground."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_I_went_to_Kyu_s_house_to_end_this_once_and_for_all_30729bdf._
+text: "When I saw it was him, I ran. I didn't want to kill another innocent person... I jumped out the window and ran into the woods again, wishing he would just give up on me."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/and_then_I_heard_a_loud_crash_457be268._When_I_turned_around__
+text: "Dohyeon kept coming after me into the woods... and then I heard a loud crash."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/and_then_I_heard_a_loud_crash_457be268._When_I_turned_around__
+text: "When I turned around, he was on the ground. I prayed... I prayed he was already dead, because if he was alive, I would've had to kill him."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/and_then_I_heard_a_loud_crash_457be268._When_I_turned_around__
+text: "The nature took care of him... He fell before the river. I saw blood again, and a motionless unexpressed state, like a bird."
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "Congratulations!"
+
+---
+kind: narration
+text: Siwoo spits out sarcastically. While a single tear falls of in Wangho's cheek
+---
+kind: dialogue
+speaker: Siwoo
+text: "You were weak!"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I know!"
+
+---
+kind: narration
+text: Jaehyuk cries out.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_day_I_felt_sick_to_my_stomach_60ada96d.
+text: "It was horrible! The next day I felt sick to my stomach. I wanted to do anything to stop feeling like that."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_day_I_felt_sick_to_my_stomach_60ada96d.
+text: "But then everything spiraled. Suhwan was on the run. My grandmother saw me crying... and she started threatening me."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_day_I_felt_sick_to_my_stomach_60ada96d.
+text: "Threatening Suhwan, threatening the others, threatening to kill herself."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/The_next_day_I_felt_sick_to_my_stomach_60ada96d.
+text: "It was torture... listening to her, doing everything she asked like a robot..."
+
+---
+kind: narration
+text: Suhwan steps closer, his voice breaking.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "You should have told me... I would have run away with you!"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I wanted to tell you!"
+
+---
+kind: narration
+text: Jaehyuk sobs.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "Everything! But she threatened to kill you! I was so afraid... Oh god, I was so blind."
+
+---
+kind: narration
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: He takes a shaky breath, forcing out the rest of the story.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: "Earlier yesterday, I finally caught Kyu. I checked to see if Minseok or Jihoon where home. I knew Kyu was sick since the day I tried to attack him, so I went to his house without the costume, he trusted me and I knocked him down. Then Mingyu sent me a message with Suhwan's location."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: "I just wanted to grab your hand and take you away from this town forever. That's what I decided. So I brought Kyu to the shed, tied him to a chair, and told grandma, then I went after you into those same woods to take you away forever. "
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: "After I got Suhwan and we went to the road, Hyunjoon showed up and started talking. My head was pounding, I couldn't think... Then you ran off to find Siwoo, and I had to follow you."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: "We got to Siwoo's place, but time was running out. Siwoo quickly kicked us out, so we dropped Hyunjoon off at home."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: "Then I got a message from my grandma, I got home and she wasnt there, so I figured out he was already in the shed."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_Earlier_yesterday__I_finally_caught_Kyu._It_was_hard__but_he_couldn_t_fight_back._Then_Mingyu_told_me_where_you_were._I_just_wanted_to_grab_your_hand_and_take_you_away_from_this_town_forever._That_s_what_I_decided.__3aa531aa.png
+text: "She said she wanted to finish Kyu herself... because his mother took her daughter, so she was going to take her son."
+
+---
+kind: narration
+image: /assets/media/So_I_brought_you_two_back_here_and_disappeared_52fd1ba3._
+text: Jaehyuk looks between Suhwan and Wangho.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_I_brought_you_two_back_here_and_disappeared_52fd1ba3._
+text: "So I brought Suhwan back to where he was hiding and left my car here. I went back to Siwoo, I knew he had money on his hands, and I needed to trade the bank money with paper as long as possible."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_I_brought_you_two_back_here_and_disappeared_52fd1ba3._
+text: "We were talking, and then Wangho showed up. I saw my chance to end it all—he was the last one left."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/So_I_brought_you_two_back_here_and_disappeared_52fd1ba3._
+text: "When Siwoo went back to his room, I knocked Siwoo out, took Wangho, stole Siwoo's car, and drove here."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_But_the_tank_was_empty____3cd46548
+text: "But the tank was almost empty..."
+
+---
+kind: narration
+image: /assets/media/_But_the_tank_was_empty____3cd46548
+text: Jaehyuk finishes quietly, his voice hollow and spent.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_But_the_tank_was_empty____3cd46548
+text: "The car broke down here. I was going to take him to the shed with Kyu, even thougt Wangho is light to carry, the shed its a little too far and he could wake up at any moment."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+image: /assets/media/_But_the_tank_was_empty____3cd46548
+text: "My plan was to deliver him an leave the city. But then, you found me."
+
+---
+kind: narration
+text: Suhwan collapses to his knees, burying his face in his hands.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Oh god... what have you done..."
+
+---
+kind: narration
+text: Suddenly, a ringtone shatters the heavy silence. A phone is ringing in Jaehyuk's pocket.
+
+---
+kind: narration
+text: Jaehyuk freezes, looking down at his phone in terror.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "Oh god... it's my grandmother."

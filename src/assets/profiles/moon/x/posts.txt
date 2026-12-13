@@ -1,0 +1,113 @@
+# Moon — X (Twitter) Posts
+# Add new posts separated by ---
+# Drop images in this folder and set Image: filename.jpg (or Image: none)
+
+Chapter: 8
+Badge: 304
+Community: university
+Time: 7m
+Likes: 5
+Reposts: 5
+Image: none
+Text: He didn't even bother cutting the feed before stepping into that tent. The Bunny Killer wants the whole city watching now, and somehow people are still standing outside the east quad filming police tape for clout.
+
+
+---
+Chapter: 1, 2, 3, 4
+Badge: 304
+Community: university
+Time: 1d
+Likes: 5
+Reposts: 2
+Image: none
+Text: Something is seriously off
+Comments:
+ghost | sua | @sua_02 | 23h | stay safe moon!!
+ghost | haneul | @haneul_xoxo | 20h | sleep at my apartment tonight if your dorm feels sketchy 
+
+---
+Chapter: 3, 4
+Badge: 304
+Community: university
+Time: 1h
+Likes: 5
+Reposts: 3
+Image: none
+Text: I don't know how any of this is real.
+Comments:
+chaewon | Baek Chaewon | @chaewon_film | 52m | Moon, please answer your texts. We're all outside the main quad.
+ghost | yujin | @yujin_ggu | 45m | I'm so sorry... I just saw him two days ago by the arts building.
+
+---
+Chapter: 3, 4
+Badge: 304
+Community: university
+Time: 48m
+Likes: 5
+Reposts: 4
+Image: none
+Text: Dozens of people were at Dohyeon's house last night and somehow nobody saw hm walk toward those woods? Spare me the convenient amnesia. 
+Comments:
+hyunjun | Hyunjoon | @hyunjoonchoi | 41m | right...
+ghost | dain | @dain_ly | 35m | You're right though, someone at that villa had to see something.
+
+---
+Chapter: 3, 4
+Badge: 304
+Community: university
+Time: 30m
+Likes: 5
+Reposts: 5
+Image: none
+Text: Everyone on this university feed loves turning tragedies into gossip until it's someone from your own hallway in a body bag. Whoever did this is still walking around this campus.
+Comments:
+seoyun | Han Seoyun | @seoyun_photo | 24m | Half the sophomore group chats are going completely silent right now. Keep your friends close.
+
+---
+Chapter: 4
+Badge: 304
+Community: university
+Time: 26m
+Likes: 5
+Reposts: 4
+Image: none
+Text: First Lee Minhyung right down the hall from us, and now the Chief Lieutenant and his wife. Nobody in Gyeong-gwan is sleeping tonight.
+Comments:
+ghost | eunbi | @eunbi_03 | 19m | My parents told me to pack my bag tonight. Are you leaving campus too?
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Badge: 304
+Community: university
+Time: 3d
+Likes: 5
+Reposts: 1
+Image: none
+Text: why did they raise the prices for the capuccino no no noo NOOOO
+Comments:
+ghost | sua | @sua_02 | 3d | save the seat next to you at the cafe tomorrow Moon 
+hyunjun | Hyunjoon | @hyunjoonchoi | 3d | How are you never stressed about attendance??
+kwanghee | Kwanghee | @kwanghee_live | 3d | bro 
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 5d
+Likes: 5
+Reposts: 0
+Image: none
+Text: Got told I look too good to be staring at Econ slides on a sunny Tuesday. 
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 5d | You weren't even reading the slides anyway.
+minhyung | Lee Minhyung | @minhyung01 | 5d | Next time just sit in front of my camera instead of wasting tuition
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 7d
+Likes: 5
+Reposts: 1
+Image: none
+Text: Life's pretty easy when you don't invent problems.
+Comments:
+hyunjun | Hyunjoon | @hyunjoonchoi | 7d | Teach me this level of peace of mind before midterms pls.
+kwanghee | Kwanghee | @kwanghee_live | 7d | save some mirrors for the rest of us bro
+

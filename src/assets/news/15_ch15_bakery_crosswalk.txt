@@ -1,0 +1,26 @@
+id: ch15-bakery-crosswalk
+order: 15
+source: gyeonggwan-herald.kr · Local Beat
+headline: SEONGNAM-RO CREAM BUN RIVALRY & HUMANITIES CROSSWALK UPGRADE LEAD QUIET WEEK IN GYEONG-GWAN
+byline: By Kim K. · Gyeong-gwan Local Desk (Saturday, Nov 28 · 09:15)
+
+---
+heading: RESIDENTS DEBATE 10-GRAM PASTRY DIFFERENCE AS SHOPS REOPEN NORMAL HOURS
+text:
+SEONGNAM-RO, GYEONG-GWAN — For the first time since late September, the biggest dispute circulating through Seongnam-ro coffee shops has nothing to do with police perimeters or late-night alerts. Instead, commuters and university students spent Friday afternoon comparing receipts and kitchen-scale measurements from two competing corner bakeries near the East Gate bus stop.
+
+The friendly controversy began after several regulars claimed the signature red-bean cream buns sold across from Seongnam Station felt roughly ten grams lighter than October batches. Both shop owners laughed off the rumor, insisting oven hydration fluctuates during colder November mornings—though a tray of oversized sample buns placed on the counter before 4 PM sold out in under twelve minutes.
+
+---
+heading: HUMANITIES HALL CROSSWALK EXTENDED BY SIX SECONDS FOR WINTER TERM
+text:
+Just two blocks north of the bakery queue, municipal transit crews quietly completed a long-requested adjustment to the pedestrian signal outside Gyeong-gwan University's Humanities Hall gate.
+
+The green walk timer now runs for 28 seconds instead of 22—an extra six-second buffer praised by students rushing between morning lectures and the Main Quad shuttle stop.
+
+---
+heading: BUS DRIVER KNITS TWENTY-SEVEN SCARVES FOR LIBRARY STRAY CATS
+text:
+Rounding out this week's local bulletin, East Gate Route 4 driver Mr. Song has become an unexpected campus favorite after knitting twenty-seven miniature wool scarves for the colony of stray cats curled around the warm air vents behind the university library.
+
+Asked how he plans to spend the winter holidays now that late shifts run without emergency detours, Mr. Song smiled and held up a half-finished navy spool: "More yarn, calmer streets, and keeping the heaters running on time."

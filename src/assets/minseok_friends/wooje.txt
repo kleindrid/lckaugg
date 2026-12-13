@@ -1,0 +1,10 @@
+order: 4
+id: wooje
+name: Wooje
+relation: Close 
+whereWeMet: Met him on campus
+closeness: Very close. 
+recently: Worried sick about everyone.
+routine: Daytime college classes (mostly late morning to mid-afternoon), then hangs out at his Old District apartment or with Wangho.
+hangsOutWith: Spends a lot of time with Han Wangho, me, and lately trying to get closer to Suhwan. He's close to Dohyeon too, Dohyeon often give him gifts. Hyeonjun and Minhyung are his friends too.
+notes: Acts tough sometimes, but he notices more than people think. Fun to be around. Couldnt hurt a fly.

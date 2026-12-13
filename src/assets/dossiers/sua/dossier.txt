@@ -1,0 +1,16 @@
+id: sua
+name: Choi Sua
+age: 21
+role: History Junior · Campus Witness
+residence: Dorm 400 · North Wing
+attendedParty: false
+status: alive
+alibi: Spent Friday night studying in the Dorm 400 common lounge with hallmates; dorm keycard log confirms re-entry at 21:40 with no exit until Saturday morning.
+interrogationSummary: Close friend of Moon Hyeonjun on campus. Told officers Moon seemed rattled all week over Dorm 304 rumors and stopped meeting at the student cafe after Wednesday.
+detectiveNotes: Keycard records verify alibi. Mentioned Moon avoided mentioning why he skipped Thursday classes.
+
+---
+chapter: 4
+time: Oct 25 · 11:40
+title: Dormitory Check-In
+text: Left campus temporarily after morning classes were suspended; confirmed she had not heard directly from Moon since the previous evening.

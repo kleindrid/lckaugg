@@ -1,0 +1,192 @@
+# WhatsApp Script — Chapter 8 Night Conversation with Han Wangho (22:04)
+# Triggered after Sanghyeok emails Inspector Kang at 22:02 and opens WhatsApp.
+
+id: unknown
+chapter: 8
+order: 0
+trigger: ch8_wangho_final
+name: Han Wangho
+number: +82 10-0000-0404
+avatar: wangho
+unread: 0
+
+---
+sender: me
+time: 22:04
+text: Hey, are you still awake? Can we talk for a minute?
+
+---
+sender: them
+time: 22:04
+delay: 1800
+text: Hey, yeah I am awake.
+
+---
+sender: them
+time: 22:04
+delay: 2200
+text: Actually, I really wanted to talk too. I needed someone to vent to... especially to you.
+
+---
+sender: me
+time: 22:05
+text: Did Geumjae’s DNA test results come back yet?
+
+---
+sender: them
+time: 22:05
+delay: 2200
+text: Not yet, I'm still waiting for the mail.
+
+---
+sender: them
+time: 22:05
+delay: 2800
+text: But something happened to me earlier today.
+
+---
+sender: them
+time: 22:05
+delay: 3200
+text: I went out to the market to grab some groceries, and on my way walking back home... I got mugged by some guy.
+
+---
+sender: them
+time: 22:06
+delay: 3400
+text: I could tell he was a young guy from his voice and the way he carried himself, though I couldn’t see his face properly. Still, I swear I’ve seen those eyes before. I’m almost positive he’s someone from the college.
+
+---
+sender: me
+time: 22:06
+text: What?! Oh my god, Wangho... are you okay? Did he hurt you?
+
+---
+sender: them
+time: 22:06
+delay: 2600
+text: Yeah, I’m okay, I didn’t get hurt.
+
+---
+sender: them
+time: 22:07
+delay: 3000
+text: He only took my watch and a few pieces of jewelry. He didn’t even want my phone or wallet, just the accessories.
+
+---
+sender: them
+time: 22:07
+delay: 3200
+text: Honestly I think he must’ve been desperate for quick money. He didn’t even have a real weapon, just a kitchen knife. It scared the hell out of me though.
+
+---
+sender: them
+time: 22:07
+delay: 2400
+text: Still, I’ve got my phone and all my documents on me, so I’m fine.
+
+---
+sender: me
+time: 22:08
+text: Did you go to the police to report it?
+
+---
+sender: them
+time: 22:08
+delay: 2600
+text: No... I was scared to go, and it’s already late anyway. I don’t even know what to think right now.
+
+---
+sender: me
+time: 22:08
+text: Even if he looked desperate for money, you should still report it to the police.
+
+---
+sender: them
+time: 22:09
+delay: 3000
+text: I really don’t want to deal with the police right now over just a watch and some accessories.
+
+---
+sender: them
+time: 22:09
+delay: 3000
+text: I just want a little peace while waiting for the DNA test results to come back... and honestly, I’m terrified of the Bunny Killer breaking into my house.
+
+---
+sender: them
+time: 22:09
+delay: 3200
+text: I’m worried about my friends around the college too. It feels like the Bunny Killer is lurking out there all the time and nobody is safe.
+
+---
+sender: me
+time: 22:10
+text: I understand. I promise I’m going to do everything I can so things work out and to keep you safe.
+
+---
+sender: them
+time: 22:10
+delay: 2400
+text: ok <3
+
+---
+sender: me
+time: 22:10
+text: Are you really okay right now?
+
+---
+sender: them
+time: 22:11
+delay: 2600
+image: /assets/media/image_feced896.png
+text: Yeah, I’m okay. Just better now that I’m talking to you.
+
+---
+sender: me
+time: 22:11
+text: Seeing you safe at home makes me feel a lot better. Honestly, knowing you’re alright is the best thing all day.
+
+---
+sender: them
+time: 22:11
+delay: 2400
+text: Did something happen on your end tonight? You sounded tense when you texted.
+
+---
+sender: me
+time: 22:12
+text: It’s nothing specific, just stressed out with everything going on lately. Tomorrow’s another day. I’ll feel better once I get back to work and my routine.
+
+---
+sender: me
+time: 22:12
+text: By the way, I’ve been thinking about Wooje. How did you two meet, and what’s your relationship with him really like?
+
+---
+sender: them
+time: 22:13
+delay: 2800
+text: As I said, we got some mutual friends, we met at Jihoon's birthday, he said he wasnt on good terms with his family, so I took him under my wing a bit, he works at the coffeshop now and live alone at the flats.
+
+---
+sender: them
+time: 22:13
+delay: 3000
+text: It’s kind of like a little-brother dynamic, he looks out for me sometimes and hangs around, he's very sweet and fun to everyone. Why do you ask?
+
+---
+sender: me
+time: 22:14
+text: Just putting pieces together in my head. Everyone seems to have layers right now.
+
+---
+sender: them
+time: 22:14
+delay: 2600
+text: Yeah... I guess we all do. Still, I’m glad I have you in my corner, hyung. Get some rest tonight, alright? Good night.
+
+---
+sender: me
+time: 22:14
+text: Good night, Wangho. Lock up tight and rest well. 

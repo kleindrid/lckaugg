@@ -1,0 +1,61 @@
+# Chapter 13 — Deep in the Woods & Seeing the Killer (01:36)
+
+id: narration-ch13-woods-killer
+chapter: 13
+title: The Woods — End of the Tire Tracks
+location: Campus Woods · Deep Clearing (~3.1 km)
+dateTime: Mon, Nov 2 · 01:36
+summary: After talking to Minseok about the gun, Sanghyeok walks deep into the forest to the end of the muddy tire tracks and finds an empty parked car in the middle of nowhere. Hearing movement nearby, he discovers deep boot prints replacing the tire marks, switches off his flashlight to track them by faint moonlight, and creeps closer until he sees Wangho lying on the ground—and across from him, the Bunny Killer with his own eyes for the first time.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: Sliding the phone back into his coat pocket, Sanghyeok kept walking deeper into the forest, his flashlight beam carving narrow tunnels through the dark pines.
+
+---
+kind: narration
+text: Over three kilometers off the campus road, the muddy tire ruts twisted along overgrown logging trails—leading further and further out until even the distant glow of the city disappeared behind the hills.
+
+---
+kind: narration
+text: Then, without warning, the tire tracks came to a dead stop.
+
+---
+kind: narration
+text: Ahead sat a dark car parked in a desolate clearing in the middle of nowhere, half-hidden beneath low hanging branches, its engine completely silent.
+
+---
+kind: narration
+text: Pulse hammering against his ribs, Sanghyeok crept up to the side window and swept his flashlight across the seats and dashboard. There was nobody inside.
+
+---
+kind: narration
+text: Before he could step away from the door, a faint rustle broke the stillness nearby—subtle movement somewhere in the brush just beyond the clearing.
+
+---
+kind: narration
+text: Sanghyeok dropped his beam down to the damp earth beside the car. Where the tire tracks ended, the ground bore different marks now: deep, heavy boot prints pressing straight into the mud toward the denser trees.
+
+---
+kind: narration
+text: Without hesitating, he clicked his flashlight off. Total darkness swallowed him whole.
+
+---
+kind: narration
+text: Waiting a beat for his eyes to adjust to the weak silver moonlight filtering through the canopy, he began following the sunken boot prints by touch and shadow alone.
+
+---
+kind: narration
+text: With every careful step over damp leaves, the sounds grew closer—shifted gravel, strained breathing, a soft drag across the dirt just ahead.
+
+---
+kind: narration
+text: Pushing silently past the last screen of branches, Sanghyeok froze at the edge of a dim, moonlit clearing.
+
+---
+kind: narration
+text: Lying motionless on the cold forest floor was Wangho.
+
+---
+kind: narration
+text: And on the other side, standing right across from him in the pale moonlight, he was there... It was the Bunny Killer. For the very first time, Sanghyeok saw him with his own eyes.

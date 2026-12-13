@@ -1,0 +1,22 @@
+id: moon-murder
+order: 12
+source: gyeonggwan-herald.kr · Breaking Crime
+headline: DORM 304 STUDENT MOON HYEONJUN FOUND LIFELESS IN DORMITORY — POLICE SUSPECT BUNNY KILLER
+byline: By Kim K. & Jang Yoora · Gyeong-gwan Crime Desk (Friday, Oct 30)
+
+---
+heading: SECOND RESIDENT OF BLOCK 304 KILLED AMID VANISHED GUARD DETAIL
+text:
+SEONGNAM-RO, GYEONG-GWAN — Panic swept across Gyeong-gwan University this morning after police confirmed that 23-year-old student Moon Hyeonjun was found lifeless inside his residence at Dormitory Block, marking what investigators fear may be yet another victim of the Bunny Killer.
+
+Central Precinct units originally responded to the building late Thursday night following reports of a heavy pool of blood across the common living room and the unexplained disappearance of uniformed guards who had been stationed at the dorm's entrance earlier that day.
+
+---
+heading: PRECINCT SEALS DORMITORY AND QUESTIONS REMAINING RESIDENTS
+text:
+Forensic teams sealed off the third-floor corridor throughout the night and confirmed Hyeonjun's death shows signs consistent with the city's ongoing serial killer investigation. Authorities declined to reveal exact wound details while evidence from the hallway is analyzed.
+
+All remaining Dorm residents were summoned to Central Precinct Interview Room at dawn for emergency questioning. Police have since mounted interior surveillance cameras in the dormitory hallway and vowed round-the-clock monitoring, though officials have yet to explain who ordered last night's guards away from the building.
+
+
+

@@ -1,0 +1,132 @@
+# Chapter 13 — The Woods: The Split & The Ridge Path (02:33)
+
+id: narration-ch13-woods-split
+chapter: 13
+title: The Woods — The Split & The Ridge Path
+location: Campus Woods · Dark Trail
+dateTime: Mon, Nov 2 · 02:33
+summary: After losing sight of Jaehyuk in the trees, Suhwan breaks down.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: Everyone bolted into the darkness after Jaehyuk and Suhwan, their footsteps crashing through the underbrush. But after losing sight of Jaehyuk in the dense trees, Suhwan suddenly pulled up to a halt, exhausted and completely out of breath.
+
+---
+kind: narration
+text: Tears streaming down his face, Suhwan collapsed into Minseok's arms, clinging to him tightly. Minseok wrapped his arms around him, and the two broke down, sobbing together in the floor.
+
+---
+kind: narration
+text: A few steps behind, Wangho quietly reached out and took Sanghyeok's hand, his gaze still fixed on Suhwan with a heavy, aching heart.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "We need to turn back and head toward the main road before we lose our bearings completely. Getting lost deeper in these woods won't help anyone."
+
+---
+kind: narration
+text: The suggestion snapped whatever fragile thread was holding Suhwan together. He whipped around, his eyes red and raw, shouting through his tears.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Turn back?! Jaehyuk is going to get himself killed, and Minseok’s friend is still in that damn building! How can you just stand there and tell us to turn back?!"
+
+---
+kind: narration
+text: Minseok quickly stepped in, placing a firm, steady hand on Suhwan's trembling shoulder to draw him back.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Suhwan, hey—look at me."
+
+---
+kind: narration
+text: Wangho gently let go of Sanghyeok's hand and took a few quiet steps forward, closing the distance between himself and Suhwan. His expression softened, his voice carrying a warmth and calm that cut through the sharp chill of the woods.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Hey... Suhwan."
+
+---
+kind: narration
+text: Suhwan's shoulders hitched as he wiped at his face, staring at Wangho through blurred, tear-stained eyes.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Look at me. Sanghyeok and Minseok... they're going to handle this. They know what they're doing, and they won't let anything happen to Kyu or Jaehyuk. You need to trust them right now."
+
+---
+kind: narration
+text: He offered a small, reassuring nod, his voice dropping into something deeply gentle.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Why don't you and I take a walk back toward the road? There are... so many things I want to talk to you about. So many things I want to get to know about you."
+
+---
+kind: narration
+text: Suhwan looked at Wangho, catching the faint glint of emotion in his eyes, the unspoken connection that made Suhwan's breath catch in his throat, slowly softening his rigid defense.
+
+---
+kind: narration
+text: Suhwan nodded, crossing his arms.
+
+---
+kind: narration
+text: Wangho turned back to Sanghyeok, stepping in close to cup the side of his cheek. He pressed a small, tender peck against Sanghyeok's face.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Be back."
+
+---
+kind: narration
+text: Sanghyeok gave a single, assertive nod. Looking at the path ahead.
+
+---
+kind: narration
+text: With one last glance back, Wangho gently placed a hand on Suhwan's back, guiding him away toward the main road.
+
+---
+kind: narration
+text: As soon as Wangho and Suhwan disappeared into the shadows of the tree line, the heavy silence of the woods pressed back in. Minseok's composure finally collapsed. He stepped forward and pulled Sanghyeok into a tight, trembling embrace, hiding his face against Sanghyeok's shoulder.
+
+---
+kind: dialogue
+speaker: Ryu Minseok
+text: "What if we don't make it in time? Oh my god. I can’t lose anyone else hyung I can't…"
+
+---
+kind: narration
+text: Sanghyeok held him firmly, placing a steady hand on the back of Minseok's head to ground him.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Hey, listen to me. It's going to be okay. We are not going to let anyone die tonight, do you hear me? Stay focused."
+
+---
+kind: narration
+text: Minseok pulled back with a shaky breath, wiping his eyes as Sanghyeok unlocked his phone, the screen casting a cold blue glow over their faces as he pulled up the map grid.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Look right here. The old brick factory isn't far. It's about two kilometers north along the old ridge path."
+
+---
+kind: narration
+text: Sanghyeok glanced up from the screen, his dark eyes fixed on the path ahead with absolute resolve.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Let’s move right now."

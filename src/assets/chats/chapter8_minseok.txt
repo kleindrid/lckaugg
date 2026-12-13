@@ -1,0 +1,26 @@
+# Reference only — Chapter 8 Minseok conversation takes place on Instagram DM (see CH8_MINSEOK_IG_DM_OPENING & CH8_MINSEOK_IG_DM_SCRIPT in initialData.ts).
+id: minseok
+chapter: 8
+order: 2
+trigger: ig_dm_only
+name: Minseok
+number: +82 10-6821-4900
+avatar: minseok
+unread: 0
+
+---
+sender: them
+time: 08:15
+initial: true
+text: Hey Sanghyeok... sorry to bother you this morning. Could you bring Minhyung's things over to college today?
+
+---
+sender: me
+time: 08:16
+text: Yeah, I can bring some of his things over to campus today, no problem.
+
+---
+sender: them
+time: 08:17
+delay: 2800
+text: Thank you so much. Text me once you're near the campus gate.

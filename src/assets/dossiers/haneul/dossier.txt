@@ -1,0 +1,10 @@
+id: haneul
+name: Kang Haneul
+age: 24
+role: Media & Film Senior · Party Guest
+residence: Seongnam-ro 
+attendedParty: true
+status: alive
+alibi: Attended Dohyeon's villa party from 22:30 until 01:05 with fellow media seniors; rideshare log and Seongnam-ro studio CCTV place her back home at 01:22.
+interrogationSummary: Stated she mostly stayed near the indoor living room sofa with classmates and left right after the patio music dipped. Mentioned seeing guests drifting in and out of the dark backyard without anyone checking wristbands.
+detectiveNotes: Rideshare dispatch and building CCTV corroborate her 01:22 arrival at Seongnam-ro. Alibi verified.

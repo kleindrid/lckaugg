@@ -1,0 +1,10 @@
+id: nari
+name: Yoon Nari
+age: 24
+role: Marketing Senior · Party Guest
+residence: Seongnam-ro · Villa Terrace Apt
+attendedParty: true
+status: alive
+alibi: Claimed she left Dohyeon's villa around 00:55 in a friend's sedan; a tollgate dashcam along Seongnam-ro captured the friend's car heading downtown at 01:12.
+interrogationSummary: Admitted she was focused on the lounge music and drinks and barely noticed who walked out onto the back patio; recalled Dohyeon complaining about uninvited friends of friends showing up.
+detectiveNotes: Conflicting sighting: although the friend's sedan passed the tollgate at 01:12, a saved Instagram Story timestamped at 02:07 AM (the same clip placing Choi Hyunjoon still at the party) catches Nari walking past the kitchen hallway inside the villa. Re-interview required to confirm who actually rode in the sedan.

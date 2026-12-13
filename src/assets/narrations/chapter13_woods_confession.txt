@@ -1,0 +1,128 @@
+# Chapter 13 — The Clearing: The Confession & The Brothers (02:02)
+
+id: narration-ch13-woods-confession
+chapter: 13
+title: The Clearing — The Confession & The Brothers
+location: Campus Woods · Moonlit Clearing
+dateTime: Mon, Nov 2 · 02:02
+summary: Tears stream down Jaehyuk's face as Suhwan refuses to believe he killed anyone and Siwoo accuses him over Dohyeon; Jaehyuk confirms there was no misunderstanding before Sanghyeok reveals that Jaehyuk switched the DNA tests and that Suhwan is actually Wangho's stolen brother—leading Jaehyuk to confess everything his grandmother told him.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: Tears stream down the unmasked killer's face as everyone tries to process what is happening.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "What's going on, hyung?"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "Suhwan, it wasn't supposed to be like this."
+
+---
+kind: narration
+text: Suhwan stares at him, shaking his head as the pieces refuse to fit.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "It's you? That doesn't make any sense. You would never kill anyone."
+
+---
+kind: narration
+text: Siwoo's voice cracks, panic giving way to horror.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "Dohyeon! Why did you kill him, hm, why?"
+
+---
+kind: narration
+text: Mingyu holds his hands up slightly, trying to defuse the shock.
+
+---
+kind: dialogue
+speaker: Mingyu
+text: "Hold on, it could be a misunderstanding."
+
+---
+kind: narration
+text: Siwoo snaps, bitter and frayed.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "Oh, just because it's him, there was a misunderstanding."
+
+---
+kind: narration
+text: Jaehyuk lets out a quiet, defeated breath, looking across the clearing.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "No. There's no misunderstanding. It was always me."
+
+---
+kind: narration
+text: Suhwan steps forward, raw and desperate.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Why, hyung? Why?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "He was deceived. Both of you were stolen."
+
+---
+kind: narration
+text: Wangho frowns, turning his head as the implication hits him.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Wait a second, then..."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Exactly. Jaehyuk switched the tests. Your real brother is right in front of you."
+
+---
+kind: narration
+text: Suhwan blinks, brow furrowed.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "What?! I'm not getting any of this—tests?"
+
+---
+kind: narration
+text: Wangho looks sharply at Jaehyuk, realization dawning.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "So you knew from the start!"
+
+---
+kind: narration
+text: Jaehyuk's eyes drop, haunted by the past.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "Since the first time I saw you, I knew. My grandmother always made it clear that Suhwan was your brother and that my mother took him from you. Because you mistreated him."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She made me promise to keep the secret. She said we'd be a better family for him. After she died, my life turned into hell. I was too young. We lived at the edge of town. I took care of him most of the time, and my grandmother was always crying..."

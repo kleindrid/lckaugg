@@ -1,0 +1,22 @@
+id: haeun
+name: Jang Haeun
+age: 28
+role: Film Lab Assistant · Editing Cohort
+residence: Dorm 600 · Riverside Annex
+attendedParty: false
+status: alive
+alibi: Worked late inside the campus editing lab until 22:15 before returning directly to Dorm 600; campus lab sign-out sheet and dorm card reader match.
+interrogationSummary: Collaborated with Lee Minhyung on film coursework. Told detectives Minhyung had been distracted since reading news alerts about the AllStar reopening and stayed quiet in lab sessions.
+detectiveNotes: Lab access and dorm logs verified.
+
+---
+if_dead: minhyung
+time: Oct 24 · 22:20
+title: Film Lab Workstation Note
+text: Handed over Minhyung's external scratch drive slot reservation sheet, confirming he last logged off campus editing bay #4 at 18:10 on Friday.
+
+---
+if_dead: minhyung
+time: Oct 24 · 22:28
+title: Colleague Statement — Jinseong & Minhyung Feud
+text: As a fellow Media & Lab colleague, Haeun noted that Park Jinseong and Lee Minhyung had a serious grudge following a group project that fell apart earlier in the semester. According to her, it started as a petty argument that escalated until the two stopped speaking to each other altogether—and later turned ugly after a plagiarism accusation surfaced on another assignment.

@@ -1,0 +1,10 @@
+order: 2
+id: kyu
+name: Kim Hyukkyu
+relation: Housemate · Hospital Nurse
+whereWeMet: Met him through Gyeong-gwan neighborhood connections a couple of years ago; he let me rent a room in his side-street house in Seongnam.
+closeness: Used to be super close, but right now we're barely speaking. Ever since Sunday night he's been icy with me and convinced I'm hiding things for Kwanghee.
+recently: Working brutal double shifts at the hospital all week after kicking Kwanghee out on Sunday night. Didn't even sleep at home Sunday night and won't tell anyone where he went. He's still furious about Kwanghee cheating and disappearing.
+routine: Alternating 12-hour hospital shifts (often 07:00–19:00 or overnight shifts). Comes home dead tired, locks all doors, and goes straight to his room.
+hangsOutWith: Mostly keeps to himself right now. Used to be inseparable from Kwanghee; occasionally talks to Jihoon at home, though even that's tense lately.
+notes: Still carries a lot of trauma from the 2008 murders—losing his older sister back then; When he feels betrayed, he completely shuts everyone out, like he's doing now.

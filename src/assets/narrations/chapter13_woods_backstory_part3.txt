@@ -1,0 +1,459 @@
+# Chapter 13 — The Clearing: The Plan (02:22)
+
+id: narration-ch13-woods-backstory-part3
+chapter: 13
+title: The Clearing — The Call & The Plan
+location: Campus Woods · Moonlit Clearing
+dateTime: Mon, Nov 2 · 02:22
+summary: Forced to answer his grandmother's call under Sanghyeok's watch, Jaehyuk reveals Kyu is held at an abandoned brick kiln wired with explosives—triggering Minseok's gunpoint confrontation before Siwoo leaves for the authorities and Wangho insists on walking into the trap beside Jaehyuk to buy time to rescue Kyu.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Don't say anything suspicious."
+
+---
+kind: narration
+text: Sanghyeok instructs in a low, firm voice.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Tell her you have Wangho and that you're on your way."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I... I can't do this,"
+
+---
+kind: narration
+text: Jaehyuk whispers, shaking violently.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Breathe. Answer normally."
+
+---
+kind: narration
+text: Jaehyuk taps the screen with a trembling finger and brings the phone to his ear.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "U-uh... the car had trouble,"
+
+---
+kind: narration
+text: Jaehyuk stammers, forcing his voice to stay steady.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I'm trying to fix the tires... Yeah, I got him. Course I did."
+
+---
+kind: narration
+text: Suhwan looks up, whispering urgently.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "Where is she?!"
+
+---
+kind: narration
+text: Jaehyuk covers the mic for a fraction of a second, whispering back in pure panic.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She's at the same house where I took Kwanghee... at the edge of town."
+
+---
+kind: narration
+text: Suhwan immediately stands up.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "I'm going there."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "NO, YOU'RE NOT!"
+
+---
+kind: narration
+text: Jaehyuk gasps, grabbing Suhwan's arm.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She said she set explosives!"
+
+---
+kind: narration
+text: Minseok, who had been hiding between the trees in the dark, finally stepped into the clearing, pointing the gun at Jaehyuk.
+
+---
+kind: narration
+text: It was actually impressive how he was holding it right with no training.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Where the fuck is that house?!"
+
+---
+kind: narration
+text: Minseok yelled, his voice cracking from the physical exertion and desperation.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "You're going to tell me WHERE that house is right now!"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Minseok."
+
+---
+kind: narration
+text: Sanghyeok intervened immediately, stepping forward with his hands raised in a calming gesture.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "No."
+
+---
+kind: narration
+text: Minseok spat back, casting a sharp glare sideways at Sanghyeok without shifting the focus of his trigger finger.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "You're asking me to calm down?! Did this bastard show any fucking calm when he killed Minhyung?!"
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Did he show any calm when he shot Kwanghee?! When he killed Hyeonjun in his own house?!"
+
+---
+kind: narration
+text: He took two more steps forward, closing the distance to Jaehyuk.
+
+---
+kind: narration
+text: Jaehyuk just stared at the barrel of the gun without making any attempt to defend himself, tears still running down his dirt-stained face.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "He killed my friends... he used my life as a trade!"
+
+---
+kind: narration
+text: The barrel of Minseok's gun pressed against Jaehyuk's forehead.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Tell me where the fucking house is before I empty this gun into your face!"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "If you shoot him, we're never gonna know where Kyu is."
+
+---
+kind: narration
+text: Minseok huffed, lowering his hand.
+
+---
+kind: narration
+text: Sanghyeok reached his hand out toward Minseok, who handed the gun back, his expression still full of anger.
+
+---
+kind: narration
+text: Sanghyeok smoothly holstered the weapon, gaze shifting back to Jaehyuk, whose breath was coming and going in ragged hitches.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Give us the exact location."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "It's... it's the old abandoned property past the logging trail."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "At the very edge of the east boundary... near the old brick kiln. That's where she took Kyu."
+
+---
+kind: dialogue
+speaker: Wangho
+text: "The brick kiln..."
+
+---
+kind: narration
+text: Wangho muttered, his eyes widening as he recognized the spot.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "That place has been abandoned for over a decade. It's completely isolated."
+
+---
+kind: dialogue
+speaker: Minseok
+text: "...with explosives,"
+
+---
+kind: narration
+text: Minseok added, his chest still heaving as he paced like a caged animal. He glared at Jaehyuk.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "How much time do we have? Did she give you a timer, or is she waiting to detonate it manually?"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She said she would trigger it the moment she knew the police were onto her, or once she finished what she came to do,"
+
+---
+kind: narration
+text: Jaehyuk stammered, looking up at Suhwan with eyes full of desperate remorse.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "Suhwan, please... you can't go there..."
+
+---
+kind: narration
+text: Suhwan snapped, stepping past Jaehyuk without looking at him.
+
+---
+kind: dialogue
+speaker: Suhwan
+text: "We don't have a choice!"
+
+---
+kind: narration
+text: Sanghyeok took charge.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Siwoo, take Mingyu and head toward the main road to intercept the authorities—give them the exact coordinates, but tell them no noises or sirens."
+
+---
+kind: narration
+text: Siwoo hesitated for a fraction of a second, casting a dark, lingering glare at Jaehyuk before nodding curtly.
+
+---
+kind: dialogue
+speaker: Siwoo
+text: "Got it. Come on, Mingyu."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "No."
+
+---
+kind: narration
+text: Jaehyuk said.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "Don't call the police, it's too dangerous... just let me get this over with."
+
+---
+kind: narration
+text: He looked around at their cold, rigid faces, his hands shaking so violently he had to ball them into fists to keep them still.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "I'm the one who did all of this. Let me go in alone. I'll deal with her myself."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I'm not letting you kill another person, Jaehyuk."
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "You don't understand!"
+
+---
+kind: narration
+text: Jaehyuk pleaded, a fresh tear cutting a clean trail through the grime on his cheek.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "The second she suspects there's someone else at the shack she'll trigger the detonator! She doesn't care about dying, Sanghyeok!"
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She only cares about finishing the list! If I go in alone, I can save him."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "You're not going anywhere alone, especially because you're already a convicted killer, but also because... "
+
+---
+kind: narration
+text: Sanghyeok interrupted, his tone carrying an absolute, unyielding authority.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "That a suicide attempt. I can't let you do it."
+
+---
+kind: narration
+text: Siwoo didn't wait for Jaehyuk to object again.
+
+---
+kind: narration
+text: He grabbed Mingyu by the arm and started moving briskly through the dense brush, leaving the heavy silence of the clearing behind them.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She's going to suspect something immediately if I show up without Wangho,"
+
+---
+kind: narration
+text: Jaehyuk stammered, his eyes darting frantically toward Wangho before snapping back to Sanghyeok.
+
+---
+kind: dialogue
+speaker: Jaehyuk
+text: "She specifically wants him there too... she's waiting for me to bring him in! Are you really going to let him step into that place?!"
+
+---
+kind: narration
+text: A heavy, suffocating beat passed. Jaehyuk took a step back, his expression darkening as a sudden, dangerous edge crept into his breaking voice.
+
+---
+kind: narration
+text: Sanghyeok froze. For a fraction of a second, his unshakeable composure cracked, a shadow of doubt flickering across his dark eyes.
+
+---
+kind: narration
+text: His mind raced, weighing the razor-thin margin of error.
+
+---
+kind: narration
+text: If Jaehyuk was telling the truth—if she was watching the approach and expecting Wangho as the final piece of her sick vendetta—sending anyone else in first could trigger the explosion instantly.
+
+---
+kind: narration
+text: Jaehyuk had nothing left to lose, and a desperate, cornered man making threats wasn't something Sanghyeok could afford to ignore.
+
+---
+kind: narration
+text: Wangho stepped forward.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "No problem. I'm going in. I can act very well."
+
+---
+kind: narration
+text: Sanghyeok immediately shook his head, a firm, sharp denial.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "No. Absolutely not. I need a second to think."
+
+---
+kind: dialogue
+speaker: Wangho
+text: "We don't have a second!"
+
+---
+kind: narration
+text: Wangho insisted.
+
+---
+kind: narration
+text: Wangho looked past Sanghyeok, locking eyes with Jaehyuk, whose breath was coming in frantic, uneven hitches.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "I'm going in with him,"
+
+---
+kind: narration
+text: Wangho said, his tone leaving no room for argument.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "We just need to buy enough time to get Kyu out. Figure out a way. I know you will..."
+
+---
+kind: narration
+text: Sanghyeok stepped closer to Wangho, holding his shoulders and looking at him into his eyes, Sanghyeok composure beginning to fracture as his eyes flickered with growing instability.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Hey, calm down. Where's that guy I met?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "You… actually trust him? I can't leave you alone with him…"
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Jaehyuk brought me all the way here and didn't kill me."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Exactly… Because he wants you in the shed…"
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Trust me."
+
+---
+kind: narration
+text: Sanghyeok shook his head repeatedly, jaw tightening as he fought hard to hold back tears.
+
+---
+kind: narration
+text: While they were talking, Jaehyuk suddenly started running. Everyone was startled, and Suhwan—looking terrified—took off running after him as Minseok screamed for him to come back.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Fuck."

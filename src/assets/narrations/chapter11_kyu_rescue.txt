@@ -1,0 +1,227 @@
+# Chapter 11 — Emergency Call & Ambush at Kyu's House (19:30)
+
+id: narration-ch11-kyu-rescue
+chapter: 11
+title: Kyu's House 
+location: Kyu's House · Edge of the Woods
+dateTime: Sat, Oct 31 · 19:30
+summary: After searching fruitlessly for Suhwan's route, Sanghyeok receives a muted pocket call from Minseok inside Kyu's bathroom as the Bunny Killer breaks down the door.
+image: /assets/media/ch7kyushouse_a35d76ac.jpg
+
+---
+kind: narration
+text: After minutes of fruitless driving around the area and retracing the route from Suhwan's house to the municipal jail, Sanghyeok ruled out venturing into the trees. He had a greater urgency.
+
+---
+kind: narration
+text: That was when his phone rang with an incoming call from Minseok. Sanghyeok answered, muted his microphone, and slammed his foot on the accelerator, making the engine roar as he cut through the streets at high speed toward Kyu's house, listening only to the muffled audio coming from the phone, which was clearly in his friend's pocket.
+
+---
+kind: dialogue
+speaker: Kyu
+text: "The Killer is right there..."
+
+---
+kind: narration
+text: Kyu's voice echoed in a trembling whisper.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Oh my God, he came back for me..."
+
+---
+kind: narration
+text: Minseok replied in full panic.
+
+---
+kind: dialogue
+speaker: Kyu
+text: "I saw the costume... My God, he saw us... Stay completely quiet, the door is locked."
+
+---
+kind: narration
+text: Locked in the bathroom, the silence didn't last long. Soon came heavy thuds against the wood, violent and rhythmic, until the structure finally gave way with a crash.
+
+---
+kind: dialogue
+speaker: Killer
+text: "Finally found you again, Minseok."
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Get out of here! We already know who you are!"
+
+---
+kind: narration
+text: Minseok screamed. The Killer laughed, sadistic.
+
+---
+kind: dialogue
+speaker: Bunny Killer
+text: "No, you don’t. I'm going to break both of your necks."
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Get out!"
+
+---
+kind: narration
+text: Minseok screamed again, before the Killer could continue his show, but the sudden sound of a heavy blow followed by something heavy colliding with the floor blasted through the speaker. Sanghyeok's heart skipped a beat as he swerved around cars on the road. What was that?
+
+---
+kind: narration
+text: Seconds of a suffocating silence passed until Dohyeon's voice cut through the line:
+
+---
+kind: dialogue
+speaker: Dohyeon
+text: "Get out of here, fast!"
+
+---
+kind: narration
+text: The sound of rushed footsteps sprinting down the stairs filled the call.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Kyu hyung is feeling sick… Dohyeon;;;"
+
+---
+kind: narration
+text: Minseok said, panting.
+
+---
+kind: dialogue
+speaker: Kyu
+text: "I'm fine... Let’s get out of here… Oh my god..."
+
+---
+kind: narration
+text: Kyu replied, his voice weak and breathy.
+
+---
+kind: dialogue
+speaker: Dohyeon
+text: "Go down and call the police!"
+
+---
+kind: narration
+text: Dohyeon ordered from upstairs.
+
+---
+kind: narration
+text: Minseok and Kyu ran outside. At the exact instant Minseok pulled out his phone to talk to Sanghyeok, Sanghyeok's car screeched its tires and parked abruptly in front of the house.
+
+---
+kind: narration
+text: All three saw the scene simultaneously: the Bunny Killer leaping out of the upper-floor window and sprinting toward the woods, with Dohyeon jumping right behind him and giving chase without hesitation.
+
+---
+kind: narration
+text: Sanghyeok stared at the scene in shock and then looked at Minseok. Kyu, still trying to process the chaos, asked shakily:
+
+---
+kind: dialogue
+speaker: Kyu
+text: "What was that, Minseok?... Who is that man?"
+
+---
+kind: narration
+text: Before Minseok could explain, Kyu exploded in anger, venting all his adrenaline on him.
+
+---
+kind: dialogue
+speaker: Kyu
+text: "Why did you come here, Minseok?! Are you crazy?! I told you not to come!"
+
+---
+kind: dialogue
+speaker: Minseok
+text: "BUT WHAT WOULD HAVE HAPPENED IF I WASN'T HERE?!"
+
+---
+kind: narration
+text: Minseok yelled back, confronting Kyu face-to-face.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "You'd be dead right now!"
+
+---
+kind: narration
+text: The argument escalated quickly right there on the sidewalk, the two shouting at each other out of their minds, until Sanghyeok stepped forward and intervened firmly:
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "You two have to go to the police station RIGHT NOW!"
+
+---
+kind: dialogue
+speaker: Minseok
+text: "No! We have to go after the Killer!"
+
+---
+kind: narration
+text: Minseok shot back instantly, pointing toward the edge of the woods.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Are you out of your mind? He went into the woods. If we get lost in there, he'll finish off all three of us."
+
+---
+kind: narration
+text: Sanghyeok answered in a cold, decisive tone.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "But what about Dohyeon?! Are we just going to leave him there?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I'll go after him later, you two need to get to a safe place."
+
+---
+kind: narration
+text: Sanghyeok countered, grabbing Minseok's shoulder to try to talk sense into him.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "No! I'm not letting anyone else die! Please, let me go!"
+
+---
+kind: narration
+text: Minseok wrenched himself free from his grip, looking at him with revolt.
+
+---
+kind: narration
+text: Sanghyeok grabbed his hands to force eye contact.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Minseok. Look at Kyu! He's in shock, he can barely stand up! Do you want to leave him alone out here on the street to run into the dark after a killer and a guy we don't even know is on our side?!"
+
+---
+kind: narration
+text: Minseok froze, his teary eyes darting between Sanghyeok and the darkness of the woods.
+
+---
+kind: narration
+text: Sanghyeok lowered his voice, but kept an unquestionable authority.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "You need to stay with Kyu right now. Take him straight to the police station. That's the only thing I need you to do. If you jump into those woods with no gun, no preparation, and no visibility, you're just going to be another victim. I'll see what I can track from the outside, but you're going to protect the person who's alive right here and right now. Go!"
+
+
+

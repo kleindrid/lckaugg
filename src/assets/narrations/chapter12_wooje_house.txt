@@ -1,0 +1,168 @@
+# Chapter 12 — Wooje's House (10:15)
+
+id: narration-ch12-wooje-house
+chapter: 12
+title: Realization
+location: Wooje's House
+dateTime: Sun, Nov 1 · 10:15
+summary: After Minseok's call, Sanghyeok brings himself to Wooje’s house, finding four broken friends in the room.
+image: /assets/media/therelization_3de36d12.jpg
+
+---
+kind: narration
+text: Sanghyeok shut off the engine, his hands still gripping the wheel in the heavy silence. Every choice lately felt too late, leaving more blood in its wake. Exhausted and hollowed out, he grabbed the flowers from the passenger seat and knocked softly on the wooden door.
+
+---
+kind: narration
+text: Seconds later, the lock clicked open. Minseok stood in the doorway, worn down from a sleepless night. His tired eyes dropped straight to Sanghyeok's hands, and he let out a long sigh.
+
+---
+kind: narration
+text: Looking up at Sanghyeok's sunken eyes, Minseok didn't ask a single question. He simply stepped aside.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "Come in."
+
+---
+kind: narration
+text: Inside, the living room felt submerged in a cold trance. Jihoon lay motionless on his back on the couch, staring blankly at the ceiling without blinking, though Sanghyeok still felt the uncomfortable weight of his distant gaze pass over him. Beside him, Wooje was curled tightly beneath a heavy duvet.
+
+---
+kind: dialogue
+speaker: Minseok
+text: "We had to give Wooje a sedative. He was freaking out over the news..."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "And Wangho?"
+
+---
+kind: dialogue
+speaker: Minseok
+text: "In the bedroom. Alone. Hasn't wanted to talk to anyone since he found out."
+
+---
+kind: narration
+text: Sanghyeok walked quietly down the dark hallway and eased open Wooje's bedroom door. Wangho sat hunched on the edge of the bed, staring at the floor. When the light hit him, his red, swollen eyes met Sanghyeok's with an icy glare.
+
+---
+kind: narration
+text: Without a word, Sanghyeok sat beside him and pulled him into a tight embrace. That single touch shattered Wangho's armor, his chest heaved in a choked sob as he buried his face against Sanghyeok's shoulder, weeping uncontrollably while Sanghyeok swallowed hard to stay steady for him.
+
+---
+kind: narration
+text: After a long moment, Wangho pulled back slightly, face wet with tears and breathing ragged.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Why didn't you tell me yesterday?..."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I didn't want to make you panic."
+
+---
+kind: dialogue
+speaker: Wangho
+text: "No! No! You lied to me! You told me you were at home! You said everything was okay!"
+
+---
+kind: narration
+text: Guilt crushed Sanghyeok's chest as he reached out a hesitant hand.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I'm sorry... I'm sorry, Wangho. I'm sorry for being so useless... All of this was supposed to be under control by now."
+
+---
+kind: narration
+text: Wangho stood up and backed away from the bed, crossing his arms tightly as his breathing spun out of control.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "I don't want to know about anything anymore! Geumjae is gone, Dohyeon is dead... Everyone we care about is in danger, and this shit isn't going to end until everyone dies!"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Wangho, listen... It's not like that. I'm doing everything I can to—"
+
+---
+kind: dialogue
+speaker: Wangho
+text: "It's not like that?! Every time you look at me, tell me it's going to be okay, and ask me to have hope... I can't have hope anymore. I can't!"
+
+---
+kind: narration
+text: He locked eyes with Sanghyeok, raw and exposed:
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Tell me... Who's going to be next to die? Me? You? Honestly, I'm just waiting for him to come finish the job. Why hasn't he come after me yet?"
+
+---
+kind: narration
+text: Sanghyeok froze. Reasons. 
+
+---
+kind: narration
+text: Thinking back across every murder, the pattern felt erratic. The band's garage fire seeded panic across town; the woman in the car had no link to the students at all; Hyeonjun was clearly killed for exposing the Bunny Killer's hideout and sharehouse ties. Yet amid all those loose ends, one isolated death stood out—the only one with a crystal-clear motive.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "What are you thinking?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I have to go."
+
+---
+kind: narration
+text: Sanghyeok stood quickly and reached for the door, with Wangho rushing right behind him.
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Hey! Wait! Where?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Stay here. Stay inside with Minseok, Jihoon, and Wooje. Don't leave under any circumstances, don't open the door unless it's an emergency, and don't split up."
+
+---
+kind: dialogue
+speaker: Wangho
+text: "Hyung... What is it? What did you realize?"
+
+---
+kind: narration
+text: Sanghyeok paused, his gaze dropping to the small bouquet still forgotten in his left hand. Slowly, he held it out.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Ah... these flowers are for you."
+
+---
+kind: narration
+text: Wangho took them mechanically, stunned. Before he could speak, Sanghyeok stepped close and wrapped him in a fierce, lingering embrace—the broken hold of someone carrying an unbearable weight, terrified it might be his last chance to keep the person he loves safe.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Stay safe."
+
+---
+kind: narration
+text: He released him abruptly, slipped out of the bedroom, and strode quickly down the hallway toward the front door.

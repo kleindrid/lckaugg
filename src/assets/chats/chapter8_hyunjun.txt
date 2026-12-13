@@ -1,0 +1,78 @@
+# WhatsApp Script — Chapter 8 Noon Breaking News (12:00)
+# Hyunjoon messages Sanghyeok terrified after the TwinSkulls livestream murders behind campus.
+
+id: hyunjun
+chapter: 8
+order: 1
+trigger: ch8_twinskulls
+name: Hyunjoon
+number: +82 10-8812-3041
+avatar: hyunjun
+unread: 2
+
+---
+sender: them
+time: 12:00
+initial: true
+text: Did you see?!
+
+---
+sender: them
+time: 12:00
+initial: true
+articleId: twinskulls-influencers-murder
+articleTitle: TWINSKULLS INFLUENCERS BRUTALLY MURDERED INSIDE TENT DURING CAMPUS WOODS LIVESTREAM
+articleSource: gyeonggwan-herald.kr · Breaking News
+articleUrl: https://gyeonggwan-herald.kr/news/twinskulls-campus-woods
+text: https://gyeonggwan-herald.kr/news/twinskulls-campus-woods
+
+---
+sender: me
+time: 12:01
+text: I'm opening the link right now—what happened?
+
+---
+sender: them
+time: 12:01
+delay: 2600
+text: My god, look at this brutality...
+
+---
+sender: them
+time: 12:01
+delay: 3200
+text: At least those guys won't be posting garbage anymore... but my god...
+
+---
+sender: them
+time: 12:02
+delay: 3800
+text: They were livestreaming. He murdered both of them inside the tent.
+
+---
+sender: them
+time: 12:02
+delay: 3800
+text: The Bunny Killer isn't even afraid to hide anymore... he's going to destroy this whole city, Sanghyeok.
+
+---
+sender: me
+time: 12:03
+text: Close the news feed and stay away from internet. Just stay calm and in your room.
+
+---
+sender: them
+time: 12:03
+delay: 2800
+text: How am I supposed to stay calm?! He literally attacked people right behind the university in the middle of a broadcast! No one here is safe anymore!
+
+---
+sender: me
+time: 12:04
+text: I'm already on my way back to Dorm. I'll be home in just a few minutes. Ty to calm down until I get there, alright?
+
+---
+sender: them
+time: 12:04
+delay: 2600
+text: Okay...

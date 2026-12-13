@@ -1,0 +1,15 @@
+id: seongnam-hospital-audit-2008
+order: 9
+source: seoul-herald.kr · National Investigative Report
+headline: 2009 AUDIT REVEALS GAPS IN INTER-DISTRICT GUARDIANSHIP VERIFICATION AFTER 2008 MISSING CHILDREN SOUTH KOREA WAVE
+byline: By National Civic Desk · Archived Public Report
+
+---
+heading: UNVERIFIED RELOCATIONS BETWEEN MUNICIPALITIES
+text:
+Following public outrage over unresolved missing children cases across South Korea, an internal municipal audit uncovered weak cross-checking when guardians relocated across provincial borders without updated residency transfer histories.
+
+Child protection advocates warned that an abducted infant could easily be enrolled in primary school years later in another district without triggering national missing-child databases.
+
+
+

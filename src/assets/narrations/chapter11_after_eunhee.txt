@@ -1,0 +1,118 @@
+# Chapter 11 — Central Precinct (11:48)
+
+id: narration-ch11-after-eunhee
+chapter: 11
+title: Central Precinct 
+location: Central Precinct
+dateTime: Sat, Oct 31 · 11:48
+summary: After Shin Eunhee storms out of the precinct, Sanghyeok steps out from behind the two-way mirror to share his theory about Eunhee's past.
+image: /assets/media/Precintchap11_1bb5c10a.jpg
+
+---
+kind: narration
+text: After the woman slammed the door and her footsteps faded down the hallway, Sanghyeok stepped out from behind the two-way mirror, his expression was unreadable as always.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "I overheard what she said. I don't know if every detail is true, but she has no reason to lie about her past right now. Wangho told me Eunhee admitted the original killer worked at her house around the same time her own biological son disappeared at the beach in 2002. But she stopped working for them and left town before 2005."
+
+---
+kind: narration
+text: He paused, letting the weight of the timeline settle between them.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "What if Eunhee didn't just lose a child? What if the killer kidnapped that boy back then, too? If her biological son is actually alive today... maybe he's the one behind all of this. Maybe he's the killer."
+
+---
+kind: narration
+text: Inspector Kang stared at Sanghyeok, visibly caught off guard by the logic of the connections Sanghyeok had pulled together in seconds. A brief flash of pride crossed the veteran detective's face—Sanghyeok's instincts were sharp, precise, and lightyears ahead of standard procedure.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "If he was raised by the killer, which would give a solid window from 2002 to 2008, he would remember his mother and maybe be looking for revenge. It can't be the younger one, since the killer died when he was a baby. It's still a possibility, though... I still think the older one could be the culprit."
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "And why would Eunhee be covering that up?"
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Because if she just realized the boy she thought was dead is actually alive—and responsible for these murders—her maternal instinct isn't going to be turning him in. She'll do whatever it takes to protect him, erase his ties to her, or help him get away before we piece it together."
+
+---
+kind: narration
+text: Inspector Kang ran a hand over his face, letting out a long, weary breath.
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "It's a shot in the dark, Sanghyeok. A long shot. But honestly? Letting her leave town right now might be the best move we can make."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Why?"
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "Because if she thinks she's outplayed us, she'll lower her guard. If her household is tied to the Killer—whether it's her son or someone else she's protecting—moving under pressure will force them to make a mistake. We put an unmarked unit on her tail the moment she steps out of her driveway."
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "We can't hold her here on suspicion alone, but we won't let her vanish into thin air either. If her missing son is alive, he won't stay hidden for long once she starts packing."
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "Plus, according to the housing registry documents, she moved back into this neighborhood just one week after the band garage was set on fire. She was the absolute last person to move onto that block."
+
+---
+kind: narration
+text: A cold chill ran straight down Sanghyeok's spine.
+
+---
+kind: narration
+text: The dark pieces were finally fitting together, and the scope of what they were dealing with was far more terrifying than anyone had imagined.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Do we have a birth certificate or any official document for her biological son?"
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "No. She claimed she got rid of all those things years ago. Said keeping them was too painful after he vanished."
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "That makes her even more suspicious. Nobody just erases their child's paper trail completely unless they're hiding something."
+
+---
+kind: dialogue
+speaker: Inspector Kang
+text: "I agree. Though... knowing the boy's exact age, would really help us narrow down the timeline. People can lie about dates on paper. Anyone could be lying about their real age to cover their tracks... just like you, right, Sanghyeok?"
+
+---
+kind: narration
+text: The question hung in the air, heavy and loaded, but Sanghyeok's expression didn't flicker. He simply gave a subtle, measured nod.
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: "Right."
+
+---
+kind: narration
+text: He pulled out his chair and sat back down, letting his gaze drift back to the case files spread across the desk. As the inspector turned back to his computer, Sanghyeok sank into his thoughts once more, the gears in his mind turning as he calculated his next move.
+
+

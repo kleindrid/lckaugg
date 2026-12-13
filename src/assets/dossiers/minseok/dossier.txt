@@ -1,0 +1,38 @@
+id: minseok
+name: Ryu Minseok 
+age: 24
+role: Computer Science Senior · Party Guest
+residence: Seongnam Side-Street
+attendedParty: true
+status: alive
+alibi: Briefly dropped by Dohyeon's gate with friends around 22:30, then returned home before midnight.
+interrogationSummary: Cooperative and visibly anxious after learning about Lee Minhyung. Confirmed the music and backyard lights made the treeline completely dark.
+detectiveNotes: Phone tower ping places him back near his house before 00:05. Precinct archive cross-check links his extended family to the 2008 murders: victim Ryu Minjae (47, stabbed May 12, 2008) was Minseok's paternal uncle—his father's older brother, not his parent—and the previous occupant of the Seongnam side-street house.
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:50
+title: 2008 Family Link — Ryu Minjae (Paternal Uncle)
+text: Archive records confirm Ryu Minjae, murdered on May 12, 2008, was Ryu Minseok's paternal uncle. In early 2008, the original killer worked part-time as a domestic housemaid at Minjae's Seongnam home until Minjae and his wife fired her after a fierce argument over catching her reading private family letters and overhearing rumors of an affair. Minjae refused her final severance pay and threatened to blacklist her across Gyeong-gwan before she later broke in and killed him. Minseok was a child living elsewhere at the time and only moved into the city years later for university.
+
+---
+chapter: 4
+trigger: ch4_hyunjun_clue
+time: 08:48
+title: Ch. 04 Lead — Close Classmate of Lee Minhyung
+text: Hyunjoon revealed that Ryu Minseok was in the same lecture classes as Lee Minhyung and that the two were always seen together between classes. Investigate Minseok's recent timeline and connections on X alongside Son Siwoo.
+
+---
+chapter: 6
+trigger: ch6_kyu_doorstep
+time: 17:45
+title: Ch. 06 Update — Missing for Two Days
+text: Housemate Kim Hyukkyu (Kyu) revealed that Minseok has been missing for two days following an intense fight between them. Kyu suspects Minseok fled with Kwanghee and does not know where he is or if he will return.
+
+---
+chapter: 7
+trigger: ch7_minseok_statement
+time: Oct 27 · 09:42
+title: Ch. 07 Update — Survivor Statement at Precinct
+text: Reappeared alive at GGPD on Tuesday morning after wandering lost in the forest since Sunday night. Testified that the masked Bunny Killer abducted him at ~22:00 from the Seongnam house, tied him in an abandoned house, and confronted Kwanghee at gunpoint. Minseok wrenched the revolver free for Kwanghee before fleeing on Kwanghee's orders as three gunshots rang out.
+
