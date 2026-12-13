@@ -1,14 +1,13 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Search, X } from 'lucide-react';
-import { AppId, LanguageMode, NoteItem, PhoneOwner, WhatsAppChat } from '../types/phone';
+import { AppId, NoteItem, PhoneOwner, WhatsAppChat } from '../types/phone';
 import { getChatOnlineStatus } from '../utils/chatStatus';
 import { AppIcon } from './AppIcons';
-import { getAppLabel, pickLang } from '../i18n/translations';
+import { APP_LABELS } from './HomeScreen';
 
 interface SpotlightSearchProps {
   phoneOwner?: PhoneOwner;
-  language: LanguageMode;
   notes: NoteItem[];
   chats: WhatsAppChat[];
   dossiersUnlocked?: boolean;
@@ -49,7 +48,6 @@ const ALL_APP_IDS: AppId[] = [
 
 export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
   phoneOwner = 'sanghyeok',
-  language,
   notes,
   chats,
   dossiersUnlocked = false,
@@ -66,7 +64,7 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
     }
     if (id === 'spy' && !spyAppInstalled) return false;
     return id !== 'dossiers' || dossiersUnlocked;
-  }).map((id) => ({ id, label: getAppLabel(id, language) }));
+  }).map((id) => ({ id, label: APP_LABELS[id] }));
   const matchedApps = visibleApps.filter((a) => !q || a.label.toLowerCase().includes(q));
   const matchedNotes = q
     ? notes.filter(
@@ -97,16 +95,8 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
               phoneOwner === 'minseok'
-                ? pickLang(
-                    language,
-                    "Search Minseok's apps, notes, chats...",
-                    'Buscar apps, notas e conversas de Minseok...'
-                  )
-                : pickLang(
-                    language,
-                    'Search apps, notes, Lieutenant...',
-                    'Buscar apps, notas, Tenente...'
-                  )
+                ? "Search Minseok's apps, notes, chats..."
+                : 'Search apps, notes, Lieutenant...'
             }
             className="w-full bg-transparent text-[14px] text-white outline-none placeholder:text-zinc-500"
           />
@@ -121,16 +111,14 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
           onClick={onClose}
           className="px-2 py-2 text-[14px] font-medium text-blue-400"
         >
-          {pickLang(language, 'Cancel', 'Cancelar')}
+          Cancel
         </button>
       </div>
 
       <div className="no-scrollbar mt-5 flex-1 space-y-5 overflow-y-auto">
         <div>
           <p className="mb-2.5 px-1 text-[12px] font-semibold text-zinc-400">
-            {q
-              ? pickLang(language, 'Applications', 'Aplicativos')
-              : pickLang(language, 'Suggestions', 'Sugestões')}
+            {q ? 'Applications' : 'Suggestions'}
           </p>
           <div className="grid grid-cols-4 gap-3">
             {matchedApps.slice(0, q ? 16 : 8).map((app) => (
@@ -155,7 +143,7 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
         {matchedChats.length > 0 && (
           <div>
             <p className="mb-2 px-1 text-[12px] font-semibold text-zinc-400">
-              {pickLang(language, 'Contacts', 'Contatos')}
+              Contacts
             </p>
             <div className="space-y-1.5">
               {matchedChats.map((chat) => (
@@ -175,7 +163,7 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
                     </p>
                   </div>
                   <span className="text-[11px] text-emerald-400">
-                    {pickLang(language, 'Open', 'Abrir')}
+                    Open
                   </span>
                 </button>
               ))}
@@ -186,7 +174,7 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
         {matchedNotes.length > 0 && (
           <div>
             <p className="mb-2 px-1 text-[12px] font-semibold text-zinc-400">
-              {pickLang(language, 'Notes', 'Notas')}
+              Notes
             </p>
             <div className="space-y-1.5">
               {matchedNotes.map((note) => (

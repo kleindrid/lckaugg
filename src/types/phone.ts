@@ -20,8 +20,6 @@ export type AppId =
   | 'files'
   | 'spy';
 
-export type LanguageMode = 'en' | 'pt';
-
 export type PhoneOwner = 'sanghyeok' | 'minseok';
 
 export type MinseokGameId =
