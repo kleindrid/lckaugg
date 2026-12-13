@@ -1,0 +1,225 @@
+# Chapter 8 — Dorm 304 Afternoon Confrontation (Moon's Accusation)
+
+id: narration-ch8-dorm-moon
+chapter: 8
+title: 304호 기숙사 — 문의 고발
+location: 304호 기숙사 · 거실
+dateTime: Wed, Oct 28 · 15:00
+summary: 오후 3시 지친 몸으로 304호 기숙사에 돌아온 상혁과 현준은 문과 마주친다. 문은 둘 중 하나가 토끼 살인마라고 몰아세우며, 창밖으로 토끼 살인마가 기숙사에 들어오려던 걸 경찰에 신고했다고 밝히고 오늘 당장 이사 나가겠다고 선언한다.
+image: /assets/media/moonsacusation_98d47330.jpg
+
+---
+kind: narration
+text: 오후 햇살이 블라인드 틈새로 비스듬히 스며들어 기숙사 거실의 낡은 러그 위에 옅은 줄무늬를 그렸다. 상혁은 경찰서에서 잃은 시간을 조금이라도 회복하려 팔을 눈 위에 올린 채 소파에 길게 누워 있었고, 현준은 구석 안락의자에서 노트북 자판을 세차게 두드리고 있었다.
+
+---
+kind: narration
+text: 상혁이 막 피로에 몸을 맡기려던 순간, 현관문 잠금장치가 거칠게 돌아갔다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “야, 어디 갔다 왔어?”
+
+---
+kind: narration
+text: 현준이 컴퓨터에서 고개를 들었지만, 문은 굳게 닫힌 표정과 무거운 발걸음으로 대답도 없이 곧장 지나쳤다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “문아, 나 너한테 말 걸고 있잖아.”
+
+---
+kind: narration
+text: 문은 거실 한가운데 멈춰 서서 거친 숨을 몰아쉬며, 평소 조용한 성격에 어울리지 않는 날 선 눈빛으로 두 사람을 쏘아보았다.
+
+---
+kind: dialogue
+speaker: 문
+text: “원하는 게 뭔데?”
+
+---
+kind: dialogue
+speaker: 현준
+text: “어—왜 그래? 무슨 일 있었어?”
+
+---
+kind: narration
+text: 문은 메마르고 웃음기 없는 헛웃음을 터뜨리며 한 걸음 앞으로 나섰다.
+
+---
+kind: dialogue
+speaker: 문
+text: “묻는 건 나야. 도대체 무슨 일이 벌어지고 있는 거야?”
+
+---
+kind: narration
+text: 현준은 당황하며 눈을 깜박이고 무릎 위 노트북을 천천히 덮었다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “무슨 소리 하는 거야?”
+
+---
+kind: narration
+text: 상혁은 얼굴에서 팔을 내려 소파 쿠션에 팔꿈치를 괴고, 반쯤 가늘어진 눈으로 방 안의 갑작스러운 긴장감을 살폈다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “무슨 얘기야?”
+
+---
+kind: dialogue
+speaker: 문
+text: “너희 중 누가 민형이 죽였어, 어?”
+
+---
+kind: narration
+text: 문이 억눌린 분노와 편집증이 뒤섞인 목소리로 질문을 내뱉었다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “문아, 너 정신 나갔어?”
+
+---
+kind: narration
+text: 현준은 눈에 띄게 흔들리며 안락의자 뒤로 살짝 움츠러들었다.
+
+---
+kind: dialogue
+speaker: 문
+text: “닥쳐. 여기서 미친 건 내가 아니야.”
+
+---
+kind: dialogue
+speaker: 현준
+text: “문아, 왜 그렇게 말해?”
+
+---
+kind: dialogue
+speaker: 문
+text: “모르는 척하지 마. 토끼 살인마가 너희 둘 중 하나라는 거 알아.”
+
+---
+kind: narration
+text: 현준은 믿기지 않는다는 듯 고개를 저었다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “뭐???”
+
+---
+kind: dialogue
+speaker: 문
+text: “이제 상관없어. 경찰에 이미 토끼 살인마가 이 집에 산다고 말했어.”
+
+---
+kind: narration
+text: 현준의 눈이 휘둥그레지며 얼굴에서 핏기가 살짝 가셨다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “뭐? 문아, 너 경찰서 갔었어?”
+
+---
+kind: dialogue
+speaker: 문
+text: “그래, 내가 본 거 다 말했어. 어젯밤에 창밖을 봤는데 토끼 살인마가 바로 밖에서 기숙사 안으로 들어오려 하고 있었어. 내가 깨어 있는 걸 보고 나서야 돌아서서 갔다고.”
+
+---
+kind: narration
+text: 현준은 노트북이 옆으로 살짝 미끄러지도록 둔 채 반사적으로 벌떡 일어나 방어하듯 두 손을 들었다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “네가 진짜 우리라고 생각하다니 믿기지가 않아, 문아. 세상에, 경찰은 이미 날 용의자로 보고 있다고! 왜 그런 짓을 했어, 문아?”
+
+---
+kind: narration
+text: 현준은 몸을 떨기 시작했고, 눈물이 고이더니 울음을 터뜨렸다.
+
+---
+kind: dialogue
+speaker: 문
+text: “토끼 살인마는 옷 갈아입으러 여기 들어올 뿐이야. 알아—너희 둘 중 하나라고.”
+
+---
+kind: dialogue
+speaker: 현준
+text: “문아, 날 봐—내 눈 봐. 난 절대 그런 짓 안 해!”
+
+---
+kind: dialogue
+speaker: 문
+text: “나한테 가까이 오지 마, 현준아.”
+
+---
+kind: narration
+text: 문의 날카로운 목소리가 결국 상혁의 인내심을 끊어 놓았다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “야—지금 여기서 뭐 하는 거야?”
+
+---
+kind: narration
+text: 문은 상혁 쪽으로 고개를 돌려 거의 직접 고발하듯 손가락질했다.
+
+---
+kind: dialogue
+speaker: 문
+text: “너희들 계속 수업 빠지고, 내가 집에 돌아올 때마다 없잖아. 그러고 다음 날이면 살인 사건이 뉴스에 터진다고.”
+
+---
+kind: narration
+text: 상혁은 겉으로는 차분한 자세를 유지했지만, 시선은 여전히 차가웠다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “너 지금 제정신 아니야.”
+
+---
+kind: dialogue
+speaker: 문
+text: “이미 집 구했어. 오늘 여기서 나갈 거야.”
+
+---
+kind: dialogue
+speaker: 현준
+text: “왜 이러는 거야, 문아?”
+
+---
+kind: narration
+text: 현준이 충격과 절망 사이에서 갈라지는 목소리로 매달렸다.
+
+---
+kind: dialogue
+speaker: 문
+text: “학교 가서 기숙사 퇴사 신청할 거야. 너희 둘이랑 거리를 두고 싶어.”
+
+---
+kind: narration
+text: 문은 대답도 기다리지 않고 등을 돌려 자기 방으로 급히 들어갔고, 방문은 반쯤 열린 채로 남았다. 현준은 거실 한가운데 멍하니 서서 문 방과 상혁을 번갈아 쳐다보았다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “상혁아, 이제 어떡해?”
+
+---
+kind: narration
+text: 상혁은 천천히 숨을 내쉬며 피곤하고 무관심한 표정으로 소파에 다시 기대앉았다. 문이 방금 경찰에 무슨 말을 했을지에 대한 진짜 걱정은 평범한 학생이라는 가면 뒤에 감춘 채였다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “겁먹어서 그래. 그냥 내버려 둬.”

@@ -1,0 +1,272 @@
+# Dohyeon — X (Twitter) Posts
+# Add new posts separated by ---
+# Drop images in this folder and set Image: filename.jpg (or Image: none)
+
+Chapter: 10
+Time: 1h
+Likes: 18
+Reposts: 5
+Image: none
+Text: 내가 아끼는 사람들을 아무도 지켜주지 못한다면, 이 모든 일 뒤에 있는 놈을 내가 직접 찾아내겠어.
+Comments:
+siwoo | Siwoo | @sihaos | 42m | 도현아 지금 당장 전화 받아
+wangho | Wangho | @wangho_98 | 28m | 전화 좀 해줘
+
+---
+Chapter: 11
+Time: 3h
+Likes: 11
+Reposts: 2
+Image: none
+Text: 순찰차 한 대만 더 우리 집 차고 앞에 세우고 똑같은 질문 세 개 또 하면 주말 내내 폰 꺼버린다.
+Comments:
+ghost | taeho | @taeho_k | 2h | 야 오늘 경관 절반이 길에서 검문당하고 있어
+
+---
+Chapter: 11
+Time: 5h
+Likes: 14
+Reposts: 3
+Image: none
+Text: 여긴 이제 아무도 아무를 안 믿어.
+
+---
+Chapter: 11
+Time: 14m
+Likes: 19
+Reposts: 7
+Image: none
+Text: 말 안 해도 알겠지만, 우리 집 할로윈 파티 당연히 취소야.
+Comments:
+ghost | hyeon | @hyeon_b | 12m | 야 캠퍼스 근처에서 사람들 진짜 살해당하고 있는데 아직도 한다고 생각하는 사람이 있겠냐
+ghost | nari | @nari_01 | 11m | 헐 진짜?? 나 지난주에 코스튬 다 준비했는데 아 아무도 집 밖으로 안 나오네
+ghost | taeho | @taeho_k | 9m | @nari_01 야 지금 진심이냐?? 지금 파티할 때가 아니야, 매일 밤 사람들이 죽고 실종되고 있다고
+ghost | sora | @sora_vip | 7m | 분위기 좀 파악해 나리야. 사방이 경찰차고 수환이 어젯밤에 진짜 사라졌어.
+ghost | nari | @nari_01 | 5m | 알았어 진정해, 다들 모든 일 때문에 정신 나간 것 같네
+
+---
+Chapter: 10
+Time: 3h
+Likes: 15
+Reposts: 4
+Image: none
+Text: 우리가 잃은 모든 사람들을 위해 정의를 세울 수 있다면 뭐든 할 거야, 물러서지 않아.
+
+---
+Chapter: 9
+Time: 2h
+Likes: 13
+Reposts: 3
+Image: none
+Text: 아 진짜 못 참겠어 저 새끼 내가 직접 잡아야지
+Comments:
+siwoo | Siwoo | @sihaos | 1h | 멍청한 짓 하기 전에 문자부터 확인해
+ghost | taeho | @taeho_k | 45m | 야 넌 경찰 아니야 그만해
+
+---
+Chapter: 8
+Time: 4h
+Likes: 12
+Reposts: 3
+Image: none
+Text: 하루하루가 지날수록 우리를 조여오는 원이 작아진다.
+Comments:
+wangho | Wangho | @wangho_98 | 3h | 도현아, 내 문자에 답해. 혼자 나가지 마.
+ghost | nari | @nari_01 | 2h | 제발 조심해 도현아 :(
+
+---
+
+Chapter: 8
+Time: 9m
+Likes: 5
+Reposts: 4
+Image: none
+Text: 난 그 채널 수익 정지돼야 한다는 뜻이었지, 경관 바로 뒤에서 이중 살인이 나라는 게 아니었어.
+Comments:
+siwoo | Siwoo | @sihaos | 7m | 메시지 확인해.
+ghost | taeho | @taeho_k | 4m | 야 어제 너랑 시우가 올린 트윗 타이밍 지금 보니까 진짜 미쳤는데...
+
+---
+Chapter: 7
+Time: 24m
+Likes: 5
+Reposts: 2
+Image: none
+Text: 0400 // R-4
+Comments:
+siwoo | Siwoo | @sihaos | 17m | ACK-09.
+dohyeon | Dohyeon | @dohyeon_v | 12m | 7-3-9만.
+
+---
+
+Chapter: 7
+Time: 1h
+Likes: 5
+Reposts: 1
+Image: none
+Text: 우리 다 죽는 거야 게임이야 헝거게임이라고
+Comments:
+siwoo | Siwoo | @sihaos | 52m | 그래 우리 다 죽어
+
+---
+
+Chapter: 6
+Time: 2h
+Likes: 16
+Reposts: 4
+Image: none
+Text: 그래 뭐 사람들은 나보고 닫힌 문 뒤에서 조용히 앉아 있으라고만 하지
+Comments:
+siwoo | Siwoo | @sihaos | 1h | 탐정 놀이하다 죽고 싶냐
+ghost | hyeon | @hyeon_b | 55m | 제발 경찰한테 맡겨
+
+---
+
+Chapter: 6, 7
+Time: 6h
+Likes: 5
+Reposts: 3
+Image: none
+Text: 네온사인 켜진 지하실에 앉아 죽은 대학생들 가십거리로 밥 벌어먹으면서 그걸 저널리즘이라고 부른다고 상상해 봐. 몇몇 채널은 영구적으로 사라져야 해.
+Comments:
+siwoo | Siwoo | @sihaos | 5h | 진짜 정신 나갔어, 누가 저놈들 쏴버려야 해.
+ghost | Lena | @babytoujour | 5h | 그치? 진짜 끔찍해.
+
+---
+
+Chapter: 5
+Time: 1h
+Likes: 14
+Reposts: 5
+Image: none
+Text: 누가 우릴 구해주길 기다리는 건 이제 선택지가 아니야, 우리도 평화롭게 살 자격이 있어.
+Comments:
+wangho | Wangho | @wangho_98 | 48m | 무모한 짓 하지 마.
+ghost | taeho | @taeho_k | 34m | 야 그만해
+
+
+---
+
+Chapter: 1, 2, 3, 4
+Time: 1d
+Likes: 5
+Reposts: 2
+Image: none
+Text: 주소랑 이름은 나한테 문자해.
+Comments:
+ghost | nari | @nari_01 | 23h | 이미 한 시간 전에 문자 보냈지 ♡
+ghost | sora | @sora_vip | 22h | 어차피 갈 거니까 카톡 확인해
+ghost | hyeon | @hyeon_b | 20h | 경제학과 친구 둘 데려가도 되지?
+
+---
+
+Chapter: 2, 3, 4
+Badge: HOST
+Community: university
+Time: 19h
+Likes: 5
+Reposts: 4
+Image: none
+Text: 오늘 밤 7시부터 우리 집에서 그대로 진행함.
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 18h | 아아아아아아 좋아아아
+siwoo | Siwoo | @sihaos | 17h | 우리 오게 옆문 열어놔.
+ghost | chloe | @chloe_seoul | 16h | 수영장 테라스 쪽에 내 술 한 잔 남겨둬 ;)
+
+---
+Chapter: 4
+Time: 31m
+Likes: 5
+Reposts: 5
+Image: none
+Text: 그 사람 집에서나 우리 집 울타리 뒤 숲에서 벌어진 일을 나한테 뒤집어씌우지 마.
+Comments:
+ghost | taeho | @taeho_k | 24m | 야 캠퍼스 애들 다 너네 집에 있었잖아, 경찰이 다 부르고 있어
+ghost | miyeon | @miyeon_l | 18m | 괜찮아?? 아무도 너 탓 안 해, 나중에 전화해
+ghost | lina | @lina_seoul | 11m | 여기 앱 애들은 그냥 어그로 끌려고 아무나 탓하는 거야, 신경 쓰지 마 ♡
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 3d
+Likes: 5
+Reposts: 1
+Image: none
+Text: 곁에 두는 사람은 적을수록 좋다.
+Comments:
+wangho | Wangho | @wangho_98 | 3d | 한밤중에 괜히 복잡하게 생각하지 마.
+kwanghee | Kwanghee | @kwanghee_live | 3d | 야 난 언제든 너랑 놀아줄 준비도 돼 있고 네 최고급 위스키 마실 준비도 돼 있음
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 6d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 젠장.
+Comments:
+siwoo | Siwoo | @sihaos | 6d | 오전도 되기 전에 누가 또 긁었냐
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 9d
+Likes: 4
+Reposts: 0
+Image: none
+Text: 오늘 밤엔 빌라 대문 일찍 잠근다.
+Comments:
+wangho | Wangho | @wangho_98 | 9d | 진정되면 문자해, 나 아직 안 잤어.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 16d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 지난달에 계단 뒤에 라벨 없는 병 세 개 놔두고 간 사람, 안 찾아가면 버린다.
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 16d | 잠깐 복숭아 소주는 절대 버리지 마!!
+moon | Moon | @moon_watch | 16d | 난 절대 아님, 난 비싼 것만 마셔
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+Time: 25d
+Likes: 18
+Reposts: 2
+Image: none
+Text: 남은 파스타 먹으려고 냉장고 열었는데 대신 포스트잇에 "내가 먹었어 미안 :( - 왕호 형 올림" 이라고 붙어 있었음
+Comments:
+wangho | Wangho | @wangho_98 | 25d | 잠깐만?? 나 어제 너네 집 가지도 않았거든!!
+wooje | Wooje | @wooje_z | 25d | 앗 서명 잘못 적었다 ㅋㅋ 파스타 진짜 맛있었어 형
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+Time: 32d
+Likes: 23
+Reposts: 3
+Image: none
+Text: 우제가 춥다고 후드티 하나만 빌려달라길래 왕호 형이 날 똑바로 쳐다보며 "그거 절대 못 돌려받아" 하더라. 형 말이 맞았어.
+Comments:
+wooje | Wooje | @wooje_z | 32d | 오버핏이고 따뜻하잖아, 이제 모두의 것이야
+
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+Time: 40d
+Likes: 15
+Reposts: 1
+Image: none
+Text: 발코니에서 왕호 형이랑 진지한 어른의 대화를 시도하려는데 아래층에서 우제가 마리오카트 1대1 지면서 토드한테 소리 지르고 있었음
+Comments:
+wangho | Wangho | @wangho_98 | 40d | "토드가 치트 쓴다!" 소리가 동네 전체에 울려 퍼졌지 ㅋㅋ
+wooje | Wooje | @wooje_z | 40d | 그 파란 등껍질은 개인적인 원한이었단 말이야 형도 알잖아
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+Time: 49d
+Likes: 20
+Reposts: 2
+Image: none
+Text: 우제가 "진짜 굶어 죽기 직전"이라고 해서 자정에 40분 운전해서 갔더니, 왕호 형이 벌써 도착해서 반찬통에 담은 만두 먹이고 있었음
+Comments:
+wangho | Wangho | @wangho_98 | 49d | 뭐 네가 버블티 사 왔으니까 디저트는 생겼네.
+wooje | Wooje | @wooje_z | 49d | 진심 내 인생 톱 10 밤 중 하나였어 고마워 형들 <3

@@ -1,0 +1,57 @@
+title: 304호 기숙사 — 거실
+date: Oct 24 · 20:52
+
+---
+speaker: 현준
+atSeconds: 1
+text: 엄마한테는 이미 다 말했어. 대학교 자퇴하고 여기 떠날 거야.
+
+---
+speaker: 문
+atSeconds: 5
+text: 하지만... 수사받는 동안엔 이 도시를 떠날 수 없잖아.
+
+---
+speaker: 현준
+atSeconds: 9
+text: 경찰서에 가서 직접 말할 거야. 난 이거랑 아무 상관 없어... (서글프게) 그리고 이 죽음들이랑도 아무 상관없어. 날 여기에 억지로 붙잡아 둘 순 없어.
+
+---
+speaker: 문
+atSeconds: 15
+text: 넌 (...)이 무섭다고 했지만, 내 눈엔 너무 평범해 보이는데...
+
+---
+speaker: 현준
+atSeconds: 19
+text: 그 사람일지도 모른다는 생각, 한 번도 안 해봤어?
+
+---
+speaker: 문
+atSeconds: 23
+text: 그 사람이 그런 짓을 할 거라고는 생각 안 해.
+
+---
+speaker: 현준
+atSeconds: 27
+text: 파티 가기 전에 그 사람이 길 끝까지 (...)을 따라왔었어.
+
+---
+speaker: 문
+atSeconds: 31
+text: 그래도 그것 때문에 사람을 죽이진 않겠지, 안 그래?
+
+---
+speaker: 현준
+atSeconds: 35
+text: 어? 뭐야? 왜 그 사람을 감싸고 돌아?
+
+---
+speaker: 문
+atSeconds: 39
+text: 그런 거 아니야...
+
+---
+speaker: 현준
+atSeconds: 42
+text: 나 자러 갈게...

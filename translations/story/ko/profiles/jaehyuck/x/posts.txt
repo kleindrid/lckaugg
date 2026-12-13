@@ -1,0 +1,252 @@
+# Jaehyuck — X (Twitter) Posts
+# Add new posts separated by ---
+# Drop images in this folder and set Image: filename.jpg (or Image: none)
+
+Chapter: 8, 9, 10
+Time: 15m
+Likes: 5
+Reposts: 2
+Image: none
+Text: 이 도시는 안에서부터 썩어가고 있어.
+
+---
+Chapter: 6, 7, 8, 9, 10
+Time: 2h
+Likes: 5
+Reposts: 4
+Image: none
+Text: 오래된 빚을 청산할 때의 문제는 이자가 너무 불어나서 아무도 감당할 수 없게 된다는 거야.
+
+---
+Chapter: 8, 9, 10
+Time: 1h
+Likes: 2
+Reposts: 0
+Image: none
+Text: 추워서 깨지 않고 몇 시간 만에 드디어 잠들었다. 기분은 좋았지만, 이 모든 게 빨리 끝났으면 좋겠다는 생각은 변함없어.
+
+---
+Chapter: 9, 10
+Time: 3h
+Likes: 1
+Reposts: 0
+Image: none
+Text: 약 덕분에 겨우 뻗었다. 꿈을 꿨는지도 기억 안 나고, 깼을 때 잠깐 동안 모든 게 조용했다. 그냥 영원히 그 텅 빈 공간에 머물 수 있으면 좋겠어.
+
+---
+Chapter: 10
+Time: 3h
+Likes: 1
+Reposts: 0
+Image: none
+Text: 솔직히 왜 우리가 고통받으려고 태어났는지 모르겠어.
+
+---
+Chapter: 10
+Time: 3h
+Likes: 1
+Reposts: 0
+Image: none
+Text: 나는 피와 눈물 속에서 허우적거려.
+
+---
+Chapter: 6, 7, 8, 9, 10
+Time: 2h
+Likes: 3
+Reposts: 3
+Image: none
+Text: 애초에 내 것이 아니었어야 할 기억들.
+Comments:
+jihoon | Jihoon | @jihoonjjjj | 1h | 전화 받아.
+mingyu | Mingyu | @jmingyu_fm | 42m | 형 진짜 지금 어디야, 제발 답장 좀 해.
+
+---
+Chapter: 5, 6, 7, 8, 9, 10
+Time: 18m
+Likes: 2
+Reposts: 1
+Image: none
+Text: 이 재킷 원단 더럽게 따가운데, 도저히 벗어둘 수가 없어.
+
+---
+Chapter: 5, 6, 7, 8, 9, 10
+Time: 4h
+Likes: 5
+Reposts: 2
+Image: none
+Text: 세상에, 이 꼴 보기 싫은 범죄 실화 인플루언서들은 실제 사람들이 살해당하는 걸 보고도 썸네일 클릭 수 뽑으려고 바로 링라이트부터 켜네. 어디에도 염치라곤 남아있질 않아.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 3h | TwinSkullsLive 모든 계정 뮤트함, 썸네일 보니까 토 나와
+
+---
+Chapter: 5, 6, 7, 8, 9, 10
+Time: 2h
+Likes: 5
+Reposts: 2
+Image: none
+Text: 콩 심은 데 콩 나고 팥 심은 데 팥 난다.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 1h | 형 괜찮아? 어제부터 내 메시지 답장이 없네.
+
+---
+Chapter: 3, 4, 5, 6, 7, 8, 9, 10
+Time: 2h
+Likes: 5
+Reposts: 3
+Image: none
+Text: 사람들이 비누랑 물로 씻어낼 수 있다고 착각하는 얼룩이 얼마나 많은지 진짜 웃음만 나와.
+Comments:
+jihoon | Jihoon | @jihoonjjjj | 1h | 또 무슨 소리야.
+mingyu | Mingyu | @jmingyu_fm | 45m | 어젯밤 도현이 형네서 재킷에 뭐 묻었어??
+
+---
+Chapter:  7, 8, 9, 10
+Time: 2h
+Likes: 5
+Reposts: 3
+Image: none
+Text: 용서해 줘: 난 우울하고 지루한 사람이야.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 45m | 난 형 좋아해, 이런 글 그만 올려 :c
+
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 5h
+Likes: 5
+Reposts: 1
+Image: none
+Text: 사람들이 남긴 끔찍한 말들로만 알게 된 누군가가 그립다.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 4h | 오늘 밤 연습 올 거야?
+kwanghee | Kwanghee | @kwanghee_live | 4h | 진료소 끝나고 저녁 먹을 거면 연락해.
+jihoon | Jihoon | @jihoonjjjj | 3h | 대낮부터 또 저격성 글이네.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 4d
+Likes: 5
+Reposts: 1
+Image: none
+Text: 먹으려고 도넛 한 박스 사놨는데 진료소 대타 호출 들어옴, 아 짜증나.
+Comments:
+suhwan | Suhwan | @suhwan_gg | 4d | 반은 먹었어. 고마워.
+kwanghee | Kwanghee | @kwanghee_live | 4d | 글레이즈드 하나만 내 거 남겨둬
+
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 7d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 민규가 정오도 되기 전에 지하 연습실에서 음성 메모 세 개를 보냈다. 여전히 에너지가 좋네.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 7d | 4번 테이크 들어보면 깜짝 놀랄걸!!
+siwoo | Siwoo | @sihaos | 7d | 여전히 예의 바른 룰러 ㅋㅋ
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 12d
+Likes: 4
+Reposts: 0
+Image: none
+Text: 지훈이랑 음성 채팅 하면서 공포 게임 캠페인 다 깼다. 현실의 조용한 방이 훨씬 쉽게 해내는 걸 게임은 그림자로 무섭게 만들려고 애쓰는 게 웃기네.
+Comments:
+jihoon | Jihoon | @jihoonjjjj | 12d | 형 지하실 스테이지에서 눈 하나 깜짝 안 했잖아 ㅋㅋ
+kwanghee | Kwanghee | @kwanghee_live | 12d | 다음엔 나도 초대해, 통화방에 정상인처럼 비명 지르는 사람 한 명은 있어야지
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 19d
+Likes: 2
+Reposts: 0
+Image: none
+Text: 계속 일어나야 할 좋은 이유 하나만 떠올려 보려고 애쓰는 중.
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 19d | 야. 오늘 밤 교대 끝나고 방에 틀어박혀 있지 마,
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 26d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 새벽에 그 탐정 RPG 마지막 챕터 깼다. 사람들은 세이브 파일을 지우면 그때의 선택들이 머릿속에 남아 있지 않을 거라고 진짜로 믿는다니까.
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 26d | 가서 자!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 34d
+Likes: 1
+Reposts: 0
+Image: none
+Text: 왜 나한테 이런 짓을 했어? 난 당신의 아기였잖아. 당신이 날 이렇게 만들었어. 당신이 날 만들었어. 당신이 날 만들었어. 당신이 날 만들었어. 당신이 날 만들었어.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 45d
+Likes: 4
+Reposts: 0
+Image: none
+Text: 저녁 전에 수환이 배치고사 두 판 캐리해 줬다. 평소처럼 마이크에선 거의 말도 안 하네.
+Comments:
+suhwan | Suhwan | @suhwan_gg | 45d | 캐리 고마워.
+kwanghee | Kwanghee | @kwanghee_live | 45d | 나 들어가서 네 킬 다 뺏는 거 기다려 ㅋㅋ
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 58d
+Likes: 0
+Reposts: 0
+Image: none
+Text: 충분히 오래 가만히 서 있으면—이미 거의 사라진 거나 다름없어.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 74d
+Likes: 3
+Reposts: 0
+Image: none
+Text: 빗소리 루프 네 시간 틀어놓고 텅 빈 마을 맵에 캐릭터만 세워뒀다. 어떤 날엔 마우스 커서 움직이기도 싫고 그냥 의자에 앉아 썩어가고 싶어.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 92d
+Likes: 1
+Reposts: 0
+Image: none
+Text: 이웃들한테 웃어주고, 맥박 재고, 붕대 건네주는 게 얼마나 쉬운지 알아? 그러다 내가 자다 숨이 멎어도 며칠 동안 아무도 모를 거라는 걸 깨닫지.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 118d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 고등학교 때 하던 옛날 MMORPG를 시작 마을만 걸어보려고 다시 깔았다. 친구 목록의 길드원들이 전부 "마지막 접속 11년 전"으로 뜬다. 뭐든 이렇게 죽어가는 게 이상해.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 145d
+Likes: 0
+Reposts: 0
+Image: none
+Text: 진료소 계단 밖에서 잠든 것처럼 날개를 곱게 접고 죽은 새를 발견했다. 아무도 밟지 않게 덤불 쪽으로 옮겨줬다. 솔직히 그 조용하고 평화로운 모습이 부러웠다.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 180d
+Likes: 2
+Reposts: 0
+Image: none
+Text: 어떤 버릇들은 다른 사람의 손에서 나온 것 같아.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+Time: 220d
+Likes: 1
+Reposts: 0
+Image: none
+Text: 먹지도 자지도 못하겠고, 오늘 밤 손을 네 번이나 씻었는데 찬물에도 여전히 피부에 뭔가 묻어 있는 기분이야. 그냥 모든 게 어두워지고 끝나버렸으면.

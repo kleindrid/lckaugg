@@ -1,0 +1,62 @@
+# Chapter 9 — Minseok's Return & Quiet Ride Home (12:34)
+
+id: narration-ch9-minseok-return
+chapter: 9
+title: 건물 밖 — 한 번의 기회
+location: 민석의 건물 밖
+dateTime: Thu, Oct 29 · 12:34
+summary: 편의점에서 돌아오기 몇 초 전 상혁은 민석의 휴대전화를 잠그고 조수석에 도로 내려놓는다. 건물 앞에 도착하자 민석은 담담한 가면을 벗고, 상혁이 수사 중이라는 사실을 알고 있다며 복수를 위해 돕고 싶다면서 한 번의 기회를 더 주겠다고 말한다.
+image: /assets/media/onemorechance_91dbc1ae.jpg
+
+---
+kind: narration
+text: 민석이 비닐봉지를 들고 돌아오고 있었다. 소년의 손이 문손잡이에 닿기 전, 상혁은 휴대전화 화면을 잠그고 원래 있던 그대로 조수석 위에 돌려놓았다.
+
+---
+kind: narration
+text: 민석이 차에 타자 상혁은 기어를 넣고 그 폭로들의 무게를 곱씹으며 완전한 침묵 속에서 다시 차를 몰았다.
+
+---
+kind: narration
+text: 민석의 건물 앞에 차를 세웠지만, 소년은 내리려 하지 않았다. 그는 커다란 눈으로 상혁을 뚫어져라 쳐다보았다.
+
+---
+kind: dialogue
+speaker: 민석
+text: “형이 이 모든 걸 조사하고 있다는 거 알아요.”
+
+---
+kind: narration
+text: 민석의 목소리는 차분했고, 아까의 해리 상태 같은 기색은 사라져 있었다. 상혁은 혼란스러운 학생의 가면을 유지한 채 천천히 그쪽으로 고개를 돌렸다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “무슨 소리야?”
+
+---
+kind: narration
+text: 민석은 슬픈 미소를 지으며 고개를 저었다.
+
+---
+kind: dialogue
+speaker: 민석
+text: “괜찮아요... 안 믿을 줄 알았어요. 하지만 전 믿어도 되는 사람이에요. 그리고 돕고 싶어요.”
+
+---
+kind: dialogue
+speaker: 민석
+text: “토끼 살인마가 제가 깊이 사랑하던 두 사람을 빼앗아 갔고... 제 몸과 마음에 상처를 냈으니까요. 전 그냥 이 모든 일에 복수하고 이 이야기를 끝내고 싶을 뿐이에요.”
+
+---
+kind: narration
+text: 그 진심 앞에서 상혁은 할 말을 잃었다. 부정할 수 없는 민석의 고통 앞에서 무관심한 학생이라는 가면이 흔들렸다. 아무것도 인정할 수 없었고 임무를 위태롭게 할까 두려웠기에, 그는 그저 침묵을 지켰다.
+
+---
+kind: dialogue
+speaker: 민석
+text: “기회를 한 번 더 드릴게요.”
+
+---
+kind: narration
+text: 민석은 평소보다 낮은 목소리로 말을 맺고, 차에서 내려 집 쪽으로 걸어갔다.

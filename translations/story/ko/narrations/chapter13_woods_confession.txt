@@ -1,0 +1,128 @@
+# Chapter 13 — The Clearing: The Confession & The Brothers (02:02)
+
+id: narration-ch13-woods-confession
+chapter: 13
+title: 공터 — 자백과 형제들
+location: 캠퍼스 숲 · 달빛 공터
+dateTime: Mon, Nov 2 · 02:02
+summary: 가면 벗은 재혁의 얼굴에 눈물이 흐르는 가운데 수환은 그가 사람을 죽였을 리 없다며 부정하고, 시우는 도현의 죽음으로 그를 추궁한다. 재혁이 오해는 없다고 인정한 뒤, 상혁은 재혁이 유전자 검사를 바꿔치기했고 수환이 바로 왕호의 잃어버린 동생임을 폭로한다.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: 모두가 벌어지는 일을 이해하려 애쓰는 동안 가면 벗은 살인마의 얼굴에 눈물이 흘러내렸다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "무슨 일이에요, 형?"
+
+---
+kind: dialogue
+speaker: 재혁
+text: "수환아, 이럴 생각은 아니었어."
+
+---
+kind: narration
+text: 수환은 조각들이 맞춰지길 거부하듯 고개를 저으며 그를 멍하니 바라보았다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "형이었어요? 말도 안 돼요. 형이 사람을 죽일 리 없잖아요."
+
+---
+kind: narration
+text: 패닉이 공포로 바뀌며 시우의 목소리가 갈라졌다.
+
+---
+kind: dialogue
+speaker: 시우
+text: "도현이! 왜 죽였어, 응, 왜?"
+
+---
+kind: narration
+text: 민규가 충격을 누그러뜨리려 손을 살짝 들었다.
+
+---
+kind: dialogue
+speaker: 민규
+text: "잠깐만, 오해일 수도 있잖아."
+
+---
+kind: narration
+text: 쓰라리고 닳아버린 목소리로 시우가 쏘아붙였다.
+
+---
+kind: dialogue
+speaker: 시우
+text: "아, 쟤니까 오해가 있었겠지."
+
+---
+kind: narration
+text: 재혁은 공터 너머를 바라보며 조용하고 체념한 한숨을 내쉬었다.
+
+---
+kind: dialogue
+speaker: 재혁
+text: "아니. 오해 같은 건 없어. 처음부터 계속 나였어."
+
+---
+kind: narration
+text: 수환이 상처받고 절박한 얼굴로 앞으로 나섰다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "왜요, 형? 왜?"
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "그도 속은 거야. 너희 둘 다 납치된 거라고."
+
+---
+kind: narration
+text: 그 말이 뜻하는 바를 깨달은 왕호가 미간을 찌푸리며 고개를 돌렸다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "잠깐만, 그럼..."
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "맞아. 재혁이가 검사를 바꿔치기했어. 네 진짜 동생은 네 바로 앞에 있어."
+
+---
+kind: narration
+text: 수환은 눈썹을 찌푸리며 눈을 깜박였다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "네?! 하나도 이해가 안 가요—검사라니요?"
+
+---
+kind: narration
+text: 깨달음이 스친 왕호가 날카롭게 재혁을 노려보았다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "그럼 처음부터 알고 있었잖아!"
+
+---
+kind: narration
+text: 과거에 사로잡힌 듯 재혁의 시선이 바닥으로 떨어졌다.
+
+---
+kind: dialogue
+speaker: 재혁
+text: "너를 처음 본 순간부터 알았어. 할머니가 늘 분명히 말씀하셨거든, 수환이가 네 동생이고 우리 엄마가 너희한테서 데려온 거라고. 너희가 괴롭혔으니까."
+
+---
+kind: dialogue
+speaker: 재혁
+text: "비밀로 하겠다고 약속하게 하셨어. 우리가 더 좋은 가족이 돼 줄 거라고 하셨지. 엄마가 돌아가신 뒤로 내 인생은 지옥으로 변했어. 너무 어렸거든. 우린 마을 끝자락에 살았고, 대부분 내가 수환이를 돌봤어. 그리고 할머니는 항상 울고 계셨지..."

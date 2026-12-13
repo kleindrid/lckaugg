@@ -1,0 +1,145 @@
+# Chapter 12 — Wangho's Call (22:10)
+
+id: narration-ch12-wangho-siwoo-flat
+chapter: 12
+title: 어디야?
+location: 500동 기숙사 · 시우의 아파트
+dateTime: Sun, Nov 1 · 22:10
+summary: 상혁과 대화한 지 20분 뒤, 왕호가 시우의 아파트 건물 밖에서 몰래 전화를 건다.
+image: /assets/media/whereareyou_ffb68388.jpg
+
+---
+kind: narration
+text: 500동 기숙사의 좁은 복도에서, 왕호는 휴대전화를 코트 주머니 깊숙이 넣고 통화를 음소거한 채 손을 들어 시우의 아파트 문을 두드렸다.
+
+---
+kind: narration
+text: 잠시 뒤 문이 살짝 열렸다. 시우는 체인 너머로 반 초쯤 서서 긴장된 눈으로 어둑한 복도 양 끝을 훑은 뒤 왕호의 얼굴에 시선을 고정했다.
+
+---
+kind: dialogue
+speaker: 시우
+text: "이 시간에 도대체 여기서 뭐 하는 거야?! 정신 나갔어?! 밖이 얼마나 위험한데!"
+
+---
+kind: narration
+text: 왕호는 옷깃을 움켜쥐고 숨을 고르며, 문턱을 넘어갈 수 있을 만큼 충분히 겁에 질린 것처럼 들리려 애썼다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "나... 얘기할 사람이 아무도 없었어. 제발 안에만 들여보내 줘."
+
+---
+kind: narration
+text: 시우는 턱에 힘을 준 채 문간에서 망설이다가 결국 한 걸음 비켜 안으로 손짓하고, 뒤에서 걸쇠를 굳게 잠갔다.
+
+---
+kind: narration
+text: 비좁은 거실 안에서 왕호는 소파 근처에 선 채, 도현이 죽기 전 시우와 도현을 이어주는 무언가를 은근슬쩍 떠보았다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "도현이 일 이후로... 미칠 것 같아. 그냥 머릿속 좀 끄고 진정시킬 게 필요해. 너희 둘이 굴리던 거 여기 남은 거 없어?"
+
+---
+kind: narration
+text: 시우의 표정이 순식간에 굳어지며 어깨가 방어적으로 뻣뻣해졌다.
+
+---
+kind: dialogue
+speaker: 시우
+text: "무슨 소리 하는지 모르겠어. 어떻게 도와줘야 할지도 모르겠고... 오늘 다들 나한테 몰려오기로 작정한 것 같네."
+
+---
+kind: narration
+text: 왕호는 목울대에서 쿵쾅거리는 맥박을 누르며 침을 삼키고 미끼를 한 걸음 더 밀어 넣었다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "음... 확실해? 지금 현금 넉넉하게 갖고 왔어... 아무한테도 말 안 할게, 그냥 잠깐이라도... 괜찮아지고 싶을 뿐이야."
+
+---
+kind: narration
+text: 시우의 눈이 차가운 의심으로 가늘어졌다. 왕호에게서 단 1초도 눈을 떼지 않은 채 그는 복도 쪽으로 뒷걸음질치며 방에 가서 뭐 좀 확인해 보겠다고 말했다.
+
+---
+kind: narration
+text: 조용한 거실에 혼자 남자, 왕호는 시우가 모퉁이를 돌 때까지 기다렸다가—주머니에서 휴대전화를 꺼내 음소거를 풀고 다급하게 귀에 가져다 댔다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "상혁 씨... 저 진짜 너무 떨려요..."
+
+---
+kind: narration
+text: 수화기 너머에서 상혁의 목소리가 팽팽하고 다급한 속삭임으로 들려왔다—거칠진 않았지만 온 힘을 다해 애원하는 듯했다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "거기서 나와요, 왕호 씨. 진지하게... 왜 나간 거예요?"
+
+---
+kind: dialogue
+speaker: 왕호
+text: "뭐라도 해야 했어요. 형 혼자 다 하는 걸 그냥 앉아서 보고만 있을 순 없었으니까요."
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "그건 내 일이에요, 왕호 씨. 당신 일이 아니라고. 나와요."
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "시우가 엄청 수상해요. 거기 단 1초도 더 있으면 안 돼요."
+
+---
+kind: narration
+text: 둘은 전화기 너머로 낮고 급한 속삭임을 주고받았다.
+
+---
+kind: dialogue
+speaker: 한왕호
+text: "미안해요, 형... 와야 했어요. 도현이한테 무슨 일이 있었는지 알아야 했거든요."
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "이미 알잖아요. 걔랑 시우가 광희한테 무언가를 팔고 있었고, 광희가 돈을 안 주고 사라졌다는 걸요."
+
+---
+kind: dialogue
+speaker: 한왕호
+text: "너무 오래 걸리는데…"
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "제발 나와요."
+
+---
+kind: dialogue
+speaker: 한왕호
+text: "어... 어떻게 해야 할지 모르겠어요."
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "내가 지금 데리러 갈게요."
+
+---
+kind: narration
+text: 왕호가 대답하기도 전에, 날카롭고 무거운 굉음이 수화기를 찢었다—사람이나 무거운 물체가 나무 바닥에 세게 내리꽂히는 끔찍한 둔탁함이었다.
+
+---
+kind: narration
+text: 몇 초 뒤, 귀청을 때리는 일그러진 굉음이 마이크를 뚫고 터져 나왔다—누군가의 부츠가 잔혹한 힘으로 휴대전화를 내리찍는 분명한 무게였다.
+
+---
+kind: narration
+text: 유리가 갈라지는 메마른 파열음. 그리고 완전한 침묵.

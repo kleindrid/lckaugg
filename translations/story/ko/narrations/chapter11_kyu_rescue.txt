@@ -1,0 +1,224 @@
+# Chapter 11 — Emergency Call & Ambush at Kyu's House (19:30)
+
+id: narration-ch11-kyu-rescue
+chapter: 11
+title: 규의 집
+location: 규의 집 · 숲 경계
+dateTime: Sat, Oct 31 · 19:30
+summary: 수환의 이동 경로를 헛되이 수색하던 상혁은, 토끼 살인마가 문을 부수는 가운데 규의 집 화장실에서 걸려 온 민석의 음소거 전화를 받는다.
+image: /assets/media/ch7kyushouse_a35d76ac.jpg
+
+---
+kind: narration
+text: 주변을 헛되이 돌아다니며 수환의 집에서 구치소까지 경로를 되짚어본 끝에, 상혁은 숲속으로 들어가는 선택지를 지웠다. 더 시급한 일이 있었다.
+
+---
+kind: narration
+text: 바로 그때 민석에게서 걸려 온 전화가 울렸다. 상혁은 전화를 받고 마이크를 음소거한 채 가속 페달을 끝까지 밟았다. 엔진이 굉음을 내며 규의 집을 향해 고속으로 거리를 가르는 동안, 친구의 주머니 속에 있는 게 분명한 전화기 너머의 먹먹한 소리만 들려왔다.
+
+---
+kind: dialogue
+speaker: 규
+text: "살인마가 바로 저기 있어..."
+
+---
+kind: narration
+text: 규의 목소리가 떨리는 속삭임으로 울려 퍼졌다.
+
+---
+kind: dialogue
+speaker: 민석
+text: "세상에, 나 찾으러 다시 온 거야..."
+
+---
+kind: narration
+text: 민석이 완전한 패닉 상태로 대답했다.
+
+---
+kind: dialogue
+speaker: 규
+text: "코스튬을 봤어... 세상에, 우릴 봤어... 완전히 조용히 해, 문은 잠갔어."
+
+---
+kind: narration
+text: 화장실에 갇힌 채 이어진 침묵은 오래가지 않았다. 곧 나무 문을 때리는 무겁고 폭력적이며 규칙적인 쿵쿵거림이 들려왔고, 결국 문틀이 굉음과 함께 부서져 내렸다.
+
+---
+kind: dialogue
+speaker: 살인마
+text: "드디어 또 찾았네, 민석아."
+
+---
+kind: dialogue
+speaker: 민석
+text: "나가! 네가 누군지 이미 다 알아!"
+
+---
+kind: narration
+text: 민석이 비명을 질렀다. 살인마가 가학적으로 웃었다.
+
+---
+kind: dialogue
+speaker: 토끼 살인마
+text: "아니, 몰라. 너희 둘 다 목을 부러뜨려 줄게."
+
+---
+kind: dialogue
+speaker: 민석
+text: "나가!"
+
+---
+kind: narration
+text: 살인마가 쇼를 이어가기 전에 민석이 다시 비명을 질렀지만, 둔탁한 타격음과 무언가 바닥에 세게 쓰러지는 소리가 스피커를 찢고 터져 나왔다. 도로의 차들을 피하며 상혁의 심장이 덜컥 내려앉았다. 뭐였던 거지?
+
+---
+kind: narration
+text: 숨 막히는 침묵이 몇 초간 흐른 뒤, 도현의 목소리가 수화기를 갈랐다.
+
+---
+kind: dialogue
+speaker: 도현
+text: "빨리 여기서 나가!"
+
+---
+kind: narration
+text: 계단을 급하게 뛰어 내려가는 발소리가 통화음을 가득 채웠다.
+
+---
+kind: dialogue
+speaker: 민석
+text: "규 형 상태가 안 좋아… 도현아..."
+
+---
+kind: narration
+text: 민석이 숨을 헐떡이며 말했다.
+
+---
+kind: dialogue
+speaker: 규
+text: "난 괜찮아... 여기서 나가자… 세상에..."
+
+---
+kind: narration
+text: 규가 약하고 숨찬 목소리로 답했다.
+
+---
+kind: dialogue
+speaker: 도현
+text: "내려가서 경찰 불러!"
+
+---
+kind: narration
+text: 위층에서 도현이 명령했다.
+
+---
+kind: narration
+text: 민석과 규가 밖으로 뛰어나왔다. 민석이 상혁과 통화하려고 휴대전화를 꺼내는 정확히 그 순간, 상혁의 차가 타이어 마찰음을 내며 집 앞에 급정거했다.
+
+---
+kind: narration
+text: 세 사람은 동시에 그 장면을 목격했다. 토끼 살인마가 위층 창문으로 뛰어내려 숲을 향해 전력 질주하고, 도현이 망설임 없이 바로 뒤를 쫓아 뛰어내리는 모습이었다.
+
+---
+kind: narration
+text: 상혁은 충격 속에 그 장면을 노려보다 민석을 바라보았다. 아직 혼란을 정리하지 못한 규가 떨리는 목소리로 물었다.
+
+---
+kind: dialogue
+speaker: 규
+text: "방금 뭐였어, 민석아?... 저 남자 누구야?"
+
+---
+kind: narration
+text: 민석이 설명하기도 전에, 규는 아드레날린을 전부 쏟아내듯 분노를 폭발시켰다.
+
+---
+kind: dialogue
+speaker: 규
+text: "왜 여기 왔어, 민석아?! 미쳤어?! 오지 말라고 했잖아!"
+
+---
+kind: dialogue
+speaker: 민석
+text: "그럼 내가 안 왔으면 어떻게 됐을 것 같아?!"
+
+---
+kind: narration
+text: 민석도 규와 얼굴을 맞대고 소리쳤다.
+
+---
+kind: dialogue
+speaker: 민석
+text: "형은 지금 죽었을 거라고!"
+
+---
+kind: narration
+text: 바로 보도 위에서 둘은 정신을 잃은 듯 서로에게 고함을 지르며 다투기 시작했고, 상혁이 앞으로 나서며 단호하게 끼어들었다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "두 사람 지금 당장 경찰서로 가!"
+
+---
+kind: dialogue
+speaker: 민석
+text: "아니요! 저 살인마 뒤를 쫓아야 해요!"
+
+---
+kind: narration
+text: 민석이 숲 경계를 가리키며 즉각 반발했다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "제정신이야? 저놈은 숲으로 들어갔어. 거기서 길 잃으면 우리 셋 다 끝장이야."
+
+---
+kind: narration
+text: 상혁이 차갑고 단호한 어조로 대답했다.
+
+---
+kind: dialogue
+speaker: 민석
+text: "그럼 도현이는요?! 그냥 거기 내버려 둘 거예요?"
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "내가 나중에 뒤쫓을게, 너희 둘은 안전한 곳으로 가야 해."
+
+---
+kind: narration
+text: 상혁이 민석의 어깨를 붙잡으며 정신을 차리라고 설득했다.
+
+---
+kind: dialogue
+speaker: 민석
+text: "싫어요! 더는 아무도 죽게 안 둬요! 제발 놔줘요!"
+
+---
+kind: narration
+text: 민석이 반항적인 눈빛으로 손을 뿌리쳤다.
+
+---
+kind: narration
+text: 상혁은 눈을 맞추려 민석의 두 손을 붙잡았다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "민석아. 규를 봐! 충격받아서 서 있기도 힘들잖아! 여기 길바닥에 혼자 놔두고 총도 없이 어둠 속으로 뛰어들어 우리 편인지도 모르는 놈과 살인마를 쫓을 셈이야?!"
+
+---
+kind: narration
+text: 민석은 얼어붙었고, 눈물 고인 눈이 상혁과 어두운 숲 사이를 오갔다.
+
+---
+kind: narration
+text: 상혁은 목소리를 낮췄지만, 거역할 수 없는 권위를 실었다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "지금은 규 옆에 있어야 해. 곧장 경찰서로 데려가. 내가 바라는 건 그거 하나뿐이야. 총도, 준비도, 시야도 없이 저 숲에 뛰어들면 또 다른 희생자가 될 뿐이야. 밖에서 추적할 수 있는 건 내가 해볼 테니까, 넌 지금 당장 여기 살아 있는 사람을 지켜. 가!"

@@ -1,0 +1,305 @@
+# Chapter 13 — The Clearing: The Grandmother & The Fire (02:08)
+
+id: narration-ch13-woods-backstory
+chapter: 13
+title: 공터 — 할머니와 화재
+location: 캠퍼스 숲 · 달빛 공터
+dateTime: Mon, Nov 2 · 02:08
+summary: 재혁은 할머니의 집착과 강제된 항우울제, 악몽, 그리고 일기장이 어떻게 자신을 도현의 열쇠 훔치기와 밴드 차고 방화, 목격자 살해로 몰아넣었는지 무너지듯 자백하고, 왕호는 수환이 진정 잃어버린 동생 윤호임을 깨닫는다.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "할머니는... 항상 우셨어. 끊임없이."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "똑같은 말을 주문처럼 몇 번이고 계속 되뇌셨어..."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "엄마를 해친 사람들이 저 밖에 자유롭게 살면서 우릴 비웃고 있다고 하셨어."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: "언젠가 다시 돌아가서 복수할 거라며... 그때가 되면 자길 도울 만큼 크고 강해질 거냐고 물으셨지."
+
+---
+kind: narration
+image: /assets/media/My_grandmother..._she_used_to_cry_all_the_time._Constantly_030f12d5.png
+text: 그는 수환의 눈을 마주 보지 못한 채 소매 등 쪽으로 눈물을 훔쳤다.
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/She_tried_to_take_her_own_life.._1c514ab3.
+text: "내가 크면서 상황은 더 나빠지기만 했어. 할머니는 스스로 목숨을 끊으려 하셨고..."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/She_tried_to_take_her_own_life.._1c514ab3.
+text: "저 사람들은 행복한 가족을 꾸리고 사는데 도저히 살 수가 없다며 나보고 수환이를 돌보라고 하셨어..."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/She_tried_to_take_her_own_life.._1c514ab3.
+text: "...우린 그 끝없는 구덩이에 갇혀 있는 동안 말이야."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/I_isolated_myself_completely._I_didn_t_talk_to_anyone_at_school_55f9653e.png
+text: "할머니는 항우울제를 드셨고 나한테도 억지로 먹이셨어. 난 스스로를 완전히 고립시켰지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/I_isolated_myself_completely._I_didn_t_talk_to_anyone_at_school_55f9653e.png
+text: "학교에선 아무하고도 말 안 했어. 사람들이 날 해칠까 봐 무서워서 할머니랑 집에만 갇혀 있었어."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/I_isolated_myself_completely._I_didn_t_talk_to_anyone_at_school_55f9653e.png
+text: "풀리지 않은 영적인 빚이 있는 우리가 인생을 즐기는 건 옳지 않다고 하셨어."
+
+---
+kind: narration
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: 재혁이 흐느낌을 삼켰다.
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: "그 말을 너무 많이 들어서... 머릿속이 망가졌어. 잠을 못 잤고, 겨우 잠들면 악몽을 꿨어..."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: "...내가 사랑하는 사람들이 산 채로 불타는 의식 꿈이었어. 그다음엔 목소리가 들리기 시작했고, 약 속에 파묻혀 살았지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/I_heard_it_so_many_times..._it_messed_with_my_head._I_couldn_t_sleep._b9705e1d.png
+text: "난... 그게 내 엄마 목소리인 줄 알았어. 복수할 때까지 절대 편히 못 쉰다고 말한다고."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "그리고 그 일기장을 읽었을 때... 거기 적힌 것들이 인간이란 존재 자체에 대한 절대적인 혐오감을 느끼게 했어."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "더 이상 이 세상에 살고 싶지 않았어. 그냥 생각을 멈추려고 죽고 싶었지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "열심히 공부해서 대학도 가고 졸업도 했지만 여전히 그 기분을 떨칠 수 없었어. 인체에 대한 모든 수업에서 난 피와 상처, 원인과 결과에만 집중했지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/And_when_I_read_the_diary..._the_things_written_in_there_made_me_feel_absolute_disgust_for_human_existence_53131da3.png
+text: "그러다... 준비됐다고 결심했어. 할머니께 돌아가겠다고 말씀드렸지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/The_band_was_popular_if_I_hit_them_first__it_would_spread_panic__and_everyone_would_know_the_Rabbit_was_back._adb6166c.png
+text: "막 졸업하고 병원 인턴십을 구했어. 거기선 사람들을 더 깊이 알 수 있고 다른 것들에도 접근할 수 있었거든."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/The_band_was_popular_if_I_hit_them_first__it_would_spread_panic__and_everyone_would_know_the_Rabbit_was_back._adb6166c.png
+text: "딱 여덟 달이 지났을 때 더 이상 못 참겠더라. 바로 그날 밤에 시작하고 싶었어."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/The_band_was_popular_if_I_hit_them_first__it_would_spread_panic__and_everyone_would_know_the_Rabbit_was_back._adb6166c.png
+text: "그 밴드는 유명했어—그 애들을 먼저 치면 공포가 퍼지고 모두가 토끼가 돌아왔다는 걸 알 테니까."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/_I_got_close_to_Dohyeon_because_he_had_access_to_the_station_keys._He_trusted_me_too_much._At_a_party_at_his_place__I_stole_the_keys._The_next_night__I_sneaked_in_and_stole_the_costume._Nobody_saw_me._That_was_th_91aef253.png
+text: "경찰서 열쇠에 접근할 수 있어서 도현이한테 가까워졌어. 걔는 날 너무 많이 믿었지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/_I_got_close_to_Dohyeon_because_he_had_access_to_the_station_keys._He_trusted_me_too_much._At_a_party_at_his_place__I_stole_the_keys._The_next_night__I_sneaked_in_and_stole_the_costume._Nobody_saw_me._That_was_th_91aef253.png
+text: "걔네 집 파티에서 열쇠를 훔쳤어. 다음 날 밤에 몰래 들어가서 코스튬을 훔쳤고, 아무도 못 봤지."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/_I_got_close_to_Dohyeon_because_he_had_access_to_the_station_keys._He_trusted_me_too_much._At_a_party_at_his_place__I_stole_the_keys._The_next_night__I_sneaked_in_and_stole_the_costume._Nobody_saw_me._That_was_th_91aef253.png
+text: "그 순간 보안이 얼마나 허술한지 깨달았어... 뭐든 할 수 있을 것 같았지."
+
+---
+kind: dialogue
+speaker: 민규
+text: "그게 기분을 더 나쁘게 만들진 않았어?"
+
+---
+kind: narration
+text: 굳어진 목소리로 민규가 물었다.
+
+---
+kind: dialogue
+speaker: 재혁
+text: "그럴 줄 알았겠지."
+
+---
+kind: narration
+text: 눈물로 시야가 흐려진 재혁이 쓰라리게 속삭였다.
+
+---
+kind: dialogue
+speaker: 재혁
+text: "하지만 밴드 차고를 떠나온 뒤로... 드디어 그 목소리들이 멈췄어. 태어나서 처음으로 진짜 평화로운 기분이 들었어."
+
+---
+kind: narration
+text: 그가 거친 숨을 들이쉬었다.
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/_Except_for_that_woman_in_the_car._She_wasn_t_supposed_to_be_there._But_she_saw_me_leaving_the_garage._Three_weeks_later_03239a60.png
+text: "차 안에 있던 그 여자만 빼고. 거기 없었어야 했는데, 차고에서 나오는 날 봐버렸어."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/_Except_for_that_woman_in_the_car._She_wasn_t_supposed_to_be_there._But_she_saw_me_leaving_the_garage._Three_weeks_later_03239a60.png
+text: "3주 뒤에 그 여자가 할머니한테 전화해서 다 말했어. 집에 왔을 때 할머니는 격노하셨고—나약하다고 소리치셨어..."
+
+---
+kind: dialogue
+speaker: 재혁
+image: /assets/media/_Except_for_that_woman_in_the_car._She_wasn_t_supposed_to_be_there._But_she_saw_me_leaving_the_garage._Three_weeks_later_03239a60.png
+text: "...감당 못 할 거면 그냥 포기하라고 하셨지. 그래서... 나가서 그 여자를 치워버렸어. 경찰에 가기 전에."
+
+---
+kind: dialogue
+speaker: 수환
+text: "세상에... 처음부터 형이었어. 다 거짓말이었구나..."
+
+---
+kind: narration
+text: 공포에 휩싸인 수환이 중얼거렸다.
+
+---
+kind: narration
+text: 왕호의 턱이 굳어지며 재혁과 수환을 번갈아 쳐다보았다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "그래서 할머니가 들려준 이야기 때문에 사람들을 쫓은 거야? 무고한 사람들을 해치고—내 동생을 빼앗고—"
+
+---
+kind: dialogue
+speaker: 재혁
+text: "내가 돌봤어!"
+
+---
+kind: narration
+text: 나무들에 메아리치는 비명과 함께 재혁이 절박한 흐느낌을 터뜨렸다.
+
+---
+kind: dialogue
+speaker: 재혁
+text: "내 동생이기도 해! 그게 무슨 말인지 알아?! 피는 아니래도 내가 키웠다고!"
+
+---
+kind: dialogue
+speaker: 수환
+text: "그날 강도짓한 건 미안해요."
+
+---
+kind: narration
+text: 수환이 왕호에게 조용히 말했다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "돈이 필요했어요... 옳지 않다는 건 알았지만..."
+
+---
+kind: narration
+text: 왕호가 깨달은 듯 수환을 멍하니 바라보았다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "세상에... 너 정말 윤호구나. 애들이 너한테 무슨 짓을 한 거야? 네 눈, 네 얼굴... 내가 왜 한 번도 못 알아봤을까?"
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "검사가 가짜라는 건 알아냈어. 하지만 은희 아들을 찾기 전까진 수환이가 네 동생이라는 걸 증명할 수 없었어. 그때 조각들이 맞아떨어진 거야."
+
+---
+kind: dialogue
+speaker: 재혁
+text: "그냥 널 지키고 싶었을 뿐이야…"
+
+---
+kind: dialogue
+speaker: 수환
+text: "왜요, 형? 왜 말 안 했어요? 지금 형 모습이 어떤지 봐요!!"
+
+---
+kind: dialogue
+speaker: 재혁
+text: "할머니가 네 어린 시절마저 망칠까 봐 너무 무서웠어! 절대 아무 말도 안 하겠다고 약속하게 했다고!"
+
+---
+kind: narration
+text: 재혁이 수환을 향해 손을 뻗다 부끄러움에 도로 거두며 울부짖었다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "그래서 다 이렇게 끝나는 거예요?! 형 꼴을 봐요!"
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "그 여자가 널 이용한 거야. 직접 하긴 너무 약했던 일을 시키려고 네 안에 그 증오를 심어놓은 거지."
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "그 여자가 살인마의 친어머니야. 하지만 너희 둘 중 누구도 그 가족 소속이 아니야."
+
+---
+kind: dialogue
+speaker: 재혁
+text: "아니, 난 맞아! 내가 걔네랑 뭐가 다른데?! 그게 내가 한 일을 지워주진 않잖아! 내 선택은 내가 한 거야!"
+
+---
+kind: narration
+text: 재혁은 쏘아붙였지만 목소리가 갈라졌다. 그는 고개를 숙인 채 몸을 떨며 자백을 이어갔다.

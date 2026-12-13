@@ -1,0 +1,209 @@
+# Chapter 9 — Night Scene: The Bloody Dorm & Accusation (22:00)
+
+id: narration-ch9-dorm-bloody-scene
+chapter: 9
+title: 304호 기숙사 — 피 묻은 방
+location: 304호 기숙사 동
+dateTime: Thu, Oct 29 · 22:00
+summary: 밤에 304호 기숙사로 돌아온 상혁은 텅 빈 복도와 반쯤 열린 문, 그리고 방 안의 다량의 혈흔을 발견한다. 밖으로 뛰쳐나온 그는 안에 들어가 자신을 의심하는 현준과, 둘 다 수업을 빠졌다고 폭로하는 진성을 차례로 마주친다.
+
+---
+kind: narration
+text: 상혁은 기숙사에 도착하자마자 올라가기도 전에 이상한 불길함을 느꼈다. 아까 배치돼 있던 경비들이 사라지고 없었다. 복도는 지나치게 텅 비어 있었고, 방문 앞에 섰을 때 문은 잠겨 있지 않고 어색하게 살짝 열려 있었다. 숨이 막힐 듯 무거운 침묵이 안에서 흘러나왔다.
+
+---
+kind: narration
+text: 그는 천천히 문을 밀고 안으로 들어섰다.
+
+---
+kind: narration
+text: 거실 한가운데에 검붉은 피웅덩이가 고여 있었다. 그 광경이 눈을 찔렀고, 갑자기 혈압이 떨어지면서 공기가 희박해지고 잠시 현기증이 일었다. 상혁은 침을 꿀꺽 삼키며 바닥을 가로지르는 핏자국을 눈으로 따라갔지만, 몸이 끝까지 가기를 거부했다. 용기가 중간에서 꺾였다. 갈비뼈를 세차게 두드리는 심장 소리를 안은 채 그는 뒤돌아 급히 밖으로 뛰어나와 보도 위에서 경비들을 두리번거렸다.
+
+---
+kind: narration
+text: 가슴이 거칠게 오르내렸다. 예고도 준비도 없이 날것의 공포와 정면으로 마주하며 이런 범죄 현장에 곧장 걸어 들어온 것은 처음이었다.
+
+---
+kind: narration
+text: 그가 밖에서 마음을 가라앉히려는 사이, 주머니에 손을 꽂고 지친 표정을 한 현준이 주변 건물 쪽에서 걸어 나왔다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “상혁아, 무슨 일이야?”
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “아무것도...”
+
+---
+kind: narration
+text: 상혁은 단호하게 들리려 애썼지만 목소리가 지나치게 약하게 나왔다. 현준은 눈을 가늘게 뜨고 잠시 그를 살폈다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “흠, 너 좀 이상해.”
+
+---
+kind: narration
+text: 상혁은 아무 말도 하지 않았다. 몇 초간의 침묵 끝에 현준은 한숨을 쉬며 고개를 젓고 기숙사 입구로 몸을 돌렸다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “오늘도 학교에서 너 못 봤어, 이러다 학점 다 날리겠네.”
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “현준아, 나랑 캠퍼스 좀 같이 가자.”
+
+---
+kind: narration
+text: 상혁은 한 걸음 앞으로 나서며 즉시 말했다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “도서관에서 책 좀 찾아와야 해서.”
+
+---
+kind: narration
+text: 현준은 멈춰 서서 말도 안 되는 소리를 들었다는 듯 쳐다보더니 헛웃음을 지었다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “정신 차려, 제발, 도서관 이미 문 닫았어. 내일 가서 가져와.”
+
+---
+kind: narration
+text: 그는 다시 몸을 돌려 문 쪽으로 곧장 걸어갔다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “잠깐, 현준아.”
+
+---
+kind: dialogue
+speaker: 현준
+text: “이제 또 뭔데?”
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “기숙사에 들어가지 마.”
+
+---
+kind: narration
+text: 현준이 미간을 찌푸리며 다시 멈춰 섰다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “왜? 무슨 일 있었어?”
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “지금 들어가고 싶지 않을 거야.”
+
+---
+kind: dialogue
+speaker: 현준
+text: “뭐?”
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “그 애가...”
+
+---
+kind: narration
+text: 상혁은 땅에 시선을 고정한 채 망설였다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “그 애가 뭐? 빨리 말해 봐.”
+
+---
+kind: narration
+text: 상혁은 다시 얼어붙었다. 마른 목에 걸려 말이 나오지 않았다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “아, 몰라...”
+
+---
+kind: narration
+text: 현준은 경고를 무시하고 기숙사 안으로 들어섰다. 안에 무엇이 놓여 있는지 보는 데는 단 두 걸음이면 충분했다. 그의 움직임이 그대로 멈췄다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “세상에... 이게 뭐야... 믿을 수가 없어...”
+
+---
+kind: narration
+text: 그는 숨이 멎은 듯한 목소리로 중얼거렸다. 상혁을 향해 고개를 돌렸을 때, 얼굴의 충격은 날카롭고 고발하는 듯한 눈빛으로 바뀌어 있었다.
+
+---
+kind: dialogue
+speaker: 현준
+text: “세상에... 네가 무슨 짓을 한 거야? 너야?”
+
+---
+kind: narration
+text: 상혁은 더 이상 감정을 억누를 수 없었다. 두려움과 슬픔, 절망—그 자리에 서서 이름 붙이기도 힘든 숨 막히는 감정들이 목을 조여왔다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “현준아... 나도 방금 도착했어, 이미 죽어 있었다고. 제발, 믿어줘.”
+
+---
+kind: dialogue
+speaker: 현준
+text: “상혁아, 어떻게 네가...”
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “당연히 아니야, 제발 날 믿어.”
+
+---
+kind: narration
+text: 다툼이 더 커지기 전에, 진성이 비웃는 듯한 미소를 지으며 백팩 끈을 어깨에 멘 채 인도 위에 나타났다.
+
+---
+kind: dialogue
+speaker: 진성
+text: “허, 그러면서 내가 게으름뱅이냐. 오늘 둘 다 학교 안 왔던데.”
+
+---
+kind: narration
+text: 상혁은 천천히 현준 쪽으로 고개를 돌렸다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “뭐?”
+
+---
+kind: dialogue
+speaker: 진성
+text: “어... 공부 째는 게 나 혼자만은 아닌가 보네.”
+
+---
+kind: narration
+text: 진성은 더 대화할 생각 없이 자기 복도 쪽으로 걸어갔다. 상혁은 현준을 노려보았고, 냉혹한 현실이 덮치며 발밑이 꺼지는 기분이었다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: “잠깐... 너 나한테 거짓말했어... 너도 학교에 없었던 거야?”

@@ -1,0 +1,132 @@
+# Chapter 13 — The Woods: The Split & The Ridge Path (02:33)
+
+id: narration-ch13-woods-split
+chapter: 13
+title: 숲 — 갈라진 길과 능선로
+location: 캠퍼스 숲 · 어두운 오솔길
+dateTime: Mon, Nov 2 · 02:33
+summary: 나무 사이에서 재혁을 놓친 뒤, 수환이 무너져 내린다.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: 모두 수풀을 헤치며 재혁과 수환을 따라 어둠 속으로 뛰어들었다. 하지만 울창한 나무 사이에서 재혁을 놓치자, 지치고 숨이 턱까지 찬 수환이 갑자기 멈춰 섰다.
+
+---
+kind: narration
+text: 얼굴에 눈물이 흘러내리는 채로 수환은 민석의 품에 쓰러져 꼭 매달렸다. 민석이 그를 감싸 안았고, 두 사람은 바닥에 주저앉아 함께 흐느꼈다.
+
+---
+kind: narration
+text: 몇 걸음 뒤에서 왕호는 무겁고 아픈 마음으로 여전히 수환을 바라보며 조용히 손을 뻗어 상혁의 손을 잡았다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "방향 감각을 완전히 잃기 전에 돌아서 큰길 쪽으로 가야 해. 이 숲 더 깊은 곳에서 길을 잃는 건 아무한테도 도움이 안 돼."
+
+---
+kind: narration
+text: 그 제안은 수환을 간신히 붙잡고 있던 여린 실을 끊어 놓았다. 그는 눈이 빨갛게 충혈된 채 몸을 확 돌려 눈물 섞인 목소리로 소리쳤다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "돌아가자고요?! 재혁이 형이 죽을지도 모르고, 민석이 형 친구가 아직도 그 망할 건물 안에 있다고요! 어떻게 거기 서서 돌아가자고 말할 수 있어요?!"
+
+---
+kind: narration
+text: 민석이 빠르게 끼어들어 떨리는 수환의 어깨에 단단하고 안정된 손을 얹으며 뒤로 물러세웠다.
+
+---
+kind: dialogue
+speaker: 민석
+text: "수환아, 야—나 좀 봐."
+
+---
+kind: narration
+text: 왕호는 조용히 상혁의 손을 놓고 몇 걸음 앞으로 다가가 수환과의 거리를 좁혔다. 표정이 부드러워졌고, 목소리엔 숲의 매서운 한기를 가르는 따뜻함과 차분함이 실렸다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "저기... 수환아."
+
+---
+kind: narration
+text: 수환은 얼굴을 훔치며 어깨를 들썩였고, 눈물로 흐려진 눈으로 왕호를 바라보았다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "날 봐. 상혁이랑 민석이가... 이 일을 해결할 거야. 둘 다 자기가 뭘 하는지 잘 알고 있고, 규나 재혁이한테 무슨 일이 생기게 두지 않을 거야. 지금은 그 둘을 믿어야 해."
+
+---
+kind: narration
+text: 그는 안심시키듯 작게 고개를 끄덕이며 깊이 다정한 목소리로 낮추어 말했다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "나랑 같이 큰길 쪽으로 걸어가지 않을래? 너한테... 꼭 하고 싶은 말이 정말 많거든. 너에 대해 알고 싶은 게 너무 많아."
+
+---
+kind: narration
+text: 수환은 왕호의 눈빛에 스친 희미한 감정의 빛, 목이 메이게 하는 말 없는 연결고리를 느끼며 굳어 있던 방어막이 천천히 누그러졌다.
+
+---
+kind: narration
+text: 수환은 팔짱을 낀 채 고개를 끄덕였다.
+
+---
+kind: narration
+text: 왕호는 상혁 쪽으로 돌아서 가까이 다가가 그의 뺨을 감싸 쥐었다. 그리고 상혁의 볼에 작고 다정하게 입을 맞췄다.
+
+---
+kind: dialogue
+speaker: 왕호
+text: "금방 올게."
+
+---
+kind: narration
+text: 상혁은 앞쪽 길을 바라보며 단호하게 한 번 고개를 끄덕였다.
+
+---
+kind: narration
+text: 마지막으로 한 번 뒤돌아본 왕호는 수환의 등에 조용히 손을 얹고 큰길 쪽으로 이끌었다.
+
+---
+kind: narration
+text: 왕호와 수환이 나무줄기 그림자 속으로 사라지자마자, 숲의 무거운 침묵이 다시 밀려왔다. 민석의 평정심이 마침내 무너졌다. 그는 앞으로 나서며 상혁의 어깨에 얼굴을 묻고 떨리는 품으로 꼭 끌어안았다.
+
+---
+kind: dialogue
+speaker: 류민석
+text: "만약 제때 못 도착하면 어떡하죠? 세상에. 더 이상 아무도 잃을 수 없어요 형, 정말..."
+
+---
+kind: narration
+text: 상혁은 민석을 단단히 붙잡고 마음을 가라앉히듯 뒤통수에 안정된 손을 얹었다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "야, 내 말 들어. 다 괜찮을 거야. 오늘 밤엔 아무도 죽게 두지 않을 거야, 알겠어? 집중해."
+
+---
+kind: narration
+text: 민석이 떨리는 숨을 내쉬며 물러나 눈을 훔치는 동안, 상혁이 휴대전화 잠금을 풀자 지도 격자 화면이 둘의 얼굴에 차가운 푸른 빛을 드리웠다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "바로 여길 봐. 낡은 벽돌 공장이 멀지 않아. 옛 능선로를 따라 북쪽으로 약 2킬로미터 정도야."
+
+---
+kind: narration
+text: 상혁은 화면에서 눈을 들어, 흔들림 없는 결의가 담긴 어두운 눈동자로 앞길을 응시했다.
+
+---
+kind: dialogue
+speaker: 이상혁
+text: "지금 바로 움직이자."

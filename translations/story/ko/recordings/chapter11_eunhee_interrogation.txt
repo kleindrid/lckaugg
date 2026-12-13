@@ -1,0 +1,99 @@
+# Voice Memos Script — Chapter 11 Shin Eunhee Precinct Questioning (11:44 AM)
+# Loaded by contentLoader.ts and opened automatically after Chapter 11 precinct narration.
+
+id: chapter11_eunhee_interrogation
+title: 중부경찰서 — 신은희 진술
+date: Sat, Oct 31 · 11:44
+
+---
+speaker: 음성 파일 · 심문 기록
+atSeconds: 0
+text: [음성 파일 — 심문 기록]
+일시: 토요일, 오전 11:44
+장소: 중부경찰서 — 민원 조사실
+참석자: 강 경위, 신은희
+
+---
+speaker: 강 경위
+atSeconds: 3
+text: 한왕호에 대한 접근금지 명령 유지를 요청하시는 정확한 이유가 무엇이며, 지금 무엇 때문에 안전하지 않다고 느끼십니까?
+
+---
+speaker: 신은희
+atSeconds: 10
+text: 자꾸 집 근처에 나타나서 금재한테 접근하려고 해요. 명확한 선 없이 저렇게 행동하는 사람 때문에 안심이 안 됩니다.
+
+---
+speaker: 강 경위
+atSeconds: 17
+text: 알겠습니다. 다만 명령 요청을 다루기 전에, 과거와 가족사에 대해 몇 가지 질문을 더 드려야겠습니다.
+
+---
+speaker: 신은희
+atSeconds: 24
+text: 제 과거는 지금 저 애 행동이랑 아무 상관 없어요.
+
+---
+speaker: 강 경위
+atSeconds: 29
+text: 공식 기록에 모순이 나타날 때는 상관이 있죠. 금재 군의 입양에 대해 자세히 얘기해 봅시다. 어떤 절차로 진행되었고, 어느 보호소에서 이뤄졌으며, 왜 2009년 말에야 기록이 나타나는 겁니까?
+
+---
+speaker: 신은희
+atSeconds: 39
+text: 합법적인 절차였고, 법정 기한 내였으며, 당시 필요한 모든 서류를 갖췄습니다. 서류가 최종 처리되어 우리 집으로 오게 된 시점이 그때라서 그 날짜로 적혀 있는 겁니다.
+
+---
+speaker: 강 경위
+atSeconds: 47
+text: 그럼 친아드님은요? 2002년 해변 사건 당시 실제로 무슨 일이 있었습니까?
+
+---
+speaker: 신은희
+atSeconds: 54
+text: 시신은 찾지 못했어요. 하지만 사악한 누군가에게 납치됐다고 생각하기보다는 차라리 죽었다고 믿는 게 낫겠어요.
+
+---
+speaker: 강 경위
+atSeconds: 61
+text: 자식을 잃은 기분이 어떤지 직접 겪어보셨을 텐데요. 한왕호 씨가 짊어진 고통에 대해 어떤 공감이나 연민도 느끼지 않으십니까?
+
+---
+speaker: 신은희
+atSeconds: 68
+text: 그 사람 일엔 관심 없어요. 남편과 저는 금재를 잘 키웠고 좋은 삶을 만들어 줬어요. 또 다른 트라우마에 찌든 애가 우리 애 머릿속을 휘저어 놓게 둘 수 없어요.
+
+---
+speaker: 강 경위
+atSeconds: 76
+text: 만약 검사와 수사를 통해 금재 군이 실제로 왕호 씨의 잃어버린 동생임이 증명된다 해도, 이 접근금지 명령 유지를 계속 고집하시겠습니까?
+
+---
+speaker: 신은희
+atSeconds: 83
+text: 네. 저한텐 전혀 달라지는 게 없어요.
+
+---
+speaker: 강 경위
+atSeconds: 88
+text: 문제는, 금재 군은 이미 성인이라는 겁니다. 당신이 신청한 접근금지 명령은 오직 당신 본인에게만 적용되지, 금재 군에겐 적용되지 않습니다. 만약 그 아이가 왕호 씨를 만나거나 대화하길 원한다면, 당신에겐 그걸 막을 법적 근거가 없습니다.
+
+---
+speaker: 신은희
+atSeconds: 96
+text: 뭐라고요?! 금재한텐 적용이 안 된다니 그게 무슨 소리예요?!
+
+---
+speaker: 강 경위
+atSeconds: 101
+text: 법이 그렇습니다. 계속 연락을 할지 말지에 대한 결정권은 이제 오직 금재 군에게 있습니다.
+
+---
+speaker: 신은희
+atSeconds: 107
+text: 그럼 이 쓰레기 같은 명령서 따위 아무짝에도 쓸모없잖아요! 이딴 식이라면 어차피 이 저주받은 동네를 떠날 거예요. 이 역겨운 곳에서 하루도 더 못 있겠어요.
+
+---
+speaker: 강 경위
+atSeconds: 115
+text: 행운을 빕니다.

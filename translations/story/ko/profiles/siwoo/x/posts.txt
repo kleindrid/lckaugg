@@ -1,0 +1,366 @@
+# Siwoo — X (Twitter) Posts
+# Add new posts separated by ---
+# Drop images in this folder and set Image: filename.jpg (or Image: none)
+
+Chapter: 15
+Time: 42m
+Likes: 37
+Reposts: 5
+Image: /assets/media/siwoofunnytweet_3744a5c2.jpg
+Text: 민규한테 간단하게 가벼운 간식 좀 만들어 달라 했더니 부엌에서 이거 들고 나옴
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 34m | 굶어 죽기 직전이라며??
+jihoon | Jihoon | @jihoonjjjj | 29m | 저거 식빵 한 통 통째로냐
+suhwan | Suhwan | @suhwan_gg | 21m | ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+
+---
+
+Chapter: 15
+Time: 12m
+Likes: 29
+Reposts: 4
+Image: none
+Text: 민규야 공대로 졸업한다는 게 무슨 소리야
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 10m | 어 그럼 내가 뭐 하고 있는 줄 알았는데?
+siwoo | Siwoo | @sihaos | 8m | 야 우리 같이 사는데 네가 기타 페달 네 개, 신시사이저 세 개, 고장 난 카세트 데크 하나 갖고 있잖아 난 진심 음대인 줄 알았지
+jihoon | Jihoon | @jihoonjjjj | 6m | 민규가 열역학 실제로 통과했다는 거 알면 기절하겠네
+suhwan | Suhwan | @suhwan_gg | 4m | 솔직히 그럴 만한 오해긴 해 형
+
+
+---
+
+Chapter: 15
+Time: 19h
+Likes: 34
+Reposts: 3
+Image: none
+Text: 여기 있어야 할 사람들이 아직 너무 많이 그립다.
+Comments:
+jihoon | Jihoon | @jihoonjjjj | 16h | 그러게 말이야.
+mingyu | Mingyu | @jmingyu_fm | 15h | :(
+
+---
+
+Chapter: 13
+Time: 18m
+Likes: 19
+Reposts: 2
+Image: none
+Text: 누굴 진짜로 안다고 생각했는데, 평범하다고 믿었던 모든 게 하루아침에 산산조각 나네. 아무것도 현실 같지 않고 다들 이걸 안고 어떻게 깨어나서 살아가는지 모르겠어.
+
+---
+
+Chapter: 11, 12, 13
+Time: 6m
+Likes: 9
+Reposts: 1
+Image: none
+Text: 저 새끼 진짜 내 돈 안 갚고 튀었네 ㅋㅋ 어이가 없다
+Comments:
+ghost | taeho | @taeho_k | 4m | 몫 챙기고 싶으면 걔네 집으로 찾아가
+ghost | junyoung | @junyy_99 | 3m | 오늘 밤에 걔네 블록 슬쩍 가서 빚 대신할 거 챙겨와 ㅋㅋ 공짜로 사라지는 건 없지
+siwoo | Siwoo | @sihaos | 2m | @minwoo_99 콜, 나한테 빚지고 그냥 튀는 건 안 통하지
+
+---
+
+Chapter: 9, 8, 10, 11, 12, 13
+Time: 7m
+Likes: 4
+Reposts: 1
+Image: none
+Text: 이 캠퍼스 절반이 2시간마다 공계에서 울고불고하네 누가 신경이나 쓴다고 ㅋㅋ 가서 멍청한 문이나 잠그고 닥쳐
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 4m | 오늘 진짜 뭐가 문제야
+
+---
+Chapter: 9, 8, 10, 11, 12, 13
+Time: 22m
+Likes: 5
+Reposts: 1
+Image: none
+Text: 밖의 비둘기들이 월세 내는 것처럼 나 쳐다보네. 못생긴 녀석들.
+Comments:
+jinseong | Park Jinseong | @jinseong_p | 16m | 창문 닫아둬
+
+---
+Chapter: 9, 10, 11, 12, 13
+Time: 49m
+Likes: 3
+Reposts: 2
+Image: none
+Text: 2주 전엔 죽은 사람들 뒷담화하던 것들이 갑자기 다들 성인군자 행세하네 ㅋㅋ 한심하긴
+
+---
+Chapter: 8, 9, 10, 11, 12, 13
+Time: 10m
+Likes: 5
+Reposts: 2
+Image: none
+Text: 아 다들 그만 닥쳐 나 당연히 저 멍청한 팟캐스트 깐 거지 한밤중에 칼 들고 캠퍼스 숲에 등산 가는 사람 아니라고 ㅋㅋ 니네 커뮤 글에서 내 이름 좀 빼
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 8m | 협박처럼 읽히는 트윗 올리는 대신 한 번만 입 다물고 있어 봐
+
+---
+
+Chapter: 7, 8, 9, 10, 11, 12, 13
+Time: 14m
+Likes: 4
+Reposts: 1
+Image: none
+Text: 춥다.
+
+
+---
+
+Chapter: 6, 7, 8, 9, 10, 11, 12, 13
+Time: 3h
+Likes: 5
+Reposts: 2
+Image: none
+Text: 04:00 // 6마일 3번 구역.
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 2h | 대포폰 확인해.
+
+---
+
+Chapter: 6, 7, 8, 9, 10, 11, 12, 13
+Time: 5h
+Likes: 5
+Reposts: 3
+Image: none
+Text: 저 해골 찌질이들인지 뭔지, 맹세컨대 저놈들 마이크를 이빨에 처박아 줄 거야
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 4h | 하류 채널들한테 공짜 관심 주지 마
+jinseong | Park Jinseong | @jinseong_p | 16m | ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+
+---
+
+Chapter: 7, 8, 9, 10, 11, 12, 13
+Time: 21m
+Likes: 5
+Reposts: 2
+Image: none
+Text: 소나무 숲 뒤에서 내 발걸음에 맞춰 따라오는 부츠 소리 들리기 전까진 다들 밤에 숲이 텅 비어 있다고 우기는 게 웃기네 ㅋㅋ 어차피 잠도 안 왔는데
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 14m | 왜 자꾸 숲 근처를 또 걸어 다녀 안으로 들어가
+
+---
+
+Chapter: 7, 8, 9, 10, 11, 12, 13
+Time: 58m
+Likes: 4
+Reposts: 2
+Image: none
+Text: 안개가 깔리면 이 동네 몇몇은 자기 목소리조차 못 알아듣는다니까
+
+---
+
+Chapter: 7, 8, 9, 10, 11, 12, 13
+Time: 2h
+Likes: 5
+Reposts: 3
+Image: none
+Text: 더럽게 이상하네에에에에에에에에에.
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+Time: 1d
+Likes: 5
+Reposts: 2
+Image: none
+Text: 오늘 밤 같은 파티에 룰러 나타나면 난 뒷창문으로 나간다.
+Comments:
+ghost | k_shadow | @k_shadow88 | 22h | 오락실 뒤에서 나 아직도 피하는 거냐
+ghost | razor | @razor_091 | 20h | 그 빌라에 얼굴 내밀기 전에 네 볼일부터 처리해
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+Time: 1d
+Likes: 5
+Reposts: 2
+Image: /assets/media/image_b98828c8.png, /assets/media/d5ce88c7a3a95599252c8617b251e275_e0092481.jpg 
+Text: 실습실 컴퓨터 배경화면 전부 이 사진으로 바꾸는 중
+Comments:
+jaehyuk | Jaehyuk | @jh2912 | 1d | 심심하면 알바나 구해
+siwoo | Siwoo | @sihaos | 1d | 아 너 진짜 못생겼어 제발 내 트윗에 답글 좀 달지 마
+jaehyuk | Jaehyuk | @jh2912 | 1d | 프사 너야? 대답 안 해도 돼, 자존감 상태 잘 알겠으니까.
+siwoo | Siwoo | @sihaos | 1d | 아아아아 또 댓글 달았어 글을 못 읽나
+
+---
+
+Chapter: 2, 3, 4, 5, 6, 7
+Badge: GGU
+Community: university
+Time: 18h
+Likes: 5
+Reposts: 3
+Image: none
+Text: 오늘 밤 도현이네 터져나갈 듯—기숙사랑 캠퍼스 애들 다 온다고 함.
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 17h | 20분 뒤에 400–600동 기숙사에서 출발.
+ghost | brick | @brick_ggd | 16h | 좋지. 다들 시끄러울 때 뒷담으로 슬쩍 들어가기 쉽겠네
+
+---
+
+Chapter: 3, 4, 5, 6, 7
+Time: 10h
+Likes: 5
+Reposts: 4
+Image: none
+Text: 내 디엠 터뜨리지 좀 마.
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 9h | 형, 전화 받아. 밖에서 싸우는 거 다들 봤어.
+ghost | alleyrat | @alleyrat_99 | 8h | 근데 오늘 아침에 네 부츠에 붉은 흙 묻어있던 건 이상하더라
+ghost | darklane | @darklane_kr | 6h | 계속 그렇게 자기합리화해 봐
+
+---
+
+Chapter: 4, 5, 6, 7
+Time: 22m
+Likes: 5
+Reposts: 5
+Image: none
+Text: 내 이름 니네 타임라인에서 빼 새끼들아
+Comments:
+ghost | noface | @noface_gg | 16m | 똑똑하네. 서에서 또 부르면 입 꼭 다물고 있어
+ghost | void_stalker | @void_stalker | 9m | 새벽 1시에 울타리 뒤에 어떤 차가 서 있었는지 우리도 알아 ;)
+siwoo | Siwoo | @sihaos | 7m | 야 뭘 알고 지껄이는 거야
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 3d
+Likes: 5
+Reposts: 1
+Image: none
+Text: 400–600동 기숙사 밖에서 비둘기가 담배꽁초 먹는 거 봤는데 솔직히 새벽 2시에 기타 페달에 구부정하게 엎드린 민규보다 자세 좋았음
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 3d | 그나저나 넌 왜 새벽 2시에 아직도 깨어 있는데 어디 갔다 왔어
+jihoon | Jihoon | @jihoonjjjj | 3d | 인정할 만한 비교네
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 5d
+Likes: 5
+Reposts: 1
+Image: none
+Text: 재혁이가 비타민 나눠주는 것처럼 성남 사람들한테 다정하게 웃고 다니는데 사실 저 인간은 온몸에서 "동네 시체들 어디 묻혀 있는지 다 안다"는 포스를 풍김 ㅋㅋ 진정해 룰러
+Comments:
+jaehyuk | Jaehyuk | @jh2912 | 5d | 오늘 밤 돌아갈 때 조심해.
+mingyu | Mingyu | @jmingyu_fm | 5d | 타임라인에서 아무나 붙잡고 싸움 좀 걸지 마
+siwoo | Siwoo | @sihaos | 5d | 민규야 끝났어 쟤 나 죽이러 올 거야 살려줘
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 10d
+Likes: 4
+Reposts: 0
+Image: none
+Text: 아파트에서 나오는 걸 아무도 못 봤으면 어디 갔던 게 맞나.
+Comments:
+jihoon | Jihoon | @jihoonjjjj | 10d | 뭐래는 거야
+dohyeon | Dohyeon | @dohyeon_v | 10d | 더 이상해 보이기 전에 지워.
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 16d
+Likes: 4
+Reposts: 0
+Image: none
+Text: 고속도로 램프 근처 심야 라멘집 국물이 아직도 동네 원탑임, 반박 시 맞짱
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 16d | 네가 새벽 1시에 거기 가는 유일한 이유는 세 그릇 먹는 거 아무도 안 봐서잖아
+mingyu | Mingyu | @jmingyu_fm | 16d | 다음엔 남은 거 싸와
+jinseong | Park Jinseong | @jinseong_p | 16d | 새벽 1시 넘어서 사람 눈치 안 보고 열려 있는 유일한 곳이지
+
+---
+
+Chapter: 1, 2, 3, 4, 5, 6, 7
+Time: 24d
+Likes: 3
+Reposts: 0
+Image: none
+Text: 여분 폰 충전기 또 부러뜨림.
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 24d | 짐승처럼 케이블 씹지 말고 제대로 된 거 사.
+
+---
+
+Chapter: 1, 2, 3, 4, 5
+Time: 2d
+Likes: 18
+Reposts: 3
+Image: /assets/media/image_1f7a43ad.png
+Text: 충전기 선 닿는 콘센트가 여기뿐이라 새벽 3시에 내 방 앞 복도 바닥에 앉아 있는 나
+Comments:
+jinseong | Park Jinseong | @jinseong_p | 2d | 2미터짜리 케이블 좀 사라 이 미친놈아
+
+
+---
+
+Chapter: 1, 2, 3, 4, 5
+Time: 4d
+Likes: 24
+Reposts: 5
+Image: /assets/media/image_ec7cb458.png
+Text: 누가 지나갈 때마다 조그만 고객 응대 미소 짓고 진료소 밖에 서 있는 재혁이
+Comments:
+jaehyuk | Jaehyuk | @jh2912 | 4d | 지워.
+mingyu | Mingyu | @jmingyu_fm | 4d | 아 숨 못 쉬겠어 왜 진짜 예의 발라 보이냐
+siwoo | Siwoo | @sihaos | 4d | 싫은데 <3
+
+---
+
+Chapter: 1, 2, 3, 4, 5
+Time: 6d
+Likes: 19
+Reposts: 2
+Image: /assets/media/image_a2279446.png
+Text: 우산도 없고 살 의지도 없이 편의점 갔다 오다가 비 맞음. 실제 실시간 셀카
+Comments:
+kwanghee | Kwanghee | @kwanghee_live | 6d | 과자는 지켰냐
+siwoo | Siwoo | @sihaos | 6d | 삼각김밥은 살았고 난 죽음
+
+---
+
+Chapter: 2, 3, 4, 5
+Time: 8h
+Likes: 14
+Reposts: 2
+Image: /assets/media/image_3fa81047.png
+Text: 오늘 문 열어주는 도현이
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 7h | 또 차 얻어 타야 할 때 보자.
+jihoon | Jihoon | @jihoonjjjj | 6h | 솔직히 정확함
+
+---
+
+Chapter: 1, 2, 3, 4, 5
+Time: 8d
+Likes: 21
+Reposts: 4
+Image: /assets/media/image_c2e96cdf.png
+Text: 소파에 앉아 있는 민규
+Comments:
+mingyu | Mingyu | @jmingyu_fm | 8d | 저거 딱 한 번이었고 믹싱은 레전드로 나왔어
+suhwan | Suhwan | @suhwan_gg | 8d | 배고플 때도 딱 저 얼굴이더라
+
+---
+
+Chapter: 1, 2, 3, 4, 5
+Badge: GGU
+Community: university
+Time: 11d
+Likes: 16
+Reposts: 1
+Image: /assets/media/image_ea75c83f.png
+Text: 없어진 전자레인지 뚜껑 하나 가지고 대학 단톡방에 쌓인 안 읽은 메시지 140개 읽으려고 아침 7시에 폰 노려보는 나
+Comments:
+jihoon | Jihoon | @jihoonjjjj | 11d | 하루아침에 40살이나 늙은 줄 몰랐네
+siwoo | Siwoo | @sihaos | 11d | 닥쳐 나 두 시간 잤어

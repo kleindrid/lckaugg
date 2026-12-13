@@ -1,0 +1,144 @@
+# Voice Memos Script — Chapter 10 Night Precinct Interrogation (03:42 AM)
+# Loaded by contentLoader.ts for the opening of Chapter 10.
+
+id: chapter10_interrogation
+title: 중부경찰서 — 제2조사실
+date: Fri, Oct 30 · 03:42
+
+---
+speaker: 음성 파일 · 심문 기록
+atSeconds: 0
+text: [음성 파일 — 심문 기록]
+일시: 금요일, 오전 03:42
+장소: 중부경찰서 — 제2조사실
+참석자: 강 경위, 수사관, 최현준, 이상혁, 박진성
+
+---
+speaker: 현준
+atSeconds: 3
+text: 제발, 날 보내줘야 해. 이 도시를 떠나고 싶다고. 그 기숙사 안에서 죽고 싶지 않아! (비명을 지르며)
+
+---
+speaker: 강 경위
+atSeconds: 9
+text: 기숙사 내부에는 이미 보안 카메라를 설치했습니다. 밖에도 하루 종일 경찰관들을 배치할 거고요.
+
+---
+speaker: 현준
+atSeconds: 15
+text: 그 시스템을 믿을 수 있을지 모르겠어요! 문도 진술한 뒤에 아무런 보호도 못 받았잖아요!
+
+---
+speaker: 강 경위
+atSeconds: 21
+text: 하지만 지금은 상황이 다릅니다. 문이 진술에서 상혁을 살인범으로 지목한 사실도 포함해서요.
+
+---
+speaker: 상혁
+atSeconds: 27
+text: 그 친구는 제정신이 아니었습니다.
+
+---
+speaker: 현준
+atSeconds: 30
+text: 상혁아! 이제 나도 모르겠어. 그날 밤 문이 한 말이 다 맞아떨어진다고. 넌 항상 사라지고, 그러면 누군가가 죽잖아!
+
+---
+speaker: 상혁
+atSeconds: 37
+text: 현준아… 너도 나만큼이나 수상해.
+
+---
+speaker: 현준
+atSeconds: 41
+text: 아, 그래?! 난 내 방 안에 상자를 숨겨두고 있진 않은데…
+
+---
+speaker: 수사관
+atSeconds: 45
+text: 그만! (책상을 세게 내리치는 소리) 여기서 소리 질러도 되는 사람은 나야. 그 문제의 상자를 조사하러 간 경찰관이 이미 오는 중이야.
+
+---
+speaker: 음향 단서
+atSeconds: 53
+text: (팽팽한 침묵)
+
+---
+speaker: 진성
+atSeconds: 57
+text: 뭐, 여기서 제일 깨끗한 건 나잖아. 대학도 갔고, 누구랑 문제도 없으니 이제 가도 되겠지?
+
+---
+speaker: 수사관
+atSeconds: 64
+text: 넌 거기 가만히 앉아 있어.
+
+---
+speaker: 진성
+atSeconds: 68
+text: 아, 어제 대학 안 간 건 저 둘이었는데. (억눌린 웃음)
+
+---
+speaker: 현준
+atSeconds: 74
+text: 그만해! 내가 안 갔다고 말하지 마! (비명, 목소리가 갈라지며) 나 어제 학교 갔단 말이야! 연구실에 있었다고!
+
+---
+speaker: 진성
+atSeconds: 82
+text: 글쎄... 거기 들렀는데 너 못 봤는데.
+
+---
+speaker: 현준
+atSeconds: 87
+text: 나에 대해 그런 식으로 말하지 마! 진지하다고! 나 어제 연구실에 있었어, 늦게까지 인턴십 하고 있었다고!
+
+---
+speaker: 음향 단서
+atSeconds: 95
+text: (몇 초간 이어지는 긴 침묵)
+
+---
+speaker: 상혁
+atSeconds: 101
+text: 현준아, 내가 뭘 알아냈는지 알아? 네가 거짓말하고 있다는 거야.
+
+---
+speaker: 현준
+atSeconds: 106
+text: 뭐…? (울며) 다들 나한테 뒤집어씌우는 거야… 난 진실을 말하고 있다고… 어제 인턴십 하고 있었어…
+
+---
+speaker: 음향 단서
+atSeconds: 113
+text: (금속성 소리와 함께 문이 열리는 소리)
+
+---
+speaker: 경찰관
+atSeconds: 117
+text: 경위님.
+
+---
+speaker: 강 경위
+atSeconds: 120
+text: 그래, 상자 안에 뭐가 있었나?
+
+---
+speaker: 경찰관
+atSeconds: 123
+text: 기숙사 전체를 뒤지고 방을 하나하나 다 확인했습니다. 상자 같은 건 전혀 없었습니다.
+
+---
+speaker: 현준
+atSeconds: 129
+text: 뭐…? (충격으로 숨을 들이켜는 소리)
+
+---
+speaker: 상혁
+atSeconds: 133
+text: 거 봐?
+
+---
+speaker: 음향 단서
+atSeconds: 137
+text: (녹음이 끊긴다.)

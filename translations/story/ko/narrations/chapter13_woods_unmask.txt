@@ -1,0 +1,84 @@
+# Chapter 13 — The Clearing: Unmasked (01:55)
+
+id: narration-ch13-woods-unmask
+chapter: 13
+title: 공터 — 벗겨진 가면
+location: 캠퍼스 숲 · 달빛 공터
+dateTime: Mon, Nov 2 · 01:55
+summary: 민규가 계속 소리치는 사이 왕호는 상혁 곁으로 빠져나오고, 창백하게 얼어붙은 수환 뒤에 묶였다가 차를 도둑맞아 분노한 시우가 공터로 뛰쳐나온다. 마침내 가면 쓴 살인마가 가면을 벗자 재혁이 울면서 총을 떨어뜨리고, 수환도 그 옆에서 무너져 내린다.
+image: /assets/media/woodscallandplansplitridgepath_71bc2dd8.jpg
+
+---
+kind: narration
+text: 민규는 물러서지 않고 가면 쓴 인물을 똑바로 가리켰다.
+
+---
+kind: dialogue
+speaker: 민규
+text: "그래! 다 죽여 버려!"
+
+---
+kind: narration
+text: 그 혼란을 틈타 왕호는 조용히 빠져나와 상혁 곁으로 달려왔다. 상혁은 몸을 살짝 숙여 낮은 속삭임으로 괜찮냐고 물었다. 민규가 계속 소리치는 동안 왕호는 공터에 시선을 고정한 채 짧고 긴장되게 고개를 끄덕였다.
+
+---
+kind: dialogue
+speaker: 민규
+text: "널 친구라고 불렀던 게 부끄러워!"
+
+---
+kind: narration
+text: 민규 바로 뒤에는 수환이 똑같이—아니 어쩌면 그 누구보다 더—겁에 질려 창백하게 얼어붙은 채 어둑한 빛 속에 서 있었다.
+
+---
+kind: narration
+text: 그때 또 다른 목소리가 나무 사이를 갈랐다.
+
+---
+kind: dialogue
+speaker: 시우
+text: "세상에! 저 새끼한테서 떨어져!"
+
+---
+kind: narration
+text: 시우가 거친 숨을 몰아쉬며 민규 뒤에서 비틀거리며 튀어나왔다.
+
+---
+kind: narration
+text: 민규가 눈을 깜박이며 고개를 돌렸다.
+
+---
+kind: dialogue
+speaker: 민규
+text: "뭐..."
+
+---
+kind: dialogue
+speaker: 시우
+text: "저놈이 날 방에 묶어두고 내 차를 훔쳐 갔다고!"
+
+---
+kind: narration
+text: 분노와 패닉이 뒤섞인 목소리로 시우가 소리쳤다.
+
+---
+kind: dialogue
+speaker: 시우
+text: "저놈일 줄은 진짜 몰랐어, 젠장! 내가 이 개자식을 도왔다고! 내 차를 훔쳤어!"
+
+---
+kind: narration
+text: 공터 한가운데에서 가면 쓴 살인마가 마침내 가면을 벗어 던지고 무너져 내리며 울기 시작했다.
+
+---
+kind: narration
+text: 민규와 시우 옆에서 수환이 완전히 평정심을 잃었고, 목소리는 극도의 공포로 떨렸다.
+
+---
+kind: dialogue
+speaker: 수환
+text: "아... 형… 그 옷 벗어요, 사람들이 형인 줄 알잖아요.... 제발..."
+
+---
+kind: narration
+text: 재혁은 계속 울면서 총을 바닥에 던졌다. 수환도 함께 울음을 터뜨렸다.

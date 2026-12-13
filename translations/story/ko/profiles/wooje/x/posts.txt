@@ -1,0 +1,181 @@
+# Wooje — X (Twitter) Posts
+# Add new posts separated by ---
+# Drop images in this folder and set Image: filename.jpg (or Image: none)
+
+Chapter: 15
+Time: 10m
+Likes: 38
+Reposts: 2
+Image: none
+Text: 아 왕호 형 새 러그 위에서 자고 싶은데...
+Comments:
+wangho | Wangho | @wangho_98 | 7m | 앉기 전에 커피 테이블을 세 번이나 옮겼잖아.
+minseok | Minseok | @minseok_keria | 5m | 벌써 객석에서 너 볼 생각에 신나 우제야!!
+suhwan | Suhwan | @suhwan_gg | 3m | 내 쪽 러그가 훨씬 푹신한 거 너도 알지.
+
+
+---
+Chapter: 13
+Time: 12m
+Likes: 31
+Reposts: 4
+Image: none
+Text: 형 영원히 그리울 거야 :(
+Comments:
+wangho | Wangho | @wangho_98 | 8m | 형이 너 정말 많이 아꼈어.
+
+---
+Chapter: 12
+Time: 14m
+Likes: 18
+Reposts: 5
+Image: none
+Text: 더 이상은 못 견디겠어. 도현이 형은 이럴 이유가 없었어, 아무도 이럴 이유가 없었어. 이걸 저지른 놈은 아직도 멀쩡히 돌아다니는데 모두가 무너지는 걸 보고 있자니 속이 뒤집힐 것 같아. 왜 아무도 이걸 막지 못하는 건데?!
+
+---
+Chapter: 10
+Time: 38m
+Likes: 7
+Reposts: 0
+Image: none
+Text: 솔직히 이번 주에 왕호 형이 그렇게 웃는 걸 다시 볼 수 있을 줄 몰랐어, 고작 5분이라도. 캠퍼스 전체가 무너져 내리는데 잠깐 안도감이 드는 게 기분이 이상해.
+Comments:
+geumjae | Geumjae | @geumjae_18 | 29m | 조만간 다 같이 점심 먹자고 약속하셨어!
+
+---
+Chapter: 8
+Time: 6m
+Likes: 5
+Reposts: 3
+Image: none
+Text: 삭제되기 전에 그 방송 클립을 실수로 봐버렸는데 손이 멈추질 않아.
+Comments:
+wangho | Wangho | @wangho_98 | 4m | 우제야!
+
+
+
+---
+Chapter: 4
+Time: 19m
+Likes: 5
+Reposts: 2
+Image: none
+Text: 또 다시 시작되는 거지, 그렇지?
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 3d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 왕호 형 나 안 깨우고 도서관 가버림!! 민석이 형 강의 끝날 때까지 혼자 딸기우유 마셔야 하네 :(
+Comments:
+wangho | Wangho | @wangho_98 | 3d | 소파에서 자고 있었잖아. 20분 뒤에 도서관 카페에서 봐.
+minseok | Minseok | @minseok_keria | 3d | 아이고 우제야!! 15분만 기다려 교수님 거의 끝나셔!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 5d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 집에 오는 길에 민석이 형이 호떡 사주고 왕호 형은 아직 어둡지도 않은데 대문 앞까지 데려다 줬어. 솔직히 다른 사람들이랑 놀고 싶지도 않아.
+Comments:
+hyunjun | Hyunjoon | @hyunjoonchoi | 5d | 말 그대로 24시간 둘한테 딱 붙어있네
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 7d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 저녁 뭐 먹는지 물어보려고 왕호 형한테 문자 네 번, 민석이 형한테 두 번 보냈다. 막내면 원래 이렇게 달라붙어도 되는 거임.
+Comments:
+wangho | Wangho | @wangho_98 | 7d | 가스레인지 위에 김치찌개 남겨놨어.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 11d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 민석이 형이 밤새 듀오 캐리해 주고 내가 세상에서 제일 이상한 탑 챔 픽해도 다 놔줬음!! 다음엔 왕호 형도 디코에 끌어올 거야!!
+Comments:
+minseok | Minseok | @minseok_keria | 11d | 언제든 환영!! 목요일 강의 끝나고 또 돌자!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 17d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 왕호 형이 어깨너머로 보면서 스타듀밸리 해봤는데 가상 작물 물 안 줬다고 화냈어 :( 그래도 옆에 계속 앉혀둠
+Comments:
+wangho | Wangho | @wangho_98 | 17d | 네가 애들 다 말려 죽였잖아
+
+---
+Chapter: 1, 2, 3, 4, 5, 6
+Time: 23d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 승급전 세 번 연속 떨어져서 민석이 형 접속해서 캐리해 줄 때까지 공식적으로 힐링 요리 게임으로 갈아탐.
+Comments:
+suhwan | Suhwan | @suhwan_gg | 23d | 강의 끝나고 초대해, 바텀 같이 돌자
+minseok | Minseok | @minseok_keria | 23d | 포기하지 마 우제야!! 나 지금 접속 중!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Time: 3d
+Likes: 5
+Reposts: 0
+Image: none
+Text: 아 헐 왕호 형 고양이들 왜 이렇게 뚱뚱해
+Comments:
+wangho | Wangho | @wangho_98 | 3d | 야아아아아
+dohyeon | Dohyeon | @dohyeon_v | 3d | ㅋㅋㅋㅋㅋㅋㅋ
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Time: 28d
+Likes: 14
+Reposts: 2
+Image: none
+Text: 도현이 형이 "먹고 싶은 과자 다 골라, 내가 쏜다" 해놓고 나랑 왕호 형이 아이스크림 네 가지 맛이랑 허니버터칩 세 봉지 바구니에 담는 걸 경악하면서 쳐다봄
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 28d | 계산대 가는 길에 로티세리 치킨 한 마리를 통째로 집어 들었잖아
+wangho | Wangho | @wangho_98 | 28d | 변명하자면, 아이스크림은 2+1이었어.
+wooje | Wooje | @wooje_z | 28d | 잘 생각해 보면 우리가 형 돈 아껴준 거임!!
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Time: 36d
+Likes: 19
+Reposts: 1
+Image: none
+Text: 손잡이가 "세게 당기기엔 너무 고급스러워 보여서" 실수로 도현이 형네 손님용 화장실에 10분 동안 갇혔는데 왕호 형이 안 도와주고 문 밖에서 웃기만 함
+Comments:
+wangho | Wangho | @wangho_98 | 36d | 문 너머로 "여기 방탈출이에요?" 하고 소리쳤잖아, 내가 어쩌겠냐
+dohyeon | Dohyeon | @dohyeon_v | 36d | 우제야 그거 그냥 평범한 황동 문손잡이야.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Time: 44d
+Likes: 22
+Reposts: 3
+Image: none
+Text: 왕호 형이 빈 주차장에서 평행주차 가르쳐주려는데 도현이 형이 인도에서 올림픽 심판처럼 점수판 들고 서 있었음. 10점 만점에 2점 받음 :(
+Comments:
+dohyeon | Dohyeon | @dohyeon_v | 44d | 네 차선에 있지도 않던 라바콘을 쳤잖아
+wangho | Wangho | @wangho_98 | 44d | 그래도 라바콘 치기 전에 깜빡이는 켰잖아. 난 4점 준다.
+
+---
+Chapter: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Time: 53d
+Likes: 17
+Reposts: 1
+Image: none
+Text: 도현이 형은 내 바로 옆에서 조용히 더블 에스프레소 시키는데 내가 밤 9시 넘어서 아이스 아메리카노 시킬 때만 왕호 형이 실망한 빅토리아 시대 아버지처럼 말하는 이유는 뭐임
+Comments:
+wangho | Wangho | @wangho_98 | 53d | 너희 둘 다 새벽 2시에 잠 못 잔다고 나한테 문자 보내니까 그렇지!!
+dohyeon | Dohyeon | @dohyeon_v | 53d | 난 불평 안 해, 그냥 릴스 보내지. 완전히 다르다고.

@@ -1,0 +1,46 @@
+# 챕터 6 — 혁규와의 현관 대면 (성남 골목길 주택)
+
+id: narration-ch6-kyu-doorstep
+chapter: 6
+title: 혁규와의 현관 대면
+location: 성남 골목길 주택
+dateTime: 10월 26일 (월) · 17:40
+summary: 상혁은 민형의 상자를 들고 민석의 집을 찾아가 현관에서 김혁규를 만나, 민석이 싸운 뒤 사라졌다는 사실을 알게 된다.
+image: /assets/media/Doorstepconfrontation_cc5c19a3.jpg
+
+---
+kind: narration
+text: 현준이 알려준 주소에 도착한 상혁은 민형의 유품이 담긴 상자를 들고 현관문으로 다가간다. 노크를 하자 문이 살짝 열리고, 그 안에 김혁규가 서 있다.
+
+---
+kind: dialogue
+speaker: Kyu (Kim Hyukkyu)
+text: “무슨 일이시죠? 모르는 사람이 집 앞에 가져오는 상자나 물건은 안 받습니다. 뭘 가져오셨든 그대로 들고 가세요.”
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “잠깐만요, 저 이상혁입니다. 이민형과 같이 살던 룸메이트였어요. 민형이가 민석이한테 남긴 개인 물건들뿐입니다.”
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “집으로 찾아온 게 불편하시다면 괜찮습니다. 민석이를 불러주실 수 있나요?”
+
+---
+kind: narration
+text: 혁규는 말없이 상혁을 주의 깊게 살펴본다.
+
+---
+kind: dialogue
+speaker: Kyu (Kim Hyukkyu)
+text: “시간 낭비하시는 겁니다. 민석이는 어제부터 연락이 끊겼어요.”
+
+---
+kind: dialogue
+speaker: Kyu (Kim Hyukkyu)
+text: “여기서 크게 싸웠고, 아마 광희랑 같이 나간 것 같아요. 솔직히... 어디 있는지, 돌아오긴 할지도 모르겠습니다.”
+
+---
+kind: narration
+text: 문이 다시 닫히고, 어스름이 내려앉는 조용한 성남의 골목길에 상혁은 홀로 남겨진다.
