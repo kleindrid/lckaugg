@@ -1,0 +1,26 @@
+id: chief-murder
+order: 5
+source: gyeonggwan-herald.kr · Plantão Policial
+headline: DELEGACIA EM CHOQUE: TENENTE-CHEFE E ESPOSA ENCONTRADOS ASSASSINADOS EM CASA ANTES DO AMANHECER; TODAS AS PROVAS ELETRÔNICAS DESTRUÍDAS
+byline: Por Kim K. & Jang Yoora · Editoria Policial de Gyeong-gwan (Domingo, 25 Out)
+
+---
+heading:
+text:
+GYEONG-GWAN — A tragédia atingiu diretamente o coração da polícia antes do nascer do sol deste domingo, quando o Tenente-Chefe sênior que liderava a força-tarefa de homicídios em série de Gyeong-gwan e sua esposa foram encontrados assassinados dentro de sua residência particular.
+
+Policiais chegaram à rua residencial tranquila pouco antes das 06h30 da manhã depois que vizinhos relataram janelas quebradas no escritório e uma porta lateral destrancada. Ambas as vítimas sucumbiram a ferimentos fatais horas antes, enquanto o bairro dormia.
+
+---
+heading: VÍDEOS DA FESTA E DISPOSITIVOS SISTEMATICAMENTE DESTRUÍDOS
+text:
+Segundo fontes internas da delegacia, o invasor não roubou objetos de valor nem dinheiro da casa. Em vez disso, cada dispositivo eletrônico dentro da residência do tenente — celulares pessoais, notebooks, HDs externos, o celular ainda bloqueado de Lee Minhyung recuperado na cena do crime e a câmera de Minhyung junto às gravações da festa entregues por Dohyeon — foi violentamente destruído e tornado ilegível.
+
+Fontes confirmam que o tenente levou o celular bloqueado de Minhyung para casa na noite de sábado, junto com a câmera deixada na casa de Dohyeon, outras gravações da festa e uma possível senha sugerida por Dohyeon — o que significa que ninguém chegou a acessar de fato os vídeos no telefone antes que tudo fosse destruído.
+
+---
+heading: INVESTIGAÇÃO PARALISADA ENQUANTO O MEDO TOMA OS ESTUDANTES
+text:
+Com a perícia digital incapaz de recuperar dados das unidades destruídas no escritório, os investigadores enfrentam a realidade arrepiante de que o Assassino do Coelho conhecia exatamente os movimentos da delegacia — e atacou unicamente para apagar o que foi gravado na festa de sexta à noite.
+
+Patrulhas uniformizadas cercaram os dormitórios da Universidade de Gyeong-gwan, enquanto estudantes em pânico — especialmente testemunhas interrogadas ontem — arrumam as malas para deixar a cidade.

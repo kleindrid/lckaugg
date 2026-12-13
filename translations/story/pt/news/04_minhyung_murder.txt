@@ -1,0 +1,30 @@
+id: minhyung-murder
+order: 4
+source: gyeonggwan-herald.kr · Plantão Policial
+headline: ESTUDANTE UNIVERSITÁRIO ENCONTRADO MORTO EM MATA PRÓXIMA A RESIDÊNCIA PARTICULAR HORAS APÓS FESTA
+byline: Por Kim K. & Jang Yoora · Editoria Policial de Gyeong-gwan (Sábado, 24 Out)
+
+---
+heading:
+text:
+GYEONG-GWAN — A polícia isolou uma encosta arborizada e íngreme próxima à Serra de Seongnam na manhã de sábado após um caseiro local descobrir o corpo sem vida de um jovem estudante universitário escondido em meio à vegetação densa, a cerca de duzentos metros de uma residência particular onde dezenas de convidados se reuniram na noite anterior.
+
+As autoridades identificaram oficialmente a vítima como Lee Minhyung, de 24 anos, morador dos dormitórios da universidade. Paramédicos declararam o óbito no local logo após as 03h30 da manhã.
+
+Segundo comunicados iniciais da delegacia, a festa — realizada na casa de um morador bem relacionado da região — seguiu até depois da meia-noite com música alta e grande movimentação na entrada.
+
+---
+heading: SEM SINAIS DE QUEDA ACIDENTAL
+text:
+Os investigadores rapidamente descartaram queda acidental ou emergência médica. Marcadores de evidência foram posicionados na estreita trilha de terra que leva do portão dos fundos do jardim até a linha das árvores, e equipes forenses passaram quatro horas fotografando marcas de arrasto nas agulhas úmidas de pinheiro.
+
+Embora a polícia tenha se recusado a divulgar se a máscara de coelho roubada de 2008 ou marcas características de contenção foram encontradas no local, testemunhas confirmaram que unidades de detetives bloquearam toda a estrada da serra antes do amanhecer.
+
+"Estamos tratando esta morte como homicídio", disse um porta-voz da delegacia aos repórteres reunidos do lado de fora do perímetro. "Cada pessoa que esteve na festa de ontem à noite — ou caminhou perto da serra após a meia-noite — está sendo convocada para depoimento formal hoje."
+
+---
+heading: PÂNICO NO DORMITÓRIO 304
+text:
+A notícia do assassinato de Minhyung se espalhou pelos círculos universitários em menos de uma hora.
+
+Estudantes que deixaram a festa antes da 01h00 contaram aos repórteres que o portão lateral atrás do pátio de Dohyeon ficou destrancado a noite toda apesar da promessa de segurança particular. A Polícia de Gyeong-gwan pede que qualquer pessoa com fotos, registros de chamadas ou imagens de câmera veicular da Serra de Seongnam entre 23h00 e 03h30 se apresente imediatamente.

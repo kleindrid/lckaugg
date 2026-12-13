@@ -1,0 +1,26 @@
+id: ch15-bakery-crosswalk
+order: 15
+source: gyeonggwan-herald.kr · Cotidiano Local
+headline: RIVALIDADE DO PÃO DOCE NA SEONGNAM-RO E MELHORIA NA FAIXA DE HUMANAS MARCAM SEMANA TRANQUILA EM GYEONG-GWAN
+byline: Por Kim K. · Editoria Local de Gyeong-gwan (Sábado, 28 Nov · 09:15)
+
+---
+heading: MORADORES DEBATEM DIFERENÇA DE 10 GRAMAS NO DOCE ENQUANTO COMÉRCIOS REABREM
+text:
+SEONGNAM-RO, GYEONG-GWAN — Pela primeira vez desde o fim de setembro, a maior disputa nos cafés da Seongnam-ro não tem nada a ver com perímetros policiais ou alertas noturnos. Em vez disso, moradores e estudantes passaram a tarde de sexta comparando recibos e medições em balança de cozinha de duas padarias concorrentes perto do ponto do Portão Leste.
+
+A polêmica amigável começou depois que vários clientes afirmaram que os famosos pães doces de creme de feijão vermelho vendidos em frente à Estação Seongnam pareciam dez gramas mais leves que os de outubro. Os donos riram do boato, insistindo que a umidade do forno varia nas manhãs frias de novembro — embora uma bandeja de amostras gigantes colocada no balcão antes das 16h tenha esgotado em menos de doze minutos.
+
+---
+heading: FAIXA DE PEDESTRES DE HUMANAS GANHA SEIS SEGUNDOS EXTRAS NO INVERNO
+text:
+Apenas dois quarteirões ao norte da fila da padaria, equipes de trânsito concluíram discretamente um ajuste pedido há tempos no semáforo de pedestres em frente ao portão do Prédio de Humanas da Universidade de Gyeong-gwan.
+
+O sinal verde agora dura 28 segundos em vez de 22 — seis segundos extras comemorados por estudantes que correm entre as aulas da manhã e o ponto do ônibus circular da Praça Central.
+
+---
+heading: MOTORISTA DE ÔNIBUS TRICOTA VINTE E SETE CACHECÓIS PARA OS GATOS DA BIBLIOTECA
+text:
+Encerrando o boletim local da semana, o motorista Sr. Song, da Linha 4 do Portão Leste, virou um favorito inesperado do campus depois de tricotar vinte e sete cachecóis de lã em miniatura para os gatos de rua que se enrolam perto das saídas de ar quente atrás da biblioteca.
+
+Perguntado sobre como pretende passar o inverno agora que os turnos noturnos seguem sem desvios de emergência, ele sorriu: "Mais lã, ruas mais calmas e os aquecedores ligados no horário."

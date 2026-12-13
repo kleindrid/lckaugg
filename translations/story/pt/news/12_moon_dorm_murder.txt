@@ -1,0 +1,19 @@
+id: moon-murder
+order: 12
+source: gyeonggwan-herald.kr · Plantão Policial
+headline: ESTUDANTE DO DORMITÓRIO 304 MOON HYEONJUN É ENCONTRADO SEM VIDA — POLÍCIA SUSPEITA DO ASSASSINO DO COELHO
+byline: Por Kim K. & Jang Yoora · Editoria Policial de Gyeong-gwan (Sexta-feira, 30 Out)
+
+---
+heading: SEGUNDO MORADOR DO BLOCO 304 MORTO EM MEIO AO SUMIÇO DOS GUARDAS
+text:
+SEONGNAM-RO, GYEONG-GWAN — O pânico tomou conta da Universidade de Gyeong-gwan nesta manhã depois que a polícia confirmou que o estudante Moon Hyeonjun, de 23 anos, foi encontrado sem vida dentro de sua residência no Bloco do Dormitório, marcando o que os investigadores temem ser mais uma vítima do Assassino do Coelho.
+
+Unidades da Delegacia Central foram acionadas ao prédio na noite de quinta-feira após relatos de uma grande poça de sangue na sala comum e do desaparecimento inexplicável dos guardas uniformizados que faziam a segurança na entrada do dormitório mais cedo naquele dia.
+
+---
+heading: DELEGACIA ISOLA O DORMITÓRIO E INTERROGA MORADORES RESTANTES
+text:
+Equipes forenses isolaram o corredor do terceiro andar durante toda a noite e confirmaram que a morte de Hyeonjun apresenta sinais compatíveis com a investigação em curso do serial killer na cidade. As autoridades se recusaram a divulgar detalhes dos ferimentos enquanto as provas são analisadas.
+
+Todos os demais moradores do dormitório foram convocados para a Sala de Interrogatório da Delegacia Central ao amanhecer. A polícia instalou câmeras internas no corredor e prometeu vigilância 24 horas, mas ainda não explicou quem ordenou que os guardas deixassem o prédio ontem à noite.

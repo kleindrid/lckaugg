@@ -1,0 +1,26 @@
+id: nov1-woods-murders
+order: 13
+source: gyeonggwan-herald.kr · Plantão Policial
+headline: CIDADE EM ALERTA CONTÍNUO APÓS CAOS DE 31 DE OUTUBRO: CORPOS DE PARK DOHYEON E PARK JINSEONG ENCONTRADOS NA MATA; POLÍCIA DÚVIDA DE ASSASSINO ÚNICO
+byline: Por Kim K. & Jang Yoora · Editoria Policial de Gyeong-gwan (Domingo, 1º Nov · 07:30)
+
+---
+heading: MAIS DOIS CORPOS RECUPERADOS APÓS A NOITE DE HALLOWEEN
+text:
+SEONGNAM-RO, GYEONG-GWAN — Gyeong-gwan acordou em pânico ainda maior na manhã de domingo depois que a polícia confirmou que os corpos de mais dois jovens — Park Dohyeon, de 26 anos, e o estudante universitário Park Jinseong, de 28 anos — foram encontrados em setores separados da mata densa após os eventos caóticos de 31 de outubro.
+
+O sábado já havia deixado a cidade abalada após uma emboscada contra um transporte policial resultar na morte a tiros de três policiais — um na viatura da frente e dois em uma segunda viatura logo atrás — seguida de uma invasão noturna violenta em uma residência perto da mata. Equipes de busca vasculharam a encosta até o amanhecer antes de a perícia isolar os dois locais distintos.
+
+---
+heading: CAUSAS DE MORTE DIVERGENTES DESAFIAM A TEORIA DE UM ÚNICO ASSASSINO
+text:
+Resultados preliminares da perícia levantaram novas dúvidas urgentes na Delegacia Central. Os investigadores afirmaram que a causa da morte de Park Dohyeon parece ter sido uma queda de grande altura em terreno íngreme e instável no interior da mata, resultando em trauma fatal.
+
+Em contraste, Park Jinseong morreu devido a um ferimento fatal direto, sem qualquer sinal de queda acidental ou impacto com o terreno. Os detetives afirmam que as diferenças marcantes entre causas de morte, perfis das vítimas e locais dos crimes forçam a polícia a duvidar se o Assassino do Coelho age sozinho.
+
+---
+heading: CIDADE PERMANECE EM ALERTA MÁXIMO CONTÍNUO
+text:
+Com mortes em Gyeong-gwan agora envolvendo incêndio criminoso, facadas precisas, o assassinato a tiros de três policiais, um ferimento letal e uma queda fatal na mata, as autoridades alertaram que um assassino — ou múltiplos cúmplices — ainda pode estar circulando livremente pela cidade.
+
+Gyeong-gwan segue em alerta máximo contínuo nesta manhã. Bloqueios armados permanecem ativos ao longo da Seongnam-ro e em todas as estradas de acesso à mata, as aulas continuam suspensas por tempo indeterminado e as autoridades pedem que todos fiquem em casa com as portas trancadas.

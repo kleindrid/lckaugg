@@ -1,0 +1,28 @@
+id: allstar-2008
+order: 1
+source: gyeonggwan-herald.kr · Notícia Urgente
+headline: TERROR REACESO: TRAGÉDIA DE 2008 RESSURGE COM MEMBROS DE BANDA ASSASSINADOS; FANTASIA USADA COMO PROVA É ROUBADA DO COFRE DA POLÍCIA
+byline: Por Kim K. · Repórter Policial Sênior (Segunda-feira, 21 Set)
+
+---
+heading:
+text:
+GYEONG-GWAN — Os fantasmas assombrosos de 2008 voltaram oficialmente para arrastar esta cidade tranquila de volta a um pesadelo real. Dezoito anos depois de uma série de invasões residenciais brutais dilacerar a comunidade — deixando famílias destruídas e um bebê desaparecido sem deixar rastro —, a polícia confirmou que uma nova onda de violência atingiu o coração de Gyeong-gwan.
+
+No fim da noite de 20 de setembro, os serviços de emergência responderam a um incêndio de grandes proporções na garagem de ensaio da banda local de rock AllStar. O que os socorristas inicialmente trataram como um incêndio estrutural catastrófico rapidamente se tornou uma investigação de homicídio.
+
+Segundo fontes policiais, todos os cinco integrantes da AllStar foram encontrados mortos dentro dos escombros carbonizados do local. Os investigadores relatam que, embora dois membros tenham morrido por asfixia por inalação de fumaça dentro da garagem, os outros três não morreram por causa do fogo — dois apresentavam sinais claros de tortura física prolongada, enquanto outro sofreu ferimentos fatais por arma branca antes do início do incêndio.
+
+"Isso não foi um acidente", declarou o Inspetor-Chefe Park durante uma breve coletiva de imprensa à meia-noite fora do perímetro isolado. "Foi um ato calculado e deliberado de violência absoluta."
+
+---
+heading: FALHA DE SEGURANÇA NA DELEGACIA CENTRAL
+text:
+Aumentando o pânico crescente entre os moradores, fontes internas da polícia confirmaram uma falha de segurança impressionante na delegacia central. Poucos dias antes do incêndio na garagem, a fantasia original de coelho — o infame disfarce improvisado usado durante a onda de assassinatos de 2008 — foi dada como desaparecida do cofre de provas de segurança máxima.
+
+As autoridades ainda não explicaram como um invasor conseguiu burlar a vigilância da delegacia para recuperar o objeto, mas a ligação agora é inegável. Testemunhas próximas à garagem da AllStar relataram ter visto uma figura alta fugindo pelos becos vestindo a distinta máscara de coelho momentos antes de as chamas tomarem conta do prédio.
+
+---
+heading: UMA CIDADE EM ALERTA
+text:
+O massacre brutal da AllStar causou choque nos bairros locais, reabrindo feridas em sobreviventes que perderam entes queridos na tragédia original. Sem suspeitos sob custódia e com um assassino vestindo ativamente o manto do pior pesadelo de Gyeong-gwan, as autoridades locais pediram que todos os moradores mantenham as portas trancadas e evitem caminhar sozinhos após o anoitecer.

@@ -1,0 +1,31 @@
+id: archive-2008
+order: 3
+source: gyeonggwan-herald.kr · Arquivo Nov 2008
+headline: REPORTAGEM ESPECIAL (2008): ASSASSINA ORIGINAL DO 'COELHO' EXPOSTA E MORTA EM INCÊNDIO FINAL APÓS JANG MIYEON E INSPETOR KANG RESOLVEREM O CASO; UM BEBÊ SEGUE DESAPARECIDO
+byline: Por Han J. · Arquivo Gyeong-gwan Herald (14 de novembro de 2008)
+
+---
+heading:
+text:
+GYEONG-GWAN — Meses depois de a última sirene silenciar ao longo da Seongnam-ro, Gyeong-gwan permaneceu envolta em luto solene após a morte em chamas da responsável pelo capítulo mais sombrio da história da cidade. O que começou como uma série de arrombamentos inexplicáveis escalou para invasões brutais a portas fechadas, antes de os investigadores finalmente desmascararem a mulher por trás da fantasia rasgada de coelho preto.
+
+As autoridades policiais atribuíram dois pilares decisivos à descoberta da identidade da assassina do Coelho: o Inspetor-Detetive Kang Minhyeok e a moradora Jang Miyeon, cuja filha de quinze anos, Kim Gyuri, foi vítima no início da série de crimes. Recusando-se a ficar em silêncio, Jang Miyeon orquestrou o confronto calculado que forçou a assassina original a se expor e incendiar o prédio onde se escondia — um ato de coragem extraordinária que levou os moradores de Gyeong-gwan a honrar Jang Miyeon como uma heroína até hoje.
+
+---
+heading: OS SOBREVIVENTES E A CRIANÇA DESAPARECIDA
+text:
+Entre as perdas devastadoras, o filho mais velho da família Han sobreviveu à noite em que a criminosa invadiu a residência escondendo-se dentro de um armário no andar de cima enquanto os pais eram assassinados. No detalhe mais assombroso ainda sem solução no arquivo do caso, a polícia confirmou que o filho mais novo desapareceu durante o caos daquela invasão final. Cães farejadores perderam o rastro perto do antigo viaduto ferroviário, e nenhum pedido de resgate foi recebido.
+
+---
+heading: PROVA SELADA COMO CASO ARQUIVADO
+text:
+Recuperada após o confronto, a fantasia de coelho chamuscada e manchada de sangue foi catalogada junto com os arquivos da cena pela perícia da delegacia central antes de ser selada para armazenamento permanente.
+
+O antecessor do Inspetor-Chefe Park transferiu oficialmente a fantasia sobrevivente e os dossiês para o cofre de provas central nesta semana. Enquanto a cidade tenta reabrir lentamente suas escolas e mercados, os moradores homenageiam o heroísmo de Jang Miyeon e a determinação do Inspetor Kang — e as famílias enlutadas dizem que Gyeong-gwan nunca se curará de verdade até que a criança desaparecida volte para casa.
+
+---
+heading: IN MEMORIAM: REGISTRO DE VÍTIMAS DE 2008
+text:
+Em tributo solene a cada vítima da onda de crimes de 2008 em Gyeong-gwan — e mantendo a esperança pela criança mais nova desaparecida —, o Arquivo Gyeong-gwan Herald publica a lista oficial em memória:
+
+Kang Sunghoon | Kim Gyuri | Jang Jieun | Han Eunkwang | Han Jieun | Han Yunho | Park Daehyun | Lee Sora | Kim Eunwoo | Ryu Minjae | Park Jiyeon | Lee Dohyun |

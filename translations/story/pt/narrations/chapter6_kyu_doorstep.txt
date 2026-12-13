@@ -1,0 +1,46 @@
+# Capítulo 6 — Confronto na Porta com Kyu (Casa na Rua Lateral de Seongnam)
+
+id: narration-ch6-kyu-doorstep
+chapter: 6
+title: Confronto na Porta com Kyu
+location: Casa na Rua Lateral de Seongnam
+dateTime: Seg, 26 Out · 17:40
+summary: Sanghyeok leva a caixa de Minhyung ao endereço de Minseok e encontra Kim Hyukkyu na porta, descobrindo que Minseok desapareceu após uma briga.
+image: /assets/media/Doorstepconfrontation_cc5c19a3.jpg
+
+---
+kind: narration
+text: Ao chegar ao endereço que Hyunjoon lhe deu, Sanghyeok se aproxima da porta da frente carregando a caixa com os pertences de Minhyung. Depois de bater, a porta se entreabre — e Kim Hyukkyu está ali dentro.
+
+---
+kind: dialogue
+speaker: Kyu (Kim Hyukkyu)
+text: “Posso ajudar? Não aceito caixas nem nada de estranhos que aparecem na nossa porta. Seja lá o que trouxe, leve de volta.”
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Espera — eu sou Lee Sanghyeok. Eu morava com Lee Minhyung. São só coisas pessoais que Minhyung deixou para Minseok.”
+
+---
+kind: dialogue
+speaker: Lee Sanghyeok
+text: “Se você se sente desconfortável por eu ter vindo à sua casa, tudo bem. Pode chamá-lo?”
+
+---
+kind: narration
+text: Kyu observa Sanghyeok atentamente em silêncio.
+
+---
+kind: dialogue
+speaker: Kyu (Kim Hyukkyu)
+text: “Você está perdendo seu tempo. Minseok está desaparecido desde ontem.”
+
+---
+kind: dialogue
+speaker: Kyu (Kim Hyukkyu)
+text: “Tivemos uma briga feia aqui, e suspeito que ele tenha fugido com Kwanghee depois. Sinceramente... não sei onde ele está, nem se vai voltar.”
+
+---
+kind: narration
+text: A porta se fecha novamente com um clique, deixando Sanghyeok sozinho na rua lateral silenciosa enquanto a noite cai sobre Seongnam.

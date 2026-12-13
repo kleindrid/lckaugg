@@ -1,0 +1,35 @@
+id: nov2-killer-captured
+order: 14
+source: gyeonggwan-herald.kr · Caso Encerrado
+headline: ASSASSINO CAPTURADO E KIM HYUKKYU LIBERTADO EM OPERAÇÃO LIDERADA POR DETETIVE PARTICULAR DA POLÍCIA; CRIANÇA DESAPARECIDA DE 2008 VOLTA PARA CASA
+byline: Por Kim K. & Jang Yoora · Editoria Policial de Gyeong-gwan (Segunda-feira, 2 Nov · 08:30)
+
+---
+heading: REFÉM LIBERTADO EM OPERAÇÃO ANTES DO AMANHECER
+text:
+SEONGNAM-RO, GYEONG-GWAN — Gyeong-gwan acordou com um alívio avassalador na manhã de segunda-feira depois que a polícia confirmou a captura do responsável pelos assassinatos em série da cidade durante uma operação antes do amanhecer enquanto ele mantinha um refém em um antigo forno de tijolos abandonado na zona leste.
+
+Segundo autoridades da Delegacia Central, a operação tática para prender o assassino e garantir a libertação do refém foi liderada por um detetive particular da polícia, que rastreou o suspeito pela mata norte durante a madrugada e coordenou a abordagem sem acionar explosivos supostamente instalados no local.
+
+O refém foi resgatado com vida e sem ferimentos graves. A equipe médica confirmou que ele permanece em observação de rotina no Hospital Nacional de Gyeong-gwan por precaução e deve se recuperar completamente.
+
+---
+heading: MULHER MORTA NO LOCAL; SUSPEITO RECEBE ATENDIMENTO ANTES DO JULGAMENTO
+text:
+Os investigadores também confirmaram a morte da avó do criminoso, que segundo as autoridades orquestrou a emboscada final e manteve o refém no forno de tijolos. A polícia informou que ela foi morta pelo próprio suspeito dentro do local antes de sua prisão.
+
+Durante o confronto, o suspeito sofreu ferimentos a bala. Ele foi contido no local, colocado sob forte escolta policial e levado ao Hospital Nacional de Gyeong-gwan, onde recebe tratamento antes de ser transferido para julgamento formal.
+
+---
+heading: HISTÓRIA DE 2008 REVELADA ENQUANTO CRIANÇA DESAPARECIDA VOLTA PARA CASA
+text:
+Em coletiva pela manhã, as autoridades relataram brevemente os bastidores dos crimes: após o incidente de 2008, o suspeito foi criado em isolamento rigoroso pela avó, que alimentou uma obsessão amarga por ressentimentos daquela noite e o manteve afastado do mundo sob forte medicação.
+
+Crucialmente, a polícia confirmou que a criança dada como desaparecida desde 2008 (Caso Arquivado #GG-0814) — que havia sido levada secretamente e criada na mesma casa sob o nome Park Suhwan — foi encontrada em segurança durante a noite. Após quase duas décadas de incerteza, o menino perdido em 2008 finalmente voltou para sua família.
+
+---
+heading: MISTÉRIO DOS ASSASSINATOS OFICIALMENTE ENCERRADO
+text:
+Com o assassino preso, todos os reféns resgatados e nenhum cúmplice em liberdade, o Departamento de Polícia de Gyeong-gwan declarou oficialmente encerrado o caso dos assassinatos em série.
+
+O alerta contínuo de emergência e os bloqueios armados ao longo da Seongnam-ro e do perímetro do campus foram suspensos. Espera-se que Gyeong-gwan retome gradualmente sua rotina nos próximos dias.

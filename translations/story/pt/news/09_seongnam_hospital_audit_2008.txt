@@ -1,0 +1,12 @@
+id: seongnam-hospital-audit-2008
+order: 9
+source: seoul-herald.kr · Reportagem Investigativa Nacional
+headline: AUDITORIA DE 2009 REVELA FALHAS NA VERIFICAÇÃO DE GUARDA ENTRE DISTRITOS APÓS ONDA DE CRIANÇAS DESAPARECIDAS DE 2008
+byline: Por Editoria Cívica Nacional · Relatório Público Arquivado
+
+---
+heading: MUDANÇAS NÃO VERIFICADAS ENTRE MUNICÍPIOS
+text:
+Após a indignação pública com casos não resolvidos de crianças desaparecidas na Coreia do Sul, uma auditoria municipal interna revelou falhas no cruzamento de dados quando responsáveis mudavam de província sem atualizar o histórico de residência.
+
+Defensores da proteção infantil alertaram que um bebê sequestrado poderia facilmente ser matriculado no ensino fundamental anos depois em outro distrito sem acionar os bancos nacionais de crianças desaparecidas.

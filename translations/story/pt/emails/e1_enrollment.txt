@@ -1,0 +1,18 @@
+id: e1
+type: inbox
+category: initial
+order: 1
+from: Universidade de Gyeong-gwan
+email: registrar@gguniv.edu
+subject: Matrícula e Alocação no Dormitório Confirmadas — Lee S.
+preview: Sua matrícula por transferência e quarto individual no Dormitório 304 foram finalizados.
+time: 02:15
+unread: true
+body: Prezado(a) Lee S.,
+
+Sua matrícula por transferência para o semestre atual e a alocação no Dormitório 304 estão confirmadas.
+
+
+
+Escritório de Assuntos Estudantis · Gyeong-gwan
+1º de outubro de 2026

@@ -1,0 +1,24 @@
+id: tenente
+chapter: 1
+order: 1
+name: Tenente-Chefe
+number: +82 10-4402-0100
+avatar: police
+unread: 1
+
+---
+sender: them
+time: 04:00
+initial: true
+text: Sanghyeok, alguma pista do dormitório ainda?
+
+---
+sender: me
+time: 04:01
+text: Nada fora do comum por enquanto.
+
+---
+sender: them
+time: 04:01
+delay: 4000
+text: Ok. Continue registrando e fique de olho nas redes locais para qualquer movimentação.

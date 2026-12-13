@@ -1,0 +1,17 @@
+id: ggpd-2008-evidence-report
+order: 8
+source: ggpd.gov.kr · Relatório Público de Caso Arquivado #GG-0814-B
+headline: RELATÓRIO POLICIAL (TRECHO DESCLASSIFICADO): RASTRO NO VIADUTO E CORRESPONDÊNCIA DE GUARDIÃO NÃO REGISTRADO NO SEQUESTRO DE BEBÊ DE 2008
+byline: Departamento de Polícia de Gyeong-gwan · Unidade de Revisão de Casos Arquivados
+
+---
+heading: RASTREAMENTO CANINO E REGISTRO DE TESTEMUNHAS (29 OUT – 1 NOV, 2008)
+text:
+O registro de campo 08-412 confirma que as equipes seguiram o rastro de odor infantil ao norte da residência Han por 420 metros antes de perder a pista ao lado da escadaria do viaduto ferroviário da Seongnam-ro — apontando diretamente para transferência por veículo ou ônibus.
+
+O atendente da rodoviária Kang testemunhou ter visto uma mulher em pânico usando casaco escuro carregando uma criança pequena embrulhada em direção à plataforma de ônibus intermunicipais às 05h40 da manhã, cerca de 36 horas após a invasão.
+
+---
+heading: ALERTA DE CRUZAMENTO DE DADOS EM ABERTO
+text:
+Um memorando posterior recomendou cruzar os registros de passagens de ônibus intermunicipais e as câmeras ao longo da rota do viaduto da Seongnam-ro naquela manhã, mas nenhuma identificação de suspeito foi concluída antes da dissolução da unidade.

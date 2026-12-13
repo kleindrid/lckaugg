@@ -1,0 +1,25 @@
+id: minhyung
+chapter: 2
+order: 1
+name: Lee Minhyung
+number: +82 10-5590-3043
+avatar: minhyung
+unread: 1
+trigger: evening
+
+---
+sender: them
+time: 17:08
+initial: true
+text: Por que você está me investigando?
+
+---
+sender: me
+time: 17:09
+text: Não estou investigando ninguém. Com tudo que está acontecendo em Gyeong-gwan, só fico atento a quando as pessoas entram e saem.
+
+---
+sender: them
+time: 17:10
+delay: 2000
+text: Poupe-me. Fica fora da minha vida.

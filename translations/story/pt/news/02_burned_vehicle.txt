@@ -1,0 +1,18 @@
+id: burned-vehicle
+order: 2
+source: gyeonggwan-herald.kr · Atualização Urgente
+headline: NOITE DE HORROR: MORADORA ENCONTRADA QUEIMADA VIVA EM VEÍCULO ENQUANTO CIDADE TEME RETORNO DO ASSASSINO DO COELHO DE 2008
+byline: Por Kim K. · Repórter Policial Sênior
+
+---
+heading:
+text:
+Por volta das 23h45 de domingo, o corpo de bombeiros local chegou ao setor residencial próximo ao Parque Gyeong-gwan após ligações desesperadas para a emergência relatando uma explosão e chamas altas. Ao apagar o fogo, os bombeiros fizeram uma descoberta horripilante dentro da carcaça carbonizada de um carro: os restos mortais de uma mulher local, trancada dentro do próprio veículo.
+
+Relatórios do legista e exames forenses preliminares indicam que a vítima não morreu devido a uma colisão ou falha mecânica. Vestígios de acelerante foram encontrados espalhados pelo interior, confirmando que o incêndio foi provocado intencionalmente enquanto a vítima ainda estava viva lá dentro.
+
+"Estamos tratando este incidente como um homicídio direcionado de extrema brutalidade", afirmou um porta-voz da polícia durante uma coletiva no início da manhã em frente à delegacia. "Nossa equipe forense está trabalhando sem parar para reconstruir os últimos momentos da vítima."
+
+Os moradores rapidamente traçaram paralelos aterrorizantes com os famosos assassinatos em série de 2008, que começaram com atos semelhantes de crueldade direcionada contra famílias locais. O pânico aumentou ainda mais quando relatos não confirmados de fontes internas da delegacia sugeriram que câmeras de vigilância mostraram uma figura mascarada fugindo da cena momentos após o veículo ser tomado pelas chamas.
+
+Enquanto o medo volta a tomar conta de Gyeong-gwan, as autoridades locais pediram que todos os cidadãos mantenham suas portas trancadas, relatem imediatamente qualquer atividade suspeita e evitem circular sozinhos à noite enquanto a investigação avança.
