@@ -60,11 +60,6 @@ import {
 import { playPageTurnSound } from '../../utils/sounds';
 
 const SANGHYEOK_ACCOUNT = CHARACTER_ACCOUNTS.find((a) => a.id === 'sanghyeok');
-const SORTED_CHARACTER_ACCOUNTS = [...CHARACTER_ACCOUNTS].sort((a, b) => {
-  if (a.id === 'sanghyeok') return -1;
-  if (b.id === 'sanghyeok') return 1;
-  return 0;
-});
 
 const isVerifiedAccount = (accountId: string): boolean =>
   CHARACTER_ACCOUNTS.some((a) => a.id === accountId && Boolean(a.verified));
@@ -2336,6 +2331,7 @@ export const InstagramApp: React.FC<{
   const [isPressingDmSend, setIsPressingDmSend] = useState(false);
   const [selectedAccountId, setSelectedAccountId] = useState<string | null>(null);
   const [selectedPostId, setSelectedPostId] = useState<string | null>(null);
+  const [activeDetailPostId, setActiveDetailPostId] = useState<string | null>(null);
   const [commentDraft, setCommentDraft] = useState('');
   const [activeStoryAccountId, setActiveStoryAccountId] = useState<string | null>(null);
   const [storyReplyDraft, setStoryReplyDraft] = useState('');
@@ -2346,6 +2342,10 @@ export const InstagramApp: React.FC<{
   const [isRefreshing, setIsRefreshing] = useState(false);
   const dmScrollRef = useRef<HTMLDivElement>(null);
   const dmTextareaRef = useRef<HTMLTextAreaElement>(null);
+  const igDetailScrollRef = useRef<HTMLDivElement>(null);
+  const igPostItemRefs = useRef<Record<string, HTMLDivElement | null>>({});
+  const igLastScrolledPostIdRef = useRef<string | null>(null);
+  const igCommentInputRef = useRef<HTMLInputElement>(null);
   const prevAlertCountRef = useRef(activityAlerts.length);
   const onSendDmRef = useRef(onSendDm);
   onSendDmRef.current = onSendDm;
@@ -2535,6 +2535,25 @@ export const InstagramApp: React.FC<{
     };
   }, [activeStoryAccountId, onStoryOpenChange]);
 
+  useLayoutEffect(() => {
+    if (!selectedPostId) {
+      igLastScrolledPostIdRef.current = null;
+      setActiveDetailPostId(null);
+      return;
+    }
+    setActiveDetailPostId(selectedPostId);
+    if (igLastScrolledPostIdRef.current === selectedPostId) return;
+    const container = igDetailScrollRef.current;
+    const targetEl = igPostItemRefs.current[selectedPostId];
+    if (container && targetEl) {
+      const delta =
+        targetEl.getBoundingClientRect().top -
+        container.getBoundingClientRect().top;
+      container.scrollTop += delta;
+      igLastScrolledPostIdRef.current = selectedPostId;
+    }
+  }, [selectedPostId, selectedAccountId]);
+
   const renderIgAvatar = (
     accountId: string,
     labelName: string,
@@ -2566,13 +2585,41 @@ export const InstagramApp: React.FC<{
     );
   };
 
-  /* ---- INSTAGRAM POST DETAIL & COMMENTS ---- */
+  /* ---- INSTAGRAM POST DETAIL & COMMENTS (CONTINUOUS SCROLL) ---- */
   if (selectedPost) {
-    const comments = selectedPost.comments ?? [];
+    const detailPosts = selectedAccount
+      ? visiblePosts.filter((p) => p.accountId === selectedAccount.id)
+      : visiblePosts;
+    const activePosts = detailPosts.length > 0 ? detailPosts : [selectedPost];
+    const focusedPost =
+      activePosts.find((p) => p.id === activeDetailPostId) ?? selectedPost;
+
+    const handleDetailScroll = () => {
+      const container = igDetailScrollRef.current;
+      if (!container || activePosts.length === 0) return;
+      const containerRect = container.getBoundingClientRect();
+      const threshold = containerRect.top + Math.min(130, containerRect.height * 0.32);
+
+      let currentId = activePosts[0].id;
+      for (const post of activePosts) {
+        const el = igPostItemRefs.current[post.id];
+        if (!el) continue;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= threshold) {
+          currentId = post.id;
+        } else {
+          break;
+        }
+      }
+      if (currentId !== activeDetailPostId) {
+        setActiveDetailPostId(currentId);
+      }
+    };
+
     const submitIgComment = () => {
       const trimmed = commentDraft.trim();
       if (!trimmed) return;
-      onAddComment?.(selectedPost.id, trimmed);
+      onAddComment?.(focusedPost.id, trimmed);
       setCommentDraft('');
     };
 
@@ -2582,161 +2629,195 @@ export const InstagramApp: React.FC<{
           <div className="flex items-center gap-2.5">
             <button
               type="button"
-              onClick={() => setSelectedPostId(null)}
+              onClick={() => {
+                setSelectedPostId(null);
+                setCommentDraft('');
+              }}
               className="flex h-8 w-8 items-center justify-center rounded-full hover:bg-zinc-100"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
-            <h2 className="text-[15.5px] font-bold">Post & Comments</h2>
+            <div>
+              <h2 className="text-[15.5px] font-bold leading-tight">
+                {selectedAccount ? `${selectedAccount.igHandle} · Posts` : 'Posts & Comments'}
+              </h2>
+            </div>
           </div>
-          <span className="text-[11.5px] text-zinc-400">{selectedPost.time}</span>
+          <span className="text-[11.5px] text-zinc-400">{focusedPost.time}</span>
         </div>
 
-        <div className="no-scrollbar flex-1 overflow-y-auto">
-          <div className="border-b border-zinc-100 pb-3">
-            <button
-              type="button"
-              onClick={() => {
-                setSelectedPostId(null);
-                setSelectedAccountId(selectedPost.accountId);
-                onSelectProfile?.(selectedPost.accountId);
-              }}
-              className="flex items-center gap-2.5 px-4 py-2.5 text-left"
-            >
-              {renderIgAvatar(selectedPost.accountId, selectedPost.user, 'h-8 w-8')}
-              <div>
-                <p className="flex items-center gap-1 text-[13.5px] font-semibold text-[#0f1419]">
-                  <span>{selectedPost.user}</span>
-                  {isVerifiedAccount(selectedPost.accountId) && (
-                    <VerifiedBadge className="h-[13px] w-[13px]" />
-                  )}
-                </p>
-                <p className="text-[11px] text-[#536471]">{selectedPost.location}</p>
-              </div>
-            </button>
-
-            {getPostImages(selectedPost).length > 0 ? (
-              <div className="relative">
-                <IgPostMedia
-                  images={getPostImages(selectedPost)}
-                  alt={selectedPost.caption}
-                  containerClassName="aspect-[4/5] w-full overflow-hidden bg-zinc-100"
-                />
-                {selectedPost.taggedHandle && (
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      if (
-                        selectedPost.taggedAccountId &&
-                        !IG_UNACCESSIBLE_IDS.has(selectedPost.taggedAccountId)
-                      ) {
-                        setSelectedPostId(null);
-                        setSelectedAccountId(selectedPost.taggedAccountId);
-                        onSelectProfile?.(selectedPost.taggedAccountId);
-                      }
-                    }}
-                    className="absolute bottom-2.5 left-2.5 z-10 inline-flex items-center gap-1 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-xs transition-colors hover:bg-black/85"
-                  >
-                    <User className="h-3 w-3" />
-                    <span>{selectedPost.taggedHandle}</span>
-                  </button>
-                )}
-              </div>
-            ) : (
-              <div
-                className="flex aspect-[4/5] w-full items-end p-5"
-                style={{
-                  background: `linear-gradient(155deg, ${selectedPost.palette[0]}, ${selectedPost.palette[1]}, ${selectedPost.palette[2]})`,
-                }}
-              >
-                <p className="text-[13px] font-medium text-white/90">
-                  {selectedPost.location}
-                </p>
-              </div>
-            )}
-
-            <div className="flex items-center justify-between px-4 pt-2.5">
-              <div className="flex items-center gap-4">
-                <button type="button" onClick={() => onToggleLike(selectedPost.id)}>
-                  <Heart
-                    className={`h-5.5 w-5.5 ${
-                      selectedPost.liked ? 'fill-red-500 text-red-500' : 'text-[#0f1419]'
-                    }`}
-                  />
-                </button>
-                <span className="inline-flex items-center gap-1 text-[12.5px] text-zinc-600">
-                  <MessageCircle className="h-5.5 w-5.5 text-[#0f1419]" />
-                  <span className="tabular-nums">{comments.length}</span>
-                </span>
-              </div>
-              <button type="button" onClick={() => onToggleSave(selectedPost.id)}>
-                <Bookmark
-                  className={`h-5.5 w-5.5 ${
-                    selectedPost.saved ? 'fill-[#0f1419] text-[#0f1419]' : 'text-[#0f1419]'
-                  }`}
-                />
-              </button>
-            </div>
-
-            <div className="px-4 pt-2 text-[13px]">
-              {selectedPost.likes > 0 && (
-                <p className="font-semibold tabular-nums">
-                  {formatSocialCount(selectedPost.likes)}{' '}
-                  {selectedPost.likes === 1 ? 'like' : 'likes'}
-                </p>
-              )}
-              <p className="mt-0.5 whitespace-pre-line">
-                <span className="font-semibold">{selectedPost.user}</span>{' '}
-                {selectedPost.caption}
-              </p>
-            </div>
-          </div>
-
-          <div className="divide-y divide-zinc-100">
-            {comments.length > 0 ? (
-              comments.map((c) => {
-                const hasProfile =
-                  CHARACTER_ACCOUNTS.some((a) => a.id === c.accountId) &&
-                  !IG_UNACCESSIBLE_IDS.has(c.accountId);
-                return (
-                  <div key={c.id} className="flex items-start gap-2.5 px-4 py-3">
-                    {hasProfile ? (
+        <div
+          ref={igDetailScrollRef}
+          onScroll={handleDetailScroll}
+          className="no-scrollbar min-h-0 flex-1 overflow-y-auto pb-8"
+        >
+          <div className="divide-y-4 divide-zinc-100">
+            {activePosts.map((post) => {
+              const postComments = post.comments ?? [];
+              return (
+                <div
+                  key={post.id}
+                  ref={(el) => {
+                    igPostItemRefs.current[post.id] = el;
+                  }}
+                  className="pb-4"
+                >
+                  <div className="border-b border-zinc-100 pb-3">
+                    <div className="flex items-center justify-between px-4 py-2.5">
                       <button
                         type="button"
                         onClick={() => {
                           setSelectedPostId(null);
-                          setSelectedAccountId(c.accountId);
-                          onSelectProfile?.(c.accountId);
+                          setSelectedAccountId(post.accountId);
+                          onSelectProfile?.(post.accountId);
+                        }}
+                        className="flex items-center gap-2.5 text-left"
+                      >
+                        {renderIgAvatar(post.accountId, post.user, 'h-8 w-8')}
+                        <div>
+                          <p className="flex items-center gap-1 text-[13.5px] font-semibold text-[#0f1419]">
+                            <span>{post.user}</span>
+                            {isVerifiedAccount(post.accountId) && (
+                              <VerifiedBadge className="h-[13px] w-[13px]" />
+                            )}
+                          </p>
+                          <p className="text-[11px] text-[#536471]">{post.location}</p>
+                        </div>
+                      </button>
+                      <span className="text-[11px] text-zinc-400">{post.time}</span>
+                    </div>
+
+                    {getPostImages(post).length > 0 ? (
+                      <div className="relative">
+                        <IgPostMedia
+                          images={getPostImages(post)}
+                          alt={post.caption}
+                          onDoubleClick={() => onToggleLike(post.id)}
+                          containerClassName="aspect-[4/5] w-full overflow-hidden bg-zinc-100"
+                        />
+                        {post.taggedHandle && (
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              if (
+                                post.taggedAccountId &&
+                                !IG_UNACCESSIBLE_IDS.has(post.taggedAccountId)
+                              ) {
+                                setSelectedPostId(null);
+                                setSelectedAccountId(post.taggedAccountId);
+                                onSelectProfile?.(post.taggedAccountId);
+                              }
+                            }}
+                            className="absolute bottom-2.5 left-2.5 z-10 inline-flex items-center gap-1 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-xs transition-colors hover:bg-black/85"
+                          >
+                            <User className="h-3 w-3" />
+                            <span>{post.taggedHandle}</span>
+                          </button>
+                        )}
+                      </div>
+                    ) : (
+                      <div
+                        onDoubleClick={() => onToggleLike(post.id)}
+                        className="flex aspect-[4/5] w-full items-end p-5"
+                        style={{
+                          background: `linear-gradient(155deg, ${post.palette[0]}, ${post.palette[1]}, ${post.palette[2]})`,
                         }}
                       >
-                        {renderIgAvatar(c.accountId, c.author, 'h-8 w-8')}
-                      </button>
-                    ) : (
-                      <div className="shrink-0">
-                        {renderIgAvatar(c.accountId, c.author, 'h-8 w-8')}
+                        <p className="text-[13px] font-medium text-white/90">
+                          {post.location}
+                        </p>
                       </div>
                     )}
-                    <div className="min-w-0 flex-1">
-                      <p className="text-[13px] leading-snug">
-                        <span className="font-bold text-[#0f1419]">{c.handle}</span>{' '}
-                        <span className="text-[#0f1419]">{c.text}</span>
+
+                    <div className="flex items-center justify-between px-4 pt-2.5">
+                      <div className="flex items-center gap-4">
+                        <button type="button" onClick={() => onToggleLike(post.id)}>
+                          <Heart
+                            className={`h-5.5 w-5.5 ${
+                              post.liked ? 'fill-red-500 text-red-500' : 'text-[#0f1419]'
+                            }`}
+                          />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setActiveDetailPostId(post.id);
+                            igCommentInputRef.current?.focus();
+                          }}
+                          className="inline-flex items-center gap-1 text-zinc-600"
+                          aria-label={`Comment on ${post.user}'s post`}
+                        >
+                          <MessageCircle className="h-5.5 w-5.5 text-[#0f1419]" />
+                          <span className="tabular-nums text-[12.5px]">{postComments.length}</span>
+                        </button>
+                      </div>
+                      <button type="button" onClick={() => onToggleSave(post.id)}>
+                        <Bookmark
+                          className={`h-5.5 w-5.5 ${
+                            post.saved ? 'fill-[#0f1419] text-[#0f1419]' : 'text-[#0f1419]'
+                          }`}
+                        />
+                      </button>
+                    </div>
+
+                    <div className="px-4 pt-2 text-[13px]">
+                      {post.likes > 0 && (
+                        <p className="font-semibold tabular-nums">
+                          {formatSocialCount(post.likes)}{' '}
+                          {post.likes === 1 ? 'like' : 'likes'}
+                        </p>
+                      )}
+                      <p className="mt-0.5 whitespace-pre-line">
+                        <span className="font-semibold">{post.user}</span>{' '}
+                        {post.caption}
                       </p>
-                      <p className="mt-0.5 text-[11px] text-zinc-400">{c.time}</p>
                     </div>
                   </div>
-                );
-              })
-            ) : (
-              <div className="px-4 py-10 text-center">
-                <p className="text-[13.5px] font-semibold text-zinc-700">
-                  No comments yet.
-                </p>
-                <p className="mt-1 text-[12px] text-zinc-400">
-                  Be the first to comment on this post.
-                </p>
-              </div>
-            )}
+
+                  <div className="divide-y divide-zinc-100">
+                    {postComments.length > 0 ? (
+                      postComments.map((c) => {
+                        const hasProfile =
+                          CHARACTER_ACCOUNTS.some((a) => a.id === c.accountId) &&
+                          !IG_UNACCESSIBLE_IDS.has(c.accountId);
+                        return (
+                          <div key={c.id} className="flex items-start gap-2.5 px-4 py-2.5">
+                            {hasProfile ? (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setSelectedPostId(null);
+                                  setSelectedAccountId(c.accountId);
+                                  onSelectProfile?.(c.accountId);
+                                }}
+                              >
+                                {renderIgAvatar(c.accountId, c.author, 'h-7 w-7')}
+                              </button>
+                            ) : (
+                              <div className="shrink-0">
+                                {renderIgAvatar(c.accountId, c.author, 'h-7 w-7')}
+                              </div>
+                            )}
+                            <div className="min-w-0 flex-1">
+                              <p className="text-[13px] leading-snug">
+                                <span className="font-bold text-[#0f1419]">{c.handle}</span>{' '}
+                                <span className="text-[#0f1419]">{c.text}</span>
+                              </p>
+                              <p className="mt-0.5 text-[11px] text-zinc-400">{c.time}</p>
+                            </div>
+                          </div>
+                        );
+                      })
+                    ) : (
+                      <p className="px-4 py-3 text-[12px] text-zinc-400">
+                        No comments yet.
+                      </p>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
 
@@ -2748,12 +2829,13 @@ export const InstagramApp: React.FC<{
           ) : (
             <div className="flex items-center gap-2 rounded-full border border-zinc-200 bg-zinc-50 px-3.5 py-1.5">
               <input
+                ref={igCommentInputRef}
                 value={commentDraft}
                 onChange={(e) => setCommentDraft(e.target.value)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter') submitIgComment();
                 }}
-                placeholder={`Add a comment as ${selfAccount?.igHandle ?? 'lee.sanghyeok'}...`}
+                placeholder={`Comment on ${focusedPost.user}'s post...`}
                 className="flex-1 bg-transparent text-[13.5px] text-[#0f1419] outline-none placeholder:text-zinc-400"
               />
               <button
@@ -2806,7 +2888,7 @@ export const InstagramApp: React.FC<{
           )}
         </div>
 
-        <div className="no-scrollbar flex-1 overflow-y-auto px-4 pt-4 pb-8">
+        <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-4 pt-4 pb-8">
           <div className="flex items-center gap-5">
             {renderIgAvatar(selectedAccount.id, selectedAccount.name, 'h-16 w-16 text-[20px]')}
             <div className="flex flex-1 justify-around text-center">
@@ -3180,7 +3262,7 @@ export const InstagramApp: React.FC<{
       </div>
 
       {navTab === 'home' && (
-        <div className="no-scrollbar flex-1 overflow-y-auto pb-28">
+        <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto pb-28">
           {/* Stories Strip */}
           {storyOrderAccounts.length > 0 && (
             <div className="no-scrollbar flex gap-3.5 overflow-x-auto border-b border-zinc-100 px-4 py-3">
@@ -3425,7 +3507,7 @@ export const InstagramApp: React.FC<{
       )}
 
       {navTab === 'explore' && (
-        <div className="no-scrollbar flex-1 overflow-y-auto pb-28">
+        <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto pb-28">
           <div className="border-b border-zinc-100 px-4 py-2.5">
             <p className="text-[13px] font-bold text-[#0f1419]">
               Gyeong-gwan & Campus Grid

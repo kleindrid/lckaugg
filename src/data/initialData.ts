@@ -9708,8 +9708,6 @@ export const CH15_VISITATION_NARRATION_MEMO: NarrationMemoItem =
     beats: CH15_VISITATION_SUBTITLES,
   };
 
-export const CH13_MINSEOK_HOSPITAL_SCRIPT = CH14_MINSEOK_HOSPITAL_SCRIPT;
-
 const CALL_LOGS_BY_CHAPTER: { chapter: number; log: CallLogItem }[] = [
   {
     chapter: 13,

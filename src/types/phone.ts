@@ -28,12 +28,7 @@ export type MinseokGameId =
   | 'game-pokemon'
   | 'game-hsr';
 
-export type WallpaperId =
-  | 'seongnam-night'
-  | 'aurora-wave'
-  | 'midnight-indigo'
-  | 'emerald-dusk'
-  | 'minseok-pastel';
+export type WallpaperId = 'seongnam-night' | 'minseok';
 
 export interface ChapterInfo {
   id: number;

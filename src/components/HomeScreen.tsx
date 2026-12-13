@@ -15,7 +15,6 @@ import {
   JournalEntry,
   MinseokGameId,
   PhoneOwner,
-  WeatherCity,
 } from '../types/phone';
 import { AppIcon, GameAppIcon } from './AppIcons';
 
@@ -59,14 +58,10 @@ interface HomeScreenProps {
   monthLabel?: string;
   chapterNumber?: number;
   journalEntries?: JournalEntry[];
-  weatherCity?: WeatherCity | null;
-  tempUnit?: 'C' | 'F';
   unreadMailCount: number;
   unreadWhatsappCount: number;
   unreadInstagramCount?: number;
   unreadSpyCount?: number;
-  dossiersUnlocked?: boolean;
-  savedPdfDownloaded?: boolean;
   spyAppInstalled?: boolean;
   deletingSpyAppPhase?: 'jiggle' | 'removing' | null;
   chapter1Guide?: HomeChapter1Guide | null;
@@ -100,8 +95,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   unreadWhatsappCount,
   unreadInstagramCount = 0,
   unreadSpyCount = 0,
-  dossiersUnlocked = false,
-  savedPdfDownloaded = false,
   spyAppInstalled = false,
   deletingSpyAppPhase = null,
   chapter1Guide = null,

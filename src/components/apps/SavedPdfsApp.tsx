@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import { ChevronLeft, FileText, Search, Shield, X, Download } from 'lucide-react';
+import React from 'react';
+import { FileText, Download } from 'lucide-react';
 import { MinseokFriendProfile } from '../../types/phone';
 
 interface SavedPdfsAppProps {

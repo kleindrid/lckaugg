@@ -25,7 +25,6 @@ import {
   ScriptedChatStep,
   SocialPost,
   VoiceRecordingItem,
-  WallpaperId,
   WeatherCity,
   WhatsAppChat,
   WhatsAppMessage,
@@ -1277,7 +1276,6 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [controlCenterOpen, setControlCenterOpen] = useState(false);
   const [devCheatEnabled, setDevCheatEnabled] = useState(false);
-  const [wallpaper, setWallpaper] = useState<WallpaperId>('seongnam-night');
   const [airplaneMode, setAirplaneMode] = useState(false);
   const [wifiEnabled, setWifiEnabled] = useState(true);
   const [bluetoothEnabled, setBluetoothEnabled] = useState(true);
@@ -1811,10 +1809,6 @@ export default function App() {
     ch11AfternoonWanghoThoughtOpen,
     setCh11AfternoonWanghoThoughtOpen,
   ] = useState(false);
-  const [
-    ch11AfternoonWanghoThoughtDone,
-    setCh11AfternoonWanghoThoughtDone,
-  ] = useState(false);
   const [ch11WanghoAfternoonDispatched, setCh11WanghoAfternoonDispatched] =
     useState(false);
   const [wanghoDnaPdfPage, setWanghoDnaPdfPage] = useState<
@@ -1858,8 +1852,6 @@ export default function App() {
   const [ch11NightFadeTransition, setCh11NightFadeTransition] =
     useState(false);
   const [ch11NightMinseokThoughtOpen, setCh11NightMinseokThoughtOpen] =
-    useState(false);
-  const [ch11NightMinseokThoughtDone, setCh11NightMinseokThoughtDone] =
     useState(false);
   const [ch11NightMinseokDispatched, setCh11NightMinseokDispatched] =
     useState(false);
@@ -2032,7 +2024,6 @@ export default function App() {
     useState(false);
   const [ch14WanghoDispatched, setCh14WanghoDispatched] = useState(false);
   const [ch14WanghoThoughtOpen, setCh14WanghoThoughtOpen] = useState(false);
-  const [ch14WanghoThoughtDone, setCh14WanghoThoughtDone] = useState(false);
   const [ch14EndOverlayOpen, setCh14EndOverlayOpen] = useState(false);
   const [ch15WanghoDispatched, setCh15WanghoDispatched] = useState(false);
   const [ch15WanghoThoughtOpen, setCh15WanghoThoughtOpen] = useState(false);
@@ -20226,7 +20217,6 @@ export default function App() {
       case 't11-wangho-afternoon':
         ch11AfternoonFadeTriggeredRef.current = true;
         setCh11AfternoonWanghoThoughtOpen(false);
-        setCh11AfternoonWanghoThoughtDone(true);
         setCh11WanghoAfternoonDispatched(true);
         completeScriptedChatNow('unknown', CH11_WANGHO_AFTERNOON_SCRIPT, [], {
           name: 'Wangho',
@@ -20306,7 +20296,6 @@ export default function App() {
         ch11NightFadeTriggeredRef.current = true;
         setCh11NightFadeTransition(false);
         setCh11NightMinseokThoughtOpen(false);
-        setCh11NightMinseokThoughtDone(true);
         setCh11NightMinseokDispatched(true);
         completeScriptedChatNow('minseok', CH11_MINSEOK_NIGHT_SCRIPT, [], {
           name: 'Minseok',
@@ -23975,7 +23964,6 @@ export default function App() {
         setCh14WanghoFadeTransition(false);
         setCh14WanghoDispatched(false);
         setCh14WanghoThoughtOpen(false);
-        setCh14WanghoThoughtDone(false);
         setCh14EndOverlayOpen(false);
         setMails((prev) => prev.filter((m) => m.id !== CH14_KANG_THANKING_MAIL.id));
         completeScriptedChatNow('minseok', CH14_MINSEOK_HOSPITAL_SCRIPT, [], {
@@ -24029,7 +24017,6 @@ export default function App() {
         setCh14WanghoFadeTransition(false);
         setCh14WanghoDispatched(false);
         setCh14WanghoThoughtOpen(false);
-        setCh14WanghoThoughtDone(false);
         setCh14EndOverlayOpen(false);
         setMails((prev) => prev.filter((m) => m.id !== CH14_KANG_THANKING_MAIL.id));
         if (!ch14HospitalCompleted) {
@@ -24093,7 +24080,6 @@ export default function App() {
         setCh14WanghoFadeTransition(false);
         setCh14WanghoDispatched(false);
         setCh14WanghoThoughtOpen(false);
-        setCh14WanghoThoughtDone(false);
         setCh14EndOverlayOpen(false);
         setMails((prev) => prev.filter((m) => m.id !== CH14_KANG_THANKING_MAIL.id));
         if (!ch14HospitalCompleted) {
@@ -24185,7 +24171,6 @@ export default function App() {
         setCh14WanghoFadeTransition(false);
         setCh14WanghoDispatched(false);
         setCh14WanghoThoughtOpen(false);
-        setCh14WanghoThoughtDone(false);
         setCh14EndOverlayOpen(false);
         setMails((prev) => prev.filter((m) => m.id !== CH14_KANG_THANKING_MAIL.id));
         if (!ch14HospitalCompleted) {
@@ -24299,7 +24284,6 @@ export default function App() {
         setCh14WanghoFadeTransition(false);
         setCh14WanghoDispatched(false);
         setCh14WanghoThoughtOpen(false);
-        setCh14WanghoThoughtDone(false);
         setCh14EndOverlayOpen(false);
         if (!ch14HospitalCompleted) {
           completeScriptedChatNow('minseok', CH14_MINSEOK_HOSPITAL_SCRIPT, [], {
@@ -24427,7 +24411,6 @@ export default function App() {
         setCh14WanghoFadeTransition(false);
         setCh14WanghoDispatched(true);
         setCh14WanghoThoughtOpen(false);
-        setCh14WanghoThoughtDone(true);
         setCh14EndOverlayOpen(false);
         if (!ch14HospitalCompleted) {
           completeScriptedChatNow('minseok', CH14_MINSEOK_HOSPITAL_SCRIPT, [], {
@@ -27264,7 +27247,6 @@ export default function App() {
     ch9PrevActiveAppRef.current = null;
     setSearchOpen(false);
     setControlCenterOpen(false);
-    setWallpaper('seongnam-night');
     setAirplaneMode(false);
     setWifiEnabled(true);
     setBluetoothEnabled(true);
@@ -28090,7 +28072,6 @@ export default function App() {
     setCh11AfterEunheeSceneCompleted(false);
     setCh11AfternoonFadeTransition(false);
     setCh11AfternoonWanghoThoughtOpen(false);
-    setCh11AfternoonWanghoThoughtDone(false);
     setCh11WanghoAfternoonDispatched(false);
     setCh11MinseokInvestigateThoughtOpen(false);
     setCh11MinseokInvestigateThoughtDone(false);
@@ -28110,7 +28091,6 @@ export default function App() {
     setCh11KyuRescueSceneCompleted(false);
     setCh11NightFadeTransition(false);
     setCh11NightMinseokThoughtOpen(false);
-    setCh11NightMinseokThoughtDone(false);
     setCh11NightMinseokDispatched(false);
     setCh11WanghoNightDispatched(false);
     setCh11EndOverlayOpen(false);
@@ -28204,7 +28184,6 @@ export default function App() {
     setCh14WanghoFadeTransition(false);
     setCh14WanghoDispatched(false);
     setCh14WanghoThoughtOpen(false);
-    setCh14WanghoThoughtDone(false);
     setCh14EndOverlayOpen(false);
     setCh15WanghoDispatched(false);
     setCh15WanghoThoughtOpen(false);
@@ -29348,7 +29327,7 @@ export default function App() {
         <div className="relative flex h-full w-full flex-col overflow-hidden bg-black sm:rounded-[44px]">
           {/* Wallpaper (visible behind LockScreen & HomeScreen) */}
           <Wallpaper
-            wallpaper={activePhoneOwner === 'minseok' ? 'minseok-pastel' : wallpaper}
+            wallpaper={activePhoneOwner === 'minseok' ? 'minseok' : 'seongnam-night'}
             blurred={searchOpen || controlCenterOpen}
           />
 
@@ -29408,14 +29387,10 @@ export default function App() {
                   }
                   chapterNumber={selectedChapter}
                   journalEntries={journalEntries}
-                  weatherCity={weatherCity}
-                  tempUnit={tempUnit}
                   unreadMailCount={unreadMailCount}
                   unreadWhatsappCount={unreadWhatsappCount}
                   unreadInstagramCount={unreadInstagramCount}
                   unreadSpyCount={unreadSpyCount}
-                  dossiersUnlocked={dossiersUnlocked}
-                  savedPdfDownloaded={savedPdfDownloaded}
                   spyAppInstalled={spyAppInstalled}
                   deletingSpyAppPhase={ch14SpyDeletingPhase}
                   chapter1Guide={
@@ -37195,7 +37170,6 @@ export default function App() {
                           type="button"
                           onClick={() => {
                             setCh11AfternoonWanghoThoughtOpen(false);
-                            setCh11AfternoonWanghoThoughtDone(true);
                           }}
                           aria-label="Close thought"
                           className="flex h-6 w-6 items-center justify-center rounded-full text-zinc-400 hover:bg-white/10 hover:text-white"
@@ -37211,7 +37185,6 @@ export default function App() {
                       type="button"
                       onClick={() => {
                         setCh11AfternoonWanghoThoughtOpen(false);
-                        setCh11AfternoonWanghoThoughtDone(true);
                         setActiveChatId('unknown');
                         handleOpenApp('whatsapp');
                       }}
@@ -37607,7 +37580,6 @@ export default function App() {
                           type="button"
                           onClick={() => {
                             setCh11NightMinseokThoughtOpen(false);
-                            setCh11NightMinseokThoughtDone(true);
                           }}
                           aria-label="Close thought"
                           className="flex h-6 w-6 items-center justify-center rounded-full text-zinc-400 hover:bg-white/10 hover:text-white"
@@ -37623,7 +37595,6 @@ export default function App() {
                       type="button"
                       onClick={() => {
                         setCh11NightMinseokThoughtOpen(false);
-                        setCh11NightMinseokThoughtDone(true);
                         setActiveChatId('minseok');
                         handleOpenApp('whatsapp');
                       }}
@@ -37793,7 +37764,6 @@ export default function App() {
                           type="button"
                           onClick={() => {
                             setCh14WanghoThoughtOpen(false);
-                            setCh14WanghoThoughtDone(true);
                           }}
                           aria-label="Close thought"
                           className="flex h-6 w-6 items-center justify-center rounded-full text-zinc-400 hover:bg-white/10 hover:text-white"
@@ -37809,7 +37779,6 @@ export default function App() {
                       type="button"
                       onClick={() => {
                         setCh14WanghoThoughtOpen(false);
-                        setCh14WanghoThoughtDone(true);
                         setActiveChatId('unknown');
                         handleOpenApp('whatsapp');
                       }}

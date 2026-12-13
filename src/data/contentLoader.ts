@@ -13,22 +13,15 @@ import {
   NarrationMemoItem,
   NewsArticle,
   NoteItem,
-  PhotoItem,
   PostComment,
   ScriptedChatStep,
   SocialPost,
   VoiceRecordingItem,
   VoiceRecordingLine,
-  WeatherCity,
   WhatsAppChat,
   WhatsAppMessage,
 } from '../types/phone';
 import { resolveAssetUrl } from '../utils/assets';
-
-const galleryImageModules = import.meta.glob(
-  '/src/assets/gallery/**/*.{png,jpg,jpeg,webp,gif,svg,avif}',
-  { eager: true, import: 'default' }
-) as Record<string, string>;
 
 const profileImageModules = import.meta.glob(
   '/src/assets/profiles/**/*.{png,jpg,jpeg,webp,gif,svg,avif}',
@@ -217,21 +210,11 @@ function resolvePostImage(
     return profileImageModules[userRootPath];
   }
 
-  const galleryPath = `/src/assets/gallery/${trimmed}`;
-  if (galleryImageModules[galleryPath]) {
-    return galleryImageModules[galleryPath];
-  }
-
   const normalized = trimmed.startsWith('./') ? trimmed.slice(2) : trimmed;
   const fuzzyProfile = Object.entries(profileImageModules).find(([key]) =>
     key.toLowerCase().endsWith(`/${accountId}/${appName}/${normalized.toLowerCase()}`)
   );
   if (fuzzyProfile) return fuzzyProfile[1];
-
-  const fuzzyGallery = Object.entries(galleryImageModules).find(([key]) =>
-    key.toLowerCase().endsWith(`/${normalized.toLowerCase()}`)
-  );
-  if (fuzzyGallery) return fuzzyGallery[1];
 
   if (
     trimmed.startsWith('http://') ||
@@ -509,31 +492,6 @@ function parsePostBlocks(rawText: string): Record<string, string>[] {
   }
 
   return parsed;
-}
-
-export function loadGalleryFolderPhotos(): PhotoItem[] {
-  return Object.entries(galleryImageModules)
-    .sort(([pathA], [pathB]) => pathA.localeCompare(pathB))
-    .map(([filePath, url]) => {
-      const relative = filePath.replace(/^\/src\/assets\/gallery\//i, '');
-      const parts = relative.split('/');
-      const filename = parts.pop() ?? 'photo';
-      const subfolder = parts.length > 0 ? formatFilenameTitle(parts[0]) : undefined;
-      return {
-        id: `gal-${relative.replace(/[^a-zA-Z0-9_-]/g, '_')}`,
-        title: formatFilenameTitle(filename),
-        date: subfolder ? `${subfolder} Album` : 'Gallery Folder',
-        location: subfolder ? `Dorm 304 · ${subfolder}` : 'src/assets/gallery',
-        palette: ['#18181b', '#27272a', '#52525b'],
-        dataUrl: url,
-        favorite: false,
-        caption: subfolder
-          ? `Loaded from src/assets/gallery/${parts[0]}/${filename}`
-          : `Loaded from src/assets/gallery/${filename}`,
-        source: 'gallery',
-        folder: subfolder,
-      };
-    });
 }
 
 export function loadProfileXPosts(accounts: CharacterAccount[]): SocialPost[] {
