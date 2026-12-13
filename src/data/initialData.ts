@@ -5467,7 +5467,7 @@ export const CH13_MINSEOK_SUHWAN_SCRIPT: ScriptedChatStep[] = [
   {
     id: 'ms-sh-ch11-m47',
     sender: 'me',
-    text: 'just share it bro, stop making excuses',
+    text: 'just share it, stop making excuses',
     time: 'Monday, 00:27',
     delayMs: 1700,
     read: true,
