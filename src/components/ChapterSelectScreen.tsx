@@ -293,7 +293,7 @@ export const ChapterSelectScreen: React.FC<ChapterSelectScreenProps> = ({
 
             <div className="mt-2 flex items-baseline justify-between gap-2">
               <h1 className="font-special-elite text-[20px] leading-snug tracking-tight text-[#171512]">
-                The long shadow over Gyeong-Gwan
+                Long Shadow over Gyeong-Gwan
               </h1>
             </div>
 
