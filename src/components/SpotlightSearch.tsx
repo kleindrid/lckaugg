@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Search, X } from 'lucide-react';
-import { AppId, NoteItem, PhoneOwner, WhatsAppChat } from '../types/phone';
+import { AppId, LanguageMode, NoteItem, PhoneOwner, WhatsAppChat } from '../types/phone';
 import { getChatOnlineStatus } from '../utils/chatStatus';
 import { AppIcon } from './AppIcons';
+import { getAppLabel, pickLang } from '../i18n/translations';
 
 interface SpotlightSearchProps {
   phoneOwner?: PhoneOwner;
+  language: LanguageMode;
   notes: NoteItem[];
   chats: WhatsAppChat[];
   dossiersUnlocked?: boolean;
@@ -26,27 +28,28 @@ const MINSEOK_EXCLUDED_APPS = new Set<AppId>([
   'files',
 ]);
 
-const ALL_APPS: { id: AppId; label: string }[] = [
-  { id: 'photos', label: 'Photos' },
-  { id: 'camera', label: 'Camera' },
-  { id: 'mail', label: 'Mail' },
-  { id: 'notes', label: 'Notes' },
-  { id: 'maps', label: 'Maps' },
-  { id: 'x', label: 'X' },
-  { id: 'clock', label: 'Clock' },
-  { id: 'journal', label: 'Journal' },
-  { id: 'instagram', label: 'Instagram' },
-  { id: 'phone', label: 'Phone' },
-  { id: 'safari', label: 'Safari' },
-  { id: 'whatsapp', label: 'WhatsApp' },
-  { id: 'files', label: 'Files' },
-  { id: 'recorder', label: 'Voice Memos' },
-  { id: 'narrations', label: 'Narrations' },
-  { id: 'spy', label: 'Spy' },
+const ALL_APP_IDS: AppId[] = [
+  'photos',
+  'camera',
+  'mail',
+  'notes',
+  'maps',
+  'x',
+  'clock',
+  'journal',
+  'instagram',
+  'phone',
+  'safari',
+  'whatsapp',
+  'files',
+  'recorder',
+  'narrations',
+  'spy',
 ];
 
 export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
   phoneOwner = 'sanghyeok',
+  language,
   notes,
   chats,
   dossiersUnlocked = false,
@@ -57,13 +60,13 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
   const [query, setQuery] = useState('');
   const q = query.trim().toLowerCase();
 
-  const visibleApps = ALL_APPS.filter((a) => {
-    if (phoneOwner === 'minseok' && MINSEOK_EXCLUDED_APPS.has(a.id)) {
+  const visibleApps = ALL_APP_IDS.filter((id) => {
+    if (phoneOwner === 'minseok' && MINSEOK_EXCLUDED_APPS.has(id)) {
       return false;
     }
-    if (a.id === 'spy' && !spyAppInstalled) return false;
-    return a.id !== 'dossiers' || dossiersUnlocked;
-  });
+    if (id === 'spy' && !spyAppInstalled) return false;
+    return id !== 'dossiers' || dossiersUnlocked;
+  }).map((id) => ({ id, label: getAppLabel(id, language) }));
   const matchedApps = visibleApps.filter((a) => !q || a.label.toLowerCase().includes(q));
   const matchedNotes = q
     ? notes.filter(
@@ -94,8 +97,16 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
             onChange={(e) => setQuery(e.target.value)}
             placeholder={
               phoneOwner === 'minseok'
-                ? "Search Minseok's apps, notes, chats..."
-                : 'Search apps, notes, Lieutenant...'
+                ? pickLang(
+                    language,
+                    "Search Minseok's apps, notes, chats...",
+                    'Buscar apps, notas e conversas de Minseok...'
+                  )
+                : pickLang(
+                    language,
+                    'Search apps, notes, Lieutenant...',
+                    'Buscar apps, notas, Tenente...'
+                  )
             }
             className="w-full bg-transparent text-[14px] text-white outline-none placeholder:text-zinc-500"
           />
@@ -110,14 +121,16 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
           onClick={onClose}
           className="px-2 py-2 text-[14px] font-medium text-blue-400"
         >
-          Cancel
+          {pickLang(language, 'Cancel', 'Cancelar')}
         </button>
       </div>
 
       <div className="no-scrollbar mt-5 flex-1 space-y-5 overflow-y-auto">
         <div>
           <p className="mb-2.5 px-1 text-[12px] font-semibold text-zinc-400">
-            {q ? 'Applications' : 'Suggestions'}
+            {q
+              ? pickLang(language, 'Applications', 'Aplicativos')
+              : pickLang(language, 'Suggestions', 'Sugestões')}
           </p>
           <div className="grid grid-cols-4 gap-3">
             {matchedApps.slice(0, q ? 16 : 8).map((app) => (
@@ -141,7 +154,9 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
 
         {matchedChats.length > 0 && (
           <div>
-            <p className="mb-2 px-1 text-[12px] font-semibold text-zinc-400">Contacts</p>
+            <p className="mb-2 px-1 text-[12px] font-semibold text-zinc-400">
+              {pickLang(language, 'Contacts', 'Contatos')}
+            </p>
             <div className="space-y-1.5">
               {matchedChats.map((chat) => (
                 <button
@@ -159,7 +174,9 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
                       {getChatOnlineStatus(chat)}
                     </p>
                   </div>
-                  <span className="text-[11px] text-emerald-400">Open</span>
+                  <span className="text-[11px] text-emerald-400">
+                    {pickLang(language, 'Open', 'Abrir')}
+                  </span>
                 </button>
               ))}
             </div>
@@ -168,7 +185,9 @@ export const SpotlightSearch: React.FC<SpotlightSearchProps> = ({
 
         {matchedNotes.length > 0 && (
           <div>
-            <p className="mb-2 px-1 text-[12px] font-semibold text-zinc-400">Notes</p>
+            <p className="mb-2 px-1 text-[12px] font-semibold text-zinc-400">
+              {pickLang(language, 'Notes', 'Notas')}
+            </p>
             <div className="space-y-1.5">
               {matchedNotes.map((note) => (
                 <button

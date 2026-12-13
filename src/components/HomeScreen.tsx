@@ -13,11 +13,18 @@ import {
 import {
   AppId,
   JournalEntry,
+  LanguageMode,
   MinseokGameId,
   PhoneOwner,
   WeatherCity,
 } from '../types/phone';
 import { AppIcon, GameAppIcon } from './AppIcons';
+import {
+  getAppLabel,
+  getLocalizedMonthLabel,
+  getLocalizedWeekday,
+  pickLang,
+} from '../i18n/translations';
 
 export interface HomeChapter1Guide {
   completedCount: number;
@@ -31,6 +38,7 @@ export interface HomeChapter1Guide {
 
 interface HomeScreenProps {
   phoneOwner?: PhoneOwner;
+  language: LanguageMode;
   weekdayLabel?: string;
   dayNumber?: number;
   monthLabel?: string;
@@ -52,33 +60,10 @@ interface HomeScreenProps {
   onOpenSearch: () => void;
 }
 
-const TOP_BESIDE_WIDGET_APPS: { id: AppId; label: string }[] = [
-  { id: 'photos', label: 'Photos' },
-  { id: 'mail', label: 'Mail' },
-  { id: 'notes', label: 'Notes' },
-  { id: 'maps', label: 'Maps' },
-];
-
-const BOTTOM_ROW_APPS: { id: AppId; label: string }[] = [
-  { id: 'x', label: 'X' },
-  { id: 'clock', label: 'Clock' },
-  { id: 'journal', label: 'Journal' },
-  { id: 'instagram', label: 'Instagram' },
-];
-
-const MINSEOK_ROW_1_APPS: { id: AppId; label: string }[] = [
-  { id: 'photos', label: 'Photos' },
-  { id: 'notes', label: 'Notes' },
-  { id: 'maps', label: 'Maps' },
-  { id: 'calendar', label: 'Calendar' },
-];
-
-const MINSEOK_ROW_2_APPS: { id: AppId; label: string }[] = [
-  { id: 'weather', label: 'Weather' },
-  { id: 'x', label: 'X' },
-  { id: 'instagram', label: 'Instagram' },
-  { id: 'camera', label: 'Camera' },
-];
+const TOP_BESIDE_WIDGET_APP_IDS: AppId[] = ['photos', 'mail', 'notes', 'maps'];
+const BOTTOM_ROW_APP_IDS: AppId[] = ['x', 'clock', 'journal', 'instagram'];
+const MINSEOK_ROW_1_APP_IDS: AppId[] = ['photos', 'notes', 'maps', 'calendar'];
+const MINSEOK_ROW_2_APP_IDS: AppId[] = ['weather', 'x', 'instagram', 'camera'];
 
 const MINSEOK_GAMES: { id: MinseokGameId; label: string }[] = [
   { id: 'game-rift', label: 'Wild Rift' },
@@ -91,6 +76,7 @@ const DOCK_APPS: AppId[] = ['phone', 'safari', 'whatsapp'];
 
 export const HomeScreen: React.FC<HomeScreenProps> = ({
   phoneOwner = 'sanghyeok',
+  language,
   weekdayLabel = 'Thursday',
   dayNumber = 22,
   monthLabel = 'October 2026',
@@ -149,19 +135,23 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     onOpenApp(app);
   };
 
-  const renderGridIcon = (app: { id: AppId; label: string }) => {
+  const localizedWeekday = getLocalizedWeekday(weekdayLabel, language);
+  const localizedMonth = getLocalizedMonthLabel(monthLabel, language);
+
+  const renderGridIcon = (appId: AppId) => {
+    const label = getAppLabel(appId, language);
     const badge =
-      app.id === 'mail'
+      appId === 'mail'
         ? unreadMailCount
-        : app.id === 'instagram'
+        : appId === 'instagram'
         ? unreadInstagramCount
-        : app.id === 'spy'
+        : appId === 'spy'
         ? unreadSpyCount
         : 0;
-    const isSpyDeleting = app.id === 'spy' && Boolean(deletingSpyAppPhase);
+    const isSpyDeleting = appId === 'spy' && Boolean(deletingSpyAppPhase);
     return (
       <motion.button
-        key={app.id}
+        key={appId}
         type="button"
         disabled={isSpyDeleting}
         animate={
@@ -176,14 +166,14 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             ? { repeat: Infinity, duration: 0.28, ease: 'easeInOut' }
             : { duration: 0.45, ease: [0.22, 1, 0.36, 1] }
         }
-        onClick={() => safeOpenApp(app.id)}
+        onClick={() => safeOpenApp(appId)}
         className="group relative flex flex-col items-center transition-transform active:scale-90"
       >
         <div className="relative">
           <AppIcon
-            id={app.id}
+            id={appId}
             size={54}
-            weekdayLabel={weekdayLabel}
+            weekdayLabel={localizedWeekday}
             dayNumber={dayNumber}
           />
           {isSpyDeleting && deletingSpyAppPhase === 'jiggle' ? (
@@ -205,7 +195,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               : 'text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]'
           }`}
         >
-          {app.label}
+          {label}
         </span>
       </motion.button>
     );
@@ -222,11 +212,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         {/* Single-Page Light Aesthetic Home Screen (No giant calendar, no mail/journal/dossier/voice memos) */}
         <div className="flex flex-1 flex-col px-5 pt-2">
           <div className="grid grid-cols-4 gap-x-3">
-            {MINSEOK_ROW_1_APPS.map((app) => renderGridIcon(app))}
+            {MINSEOK_ROW_1_APP_IDS.map((id) => renderGridIcon(id))}
           </div>
 
           <div className="mt-6 grid grid-cols-4 gap-x-3">
-            {MINSEOK_ROW_2_APPS.map((app) => renderGridIcon(app))}
+            {MINSEOK_ROW_2_APP_IDS.map((id) => renderGridIcon(id))}
           </div>
 
           <div className="mt-6 grid grid-cols-4 gap-x-3">
@@ -255,7 +245,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             className="inline-flex min-h-[30px] items-center gap-1.5 rounded-full border border-white/85 bg-white/75 px-3.5 py-1 text-[12px] font-medium text-slate-800 shadow-xs backdrop-blur-md transition-colors hover:bg-white/90 active:scale-95"
           >
             <Search className="h-3 w-3 text-slate-700" />
-            <span>Search</span>
+            <span>{pickLang(language, 'Search', 'Buscar')}</span>
           </button>
 
           <div className="flex w-full items-center justify-evenly rounded-[30px] border border-white/85 bg-white/70 px-4 py-3 shadow-sm backdrop-blur-2xl">
@@ -318,34 +308,34 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               >
                 <div>
                   <span className="mt-0.5 block text-[14px] font-semibold text-[#ff453a]">
-                    {weekdayLabel}
+                    {localizedWeekday}
                   </span>
                   <span className="mt-0.5 block text-[46px] leading-none font-light tracking-tight text-white tabular-nums">
                     {dayNumber}
                   </span>
                 </div>
                 <span className="text-[11px] font-medium tracking-wide text-zinc-400 uppercase">
-                  {monthLabel}
+                  {localizedMonth}
                 </span>
               </button>
 
               {/* 4 App Slots Beside the Widget */}
               <div className="grid grid-cols-2 gap-x-3 gap-y-2.5">
-                {TOP_BESIDE_WIDGET_APPS.map((app) => renderGridIcon(app))}
+                {TOP_BESIDE_WIDGET_APP_IDS.map((id) => renderGridIcon(id))}
               </div>
             </div>
 
             {/* Single Row of 4 Apps Underneath */}
             <div className="mt-5 grid grid-cols-4 gap-x-3">
-              {BOTTOM_ROW_APPS.map((app) => renderGridIcon(app))}
+              {BOTTOM_ROW_APP_IDS.map((id) => renderGridIcon(id))}
             </div>
 
             {/* Starter Page Utility Row (+ Installed Spy App) */}
             <div className="mt-5 grid grid-cols-4 gap-x-3">
-              {renderGridIcon({ id: 'recorder', label: 'Voice Memos' })}
-              {renderGridIcon({ id: 'files', label: 'Files' })}
-              {renderGridIcon({ id: 'narrations', label: 'Narrations' })}
-              {spyAppInstalled && renderGridIcon({ id: 'spy', label: 'Spy' })}
+              {renderGridIcon('recorder')}
+              {renderGridIcon('files')}
+              {renderGridIcon('narrations')}
+              {spyAppInstalled && renderGridIcon('spy')}
             </div>
 
             {/* Breathing room above Search + Dock (+ Chapter 1 Quick Guide) */}
@@ -362,8 +352,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                         }`}
                       />
                       <span className="text-[10.5px] font-bold tracking-wider text-white/85 uppercase tabular-nums">
-                        Ch. 01 Guide · {chapter1Guide.completedCount}/
-                        {chapter1Guide.totalCount}
+                        {pickLang(language, 'Ch. 01 Guide', 'Guia Cap. 01')} ·{' '}
+                        {chapter1Guide.completedCount}/{chapter1Guide.totalCount}
                       </span>
                     </div>
                     <button
@@ -416,15 +406,19 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     </div>
                     <div>
                       <p className="text-[12.5px] font-bold tracking-tight text-white leading-tight">
-                        Journal
+                        {pickLang(language, 'Journal', 'Diário')}
                       </p>
                       <p className="text-[10.5px] text-[#9895aa]">
-                        All Entries · Sanghyeok
+                        {pickLang(
+                          language,
+                          'All Entries · Sanghyeok',
+                          'Todas as Entradas · Sanghyeok'
+                        )}
                       </p>
                     </div>
                   </div>
                   <span className="rounded-full border border-indigo-300/20 bg-[#5e5ce6]/20 px-2.5 py-0.5 text-[10.5px] font-semibold text-[#c7c5ff] tabular-nums">
-                    Ch. {String(chapterNumber).padStart(2, '0')}
+                    {pickLang(language, 'Ch.', 'Cap.')} {String(chapterNumber).padStart(2, '0')}
                   </span>
                 </div>
 
@@ -455,7 +449,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 ) : (
                   <div className="flex flex-1 items-center justify-center rounded-[18px] bg-white/[0.06] p-4">
                     <p className="text-[13px] text-[#9895aa]">
-                      No journal entries yet.
+                      {pickLang(
+                        language,
+                        'No journal entries yet.',
+                        'Nenhuma entrada no diário ainda.'
+                      )}
                     </p>
                   </div>
                 )}
@@ -480,7 +478,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 )}
 
                 <div className="flex items-center justify-between px-0.5 text-[11.5px] font-semibold text-[#b4b1ff]">
-                  <span>All Entries ({journalEntries.length})</span>
+                  <span>
+                    {pickLang(language, 'All Entries', 'Todas as Entradas')} (
+                    {journalEntries.length})
+                  </span>
                   <ChevronRight className="h-4 w-4" />
                 </div>
               </div>
@@ -525,7 +526,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           className="inline-flex min-h-[30px] items-center gap-1.5 rounded-full border border-white/10 bg-black/35 px-3.5 py-1 text-[12px] font-medium text-white/95 backdrop-blur-md transition-colors hover:bg-black/50 active:scale-95"
         >
           <Search className="h-3 w-3 text-white/80" />
-          <span>Search</span>
+          <span>{pickLang(language, 'Search', 'Buscar')}</span>
         </button>
 
         {/* Dock */}

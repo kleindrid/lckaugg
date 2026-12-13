@@ -11,6 +11,7 @@ import {
   Compass,
   FastForward,
   Flashlight,
+  Globe,
   HelpCircle,
   Home,
   KeyRound,
@@ -21,13 +22,16 @@ import {
   Wifi,
   Zap,
 } from 'lucide-react';
-import { ChapterTask } from '../types/phone';
+import { ChapterTask, LanguageMode } from '../types/phone';
+import { pickLang } from '../i18n/translations';
 
 interface ControlCenterProps {
   chapterNumber: number;
+  language: LanguageMode;
   hasNextChapter: boolean;
   chapterTasks: ChapterTask[];
   devCheatEnabled: boolean;
+  onToggleLanguage: () => void;
   onToggleDevCheat: () => void;
   onSkipTask: (taskId: string) => void;
   airplaneMode: boolean;
@@ -54,9 +58,11 @@ const VALID_CHEAT_CODES = new Set(['skip', 'dev', 'devskip', 'cheat', 'dev-skip'
 
 export const ControlCenter: React.FC<ControlCenterProps> = ({
   chapterNumber,
+  language,
   hasNextChapter,
   chapterTasks,
   devCheatEnabled,
+  onToggleLanguage,
   onToggleDevCheat,
   onSkipTask,
   airplaneMode,
@@ -116,22 +122,38 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
           <>
             <div className="flex items-center justify-between px-1">
               <span className="text-[13px] font-semibold text-white/80">
-                Control Center · Ch. {String(chapterNumber).padStart(2, '0')}
+                {pickLang(language, 'Control Center · Ch.', 'Central · Cap.')}{' '}
+                {String(chapterNumber).padStart(2, '0')}
               </span>
-              <button
-                type="button"
-                onClick={onLockPhone}
-                className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-[12px] font-medium text-white hover:bg-white/20"
-              >
-                <Lock className="h-3.5 w-3.5" />
-                <span>Lock</span>
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={onToggleLanguage}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-[12px] font-medium text-white hover:bg-white/20"
+                  title={pickLang(
+                    language,
+                    'Switch to Portuguese',
+                    'Mudar para inglês'
+                  )}
+                >
+                  <Globe className="h-3.5 w-3.5 text-sky-300" />
+                  <span>{language === 'pt' ? 'PT-BR' : 'EN'}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={onLockPhone}
+                  className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-[12px] font-medium text-white hover:bg-white/20"
+                >
+                  <Lock className="h-3.5 w-3.5" />
+                  <span>{pickLang(language, 'Lock', 'Bloquear')}</span>
+                </button>
+              </div>
             </div>
 
             {/* Top Help & Chapter Bar */}
             <div className="rounded-[24px] border border-white/10 bg-white/10 p-3 backdrop-blur-xl">
               <p className="mb-2 px-1 text-[11px] font-semibold tracking-wider text-white/60 uppercase">
-                Investigation Menu
+                {pickLang(language, 'Investigation Menu', 'Menu de Investigação')}
               </p>
               <div className="grid grid-cols-2 gap-2">
                 <button
@@ -141,9 +163,11 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                 >
                   <HelpCircle className="h-4 w-4 shrink-0 text-sky-400" />
                   <div className="min-w-0">
-                    <p className="text-[12.5px] font-semibold text-white">Help</p>
+                    <p className="text-[12.5px] font-semibold text-white">
+                      {pickLang(language, 'Help', 'Ajuda')}
+                    </p>
                     <p className="truncate text-[10.5px] text-white/60">
-                      How to explore
+                      {pickLang(language, 'How to explore', 'Como explorar')}
                     </p>
                   </div>
                 </button>
@@ -156,10 +180,11 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                   <ListChecks className="h-4 w-4 shrink-0 text-emerald-400" />
                   <div className="min-w-0">
                     <p className="text-[12.5px] font-semibold text-white">
-                      Chapter Tasks
+                      {pickLang(language, 'Chapter Tasks', 'Tarefas do Cap.')}
                     </p>
                     <p className="truncate text-[10.5px] text-white/60 tabular-nums">
-                      {completedCount}/{chapterTasks.length} completed
+                      {completedCount}/{chapterTasks.length}{' '}
+                      {pickLang(language, 'completed', 'concluídas')}
                     </p>
                   </div>
                 </button>
@@ -173,12 +198,12 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                   <FastForward className="h-4 w-4 shrink-0 text-amber-400" />
                   <div className="min-w-0">
                     <p className="text-[12.5px] font-semibold text-white">
-                      Skip Chapter
+                      {pickLang(language, 'Skip Chapter', 'Pular Capítulo')}
                     </p>
                     <p className="truncate text-[10.5px] text-white/60">
                       {hasNextChapter
-                        ? `Go to Ch. ${String(chapterNumber + 1).padStart(2, '0')}`
-                        : 'Final chapter'}
+                        ? `${pickLang(language, 'Go to Ch.', 'Ir ao Cap.')} ${String(chapterNumber + 1).padStart(2, '0')}`
+                        : pickLang(language, 'Final chapter', 'Capítulo final')}
                     </p>
                   </div>
                 </button>
@@ -190,9 +215,11 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                 >
                   <Home className="h-4 w-4 shrink-0 text-indigo-300" />
                   <div className="min-w-0">
-                    <p className="text-[12.5px] font-semibold text-white">Home</p>
+                    <p className="text-[12.5px] font-semibold text-white">
+                      {pickLang(language, 'Home', 'Início')}
+                    </p>
                     <p className="truncate text-[10.5px] text-white/60">
-                      Chapter select
+                      {pickLang(language, 'Chapter select', 'Lista de capítulos')}
                     </p>
                   </div>
                 </button>
@@ -204,7 +231,9 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
               <div className="mb-2 flex items-center justify-between px-0.5">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-wider text-amber-300/90 uppercase">
                   <KeyRound className="h-3.5 w-3.5" />
-                  <span>Dev Cheat · Skip Tasks</span>
+                  <span>
+                    {pickLang(language, 'Dev Cheat · Skip Tasks', 'Código Dev · Pular Tarefas')}
+                  </span>
                 </span>
                 <button
                   type="button"
@@ -215,7 +244,9 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                       : 'bg-white/10 text-white/60 hover:bg-white/20 hover:text-white'
                   }`}
                 >
-                  {devCheatEnabled ? 'ON' : 'OFF'}
+                  {devCheatEnabled
+                    ? pickLang(language, 'ON', 'ATIVADO')
+                    : pickLang(language, 'OFF', 'DESLIGADO')}
                 </button>
               </div>
 
@@ -228,7 +259,7 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                       setCheatInput(e.target.value);
                       if (cheatError) setCheatError(false);
                     }}
-                    placeholder="Code: skip"
+                    placeholder={pickLang(language, 'Code: skip', 'Código: skip')}
                     className={`min-w-0 flex-1 rounded-xl border bg-black/40 px-3 py-1.5 text-[12px] text-white placeholder:text-zinc-500 focus:outline-none ${
                       cheatError
                         ? 'border-red-400/70'
@@ -239,7 +270,7 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                     type="submit"
                     className="rounded-xl bg-amber-500/25 px-3 py-1.5 text-[11.5px] font-semibold text-amber-200 transition-colors hover:bg-amber-500/35"
                   >
-                    Unlock
+                    {pickLang(language, 'Unlock', 'Liberar')}
                   </button>
                 </form>
               ) : (
@@ -252,7 +283,7 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                     >
                       <div className="min-w-0">
                         <p className="text-[11px] font-semibold tracking-wide text-amber-300 uppercase">
-                          Skip Next Task
+                          {pickLang(language, 'Skip Next Task', 'Pular Próxima Tarefa')}
                         </p>
                         <p className="truncate text-[12px] text-white">
                           {nextIncompleteTask.label}
@@ -262,7 +293,11 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                     </button>
                   ) : (
                     <p className="rounded-xl bg-emerald-500/15 px-3 py-2 text-[12px] font-medium text-emerald-200">
-                      All tasks in this chapter are completed.
+                      {pickLang(
+                        language,
+                        'All tasks in this chapter are completed.',
+                        'Todas as tarefas deste capítulo foram concluídas.'
+                      )}
                     </p>
                   )}
 
@@ -272,7 +307,13 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                     className="flex w-full items-center justify-center gap-1.5 rounded-xl bg-white/10 py-1.5 text-[11.5px] font-semibold text-white/85 transition-colors hover:bg-white/20"
                   >
                     <ListChecks className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Click any task in Tasks Menu</span>
+                    <span>
+                      {pickLang(
+                        language,
+                        'Click any task in Tasks Menu',
+                        'Clique em qualquer tarefa no Menu de Tarefas'
+                      )}
+                    </span>
                   </button>
                 </div>
               )}
@@ -349,7 +390,8 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
             <div className="rounded-[24px] bg-white/10 p-4 backdrop-blur-xl">
               <div className="mb-2 flex items-center justify-between text-[12px] font-medium text-white/80">
                 <span className="inline-flex items-center gap-1.5">
-                  <Sun className="h-4 w-4" /> Brightness
+                  <Sun className="h-4 w-4" />{' '}
+                  {pickLang(language, 'Brightness', 'Brilho')}
                 </span>
                 <span className="tabular-nums">{brightness}%</span>
               </div>
@@ -372,50 +414,66 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                 type="button"
                 onClick={() => setPanel('main')}
                 className="flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20"
-                aria-label="Back"
+                aria-label={pickLang(language, 'Back', 'Voltar')}
               >
                 <ArrowLeft className="h-4 w-4" />
               </button>
               <h2 className="text-[16px] font-bold text-white">
-                How to Explore
+                {pickLang(language, 'How to Explore', 'Como Explorar')}
               </h2>
             </div>
 
             <div className="space-y-2.5 rounded-[24px] border border-white/10 bg-white/10 p-4 text-[13px] leading-relaxed text-zinc-200">
               <div>
-                <p className="font-semibold text-white">1. Unlock & Navigate</p>
-                <p className="text-zinc-300">
-                  Swipe up on the Lock Screen (or tap a notification) to unlock.
-                  Tap any app to investigate, and swipe up or tap the bottom bar
-                  to return to the Home Screen.
+                <p className="font-semibold text-white">
+                  {pickLang(language, '1. Unlock & Navigate', '1. Desbloqueie e Navegue')}
                 </p>
-              </div>
-              <div>
-                <p className="font-semibold text-white">2. Gather Clues</p>
                 <p className="text-zinc-300">
-                  Check <strong>WhatsApp</strong> for precinct orders, read
-                  Sanghyeok’s dorm logs in <strong>Notes</strong>, inspect
-                  suspect timelines in <strong>X</strong> and{' '}
-                  <strong>Instagram</strong>, and read news in{' '}
-                  <strong>Safari</strong>.
+                  {pickLang(
+                    language,
+                    'Swipe up on the Lock Screen (or tap a notification) to unlock. Tap any app to investigate, and swipe up or tap the bottom bar to return to the Home Screen.',
+                    'Deslize para cima na Tela de Bloqueio (ou toque em uma notificação) para desbloquear. Toque em qualquer aplicativo para investigar e deslize para cima ou toque na barra inferior para voltar à Tela Inicial.'
+                  )}
                 </p>
               </div>
               <div>
                 <p className="font-semibold text-white">
-                  3. Watch Live Broadcasts
+                  {pickLang(language, '2. Gather Clues', '2. Reúna Pistas')}
                 </p>
                 <p className="text-zinc-300">
-                  Exploring key apps triggers new breaking news and urgent
-                  Police Emergency Broadcast alerts.
+                  {language === 'pt' ? (
+                    <>
+                      Confira o <strong>WhatsApp</strong> para ordens da delegacia, leia os registros de Sanghyeok em <strong>Notas</strong>, investigue suspeitos no <strong>X</strong> e <strong>Instagram</strong> e leia notícias no <strong>Safari</strong>.
+                    </>
+                  ) : (
+                    <>
+                      Check <strong>WhatsApp</strong> for precinct orders, read Sanghyeok’s dorm logs in <strong>Notes</strong>, inspect suspect timelines in <strong>X</strong> and <strong>Instagram</strong>, and read news in <strong>Safari</strong>.
+                    </>
+                  )}
                 </p>
               </div>
               <div>
                 <p className="font-semibold text-white">
-                  4. Pull Down Anytime
+                  {pickLang(language, '3. Watch Live Broadcasts', '3. Acompanhe Alertas ao Vivo')}
                 </p>
                 <p className="text-zinc-300">
-                  Swipe down from the top status bar to open Chapter Tasks, skip
-                  to the next chapter, or return to the Chapter Select screen.
+                  {pickLang(
+                    language,
+                    'Exploring key apps triggers new breaking news and urgent Police Emergency Broadcast alerts.',
+                    'Explorar os aplicativos principais ativa notícias de última hora e alertas urgentes de Emergência Policial.'
+                  )}
+                </p>
+              </div>
+              <div>
+                <p className="font-semibold text-white">
+                  {pickLang(language, '4. Pull Down Anytime', '4. Deslize a Barra a Qualquer Momento')}
+                </p>
+                <p className="text-zinc-300">
+                  {pickLang(
+                    language,
+                    'Swipe down from the top status bar to open Chapter Tasks, skip to the next chapter, or return to the Chapter Select screen.',
+                    'Deslize a barra superior para baixo para abrir as Tarefas do Capítulo, pular para o próximo capítulo ou voltar à seleção de capítulos.'
+                  )}
                 </p>
               </div>
               {onReplayTutorial && (
@@ -425,7 +483,13 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                   className="mt-1 flex w-full items-center justify-center gap-2 rounded-xl bg-sky-500/25 py-2.5 text-[12.5px] font-semibold text-sky-200 transition-colors hover:bg-sky-500/35"
                 >
                   <Compass className="h-4 w-4" />
-                  <span>Replay Chapter 1 Quick Tutorial</span>
+                  <span>
+                    {pickLang(
+                      language,
+                      'Replay Chapter 1 Quick Tutorial',
+                      'Rever Tutorial Rápido do Capítulo 1'
+                    )}
+                  </span>
                 </button>
               )}
             </div>
@@ -440,12 +504,14 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                   type="button"
                   onClick={() => setPanel('main')}
                   className="flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20"
-                  aria-label="Back"
+                  aria-label={pickLang(language, 'Back', 'Voltar')}
                 >
                   <ArrowLeft className="h-4 w-4" />
                 </button>
                 <h2 className="text-[16px] font-bold text-white">
-                  Chapter {String(chapterNumber).padStart(2, '0')} Tasks
+                  {pickLang(language, 'Chapter', 'Tarefas do Cap.')}{' '}
+                  {String(chapterNumber).padStart(2, '0')}
+                  {language === 'en' ? ' Tasks' : ''}
                 </h2>
               </div>
               <div className="flex items-center gap-2">
@@ -457,10 +523,14 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                       ? 'bg-amber-500/25 text-amber-200'
                       : 'bg-white/10 text-zinc-400 hover:bg-white/20 hover:text-white'
                   }`}
-                  title="Toggle Dev Skip Cheat"
+                  title={pickLang(language, 'Toggle Dev Skip Cheat', 'Alternar Código Dev')}
                 >
                   <Zap className="h-3 w-3" />
-                  <span>{devCheatEnabled ? 'Cheat ON' : 'Cheat'}</span>
+                  <span>
+                    {devCheatEnabled
+                      ? pickLang(language, 'Cheat ON', 'Dev ON')
+                      : pickLang(language, 'Cheat', 'Dev')}
+                  </span>
                 </button>
                 <span className="text-[12px] font-semibold text-emerald-400 tabular-nums">
                   {completedCount}/{chapterTasks.length}
@@ -484,8 +554,11 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
 
               {devCheatEnabled && !allCompleted && (
                 <p className="mb-2.5 rounded-xl border border-amber-400/25 bg-amber-500/12 px-3 py-1.5 text-[11.5px] text-amber-200">
-                  Dev Cheat active: tap any incomplete task below to complete and
-                  skip it.
+                  {pickLang(
+                    language,
+                    'Dev Cheat active: tap any incomplete task below to complete and skip it.',
+                    'Código Dev ativo: toque em qualquer tarefa pendente abaixo para concluí-la e pular.'
+                  )}
                 </p>
               )}
 
@@ -505,7 +578,7 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                         </span>
                       </div>
                       <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 rounded-full bg-amber-500/20 px-2 py-0.5 text-[10px] font-semibold text-amber-300">
-                        Skip
+                        {pickLang(language, 'Skip', 'Pular')}
                       </span>
                     </button>
                   ) : !task.completed && onNavigateTask ? (
@@ -522,7 +595,7 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                         </span>
                       </div>
                       <span className="mt-0.5 inline-flex shrink-0 items-center gap-0.5 rounded-full bg-sky-500/20 px-2 py-0.5 text-[10px] font-semibold text-sky-300">
-                        <span>Go</span>
+                        <span>{pickLang(language, 'Go', 'Ir')}</span>
                         <ArrowUpRight className="h-3 w-3" />
                       </span>
                     </button>
@@ -565,8 +638,8 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
                   <FastForward className="h-4 w-4" />
                   <span>
                     {allCompleted
-                      ? `Continue to Chapter ${String(chapterNumber + 1).padStart(2, '0')}`
-                      : `Skip to Chapter ${String(chapterNumber + 1).padStart(2, '0')}`}
+                      ? `${pickLang(language, 'Continue to Chapter', 'Avançar para o Capítulo')} ${String(chapterNumber + 1).padStart(2, '0')}`
+                      : `${pickLang(language, 'Skip to Chapter', 'Pular para o Capítulo')} ${String(chapterNumber + 1).padStart(2, '0')}`}
                   </span>
                 </button>
               )}
@@ -580,7 +653,7 @@ export const ControlCenter: React.FC<ControlCenterProps> = ({
         onClick={onClose}
         className="mx-auto text-[13px] font-medium text-white/60 hover:text-white"
       >
-        Tap outside to close
+        {pickLang(language, 'Tap outside to close', 'Toque fora para fechar')}
       </button>
     </motion.div>
   );

@@ -2,6 +2,7 @@ import React from 'react';
 import { motion, PanInfo, useMotionValue, useTransform } from 'motion/react';
 import { AlertTriangle, Camera, Eye, Flashlight, Globe, Instagram, Mail, Phone } from 'lucide-react';
 import { AppId, LanguageMode, PushNotification } from '../types/phone';
+import { getLocalizedDateLabel, pickLang } from '../i18n/translations';
 
 interface LockScreenProps {
   timeStr: string;
@@ -54,7 +55,7 @@ export const LockScreen: React.FC<LockScreenProps> = ({
       {/* Top Date, Time, Language Pill */}
       <div className="flex flex-col items-center text-center">
         <p className="text-[17px] font-semibold tracking-tight text-white/95 drop-shadow-sm">
-          {dateLabel}
+          {getLocalizedDateLabel(dateLabel, language)}
         </p>
         <div className="mt-0.5 text-[78px] leading-[0.95] font-bold tracking-[-0.03em] text-white/90 tabular-nums drop-shadow-md">
           {timeStr}
@@ -67,7 +68,7 @@ export const LockScreen: React.FC<LockScreenProps> = ({
           className="mt-3.5 inline-flex min-h-[32px] items-center gap-1.5 rounded-full border border-white/15 bg-black/30 px-3.5 py-1 text-[12px] font-medium text-white/95 backdrop-blur-md transition-colors hover:bg-black/45"
         >
           <Globe className="h-3.5 w-3.5 text-white/80" />
-          <span>{language === 'pt' ? 'English (US)' : 'English'}</span>
+          <span>{language === 'pt' ? 'Português (BR)' : 'English (US)'}</span>
         </button>
       </div>
 
@@ -169,7 +170,7 @@ export const LockScreen: React.FC<LockScreenProps> = ({
             type="button"
             onPointerDown={(e) => e.stopPropagation()}
             onClick={onToggleFlashlight}
-            aria-label="Toggle Flashlight"
+            aria-label={pickLang(language, 'Toggle Flashlight', 'Alternar Lanterna')}
             className={`flex h-12 w-12 items-center justify-center rounded-full border backdrop-blur-xl transition-all active:scale-95 ${
               flashlightOn
                 ? 'border-white bg-white text-slate-900 shadow-[0_0_24px_rgba(255,255,255,0.65)]'
@@ -185,14 +186,14 @@ export const LockScreen: React.FC<LockScreenProps> = ({
             onClick={() => onUnlock()}
             className="min-h-[44px] px-3 text-[12.5px] font-medium text-white/50 transition-colors hover:text-white/85"
           >
-            Swipe up to open
+            {pickLang(language, 'Swipe up to open', 'Deslize para abrir')}
           </button>
 
           <button
             type="button"
             onPointerDown={(e) => e.stopPropagation()}
             onClick={() => onUnlock('camera')}
-            aria-label="Open Camera"
+            aria-label={pickLang(language, 'Open Camera', 'Abrir Câmera')}
             className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-black/35 text-white backdrop-blur-xl transition-all hover:bg-black/50 active:scale-95"
           >
             <Camera className="h-5 w-5" />
@@ -204,7 +205,7 @@ export const LockScreen: React.FC<LockScreenProps> = ({
           type="button"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => onUnlock()}
-          aria-label="Swipe up to open"
+          aria-label={pickLang(language, 'Swipe up to open', 'Deslize para abrir')}
           className="mx-auto flex h-5 w-40 items-end justify-center pb-1"
         >
           <span className="h-[5px] w-[134px] rounded-full bg-white/95" />

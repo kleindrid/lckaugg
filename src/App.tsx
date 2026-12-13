@@ -34,10 +34,20 @@ import {
 import { getChapterDayLabel } from './utils/chatDates';
 import { getChatOnlineStatus } from './utils/chatStatus';
 import {
+  CH1_TASK_GUIDES_PT,
+  CH1_TUTORIAL_STEPS_PT,
+  getLocalizedChapter,
+  loadSavedLanguage,
+  pickLang,
+  saveLanguage,
+} from './i18n/translations';
+import {
   CH1_MINHYUNG_ALLSTAR_STORY,
   CH3_MINSEOK_4EVER_STORY,
+  CH4_DOHYEON_CAT_STORY,
   CH4_JAEHYUK_GRASS_STORY,
   CH4_NEW_OFFICER_MAIL,
+  CH4_SIWOO_LIBRARY_STORY,
   CH5_BISTRO_RECORDING_SCRIPT,
   CH5_INSPECTOR_CALL_SCRIPT,
   CH5_INSPECTOR_WANGHO_MAIL,
@@ -1276,7 +1286,14 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [controlCenterOpen, setControlCenterOpen] = useState(false);
   const [devCheatEnabled, setDevCheatEnabled] = useState(false);
-  const [language, setLanguage] = useState<LanguageMode>('en');
+  const [language, setLanguage] = useState<LanguageMode>(() => loadSavedLanguage());
+  const toggleLanguage = () => {
+    setLanguage((prev) => {
+      const next: LanguageMode = prev === 'en' ? 'pt' : 'en';
+      saveLanguage(next);
+      return next;
+    });
+  };
   const [wallpaper, setWallpaper] = useState<WallpaperId>('seongnam-night');
   const [airplaneMode, setAirplaneMode] = useState(false);
   const [wifiEnabled, setWifiEnabled] = useState(true);
@@ -29211,9 +29228,15 @@ export default function App() {
     );
   }
 
-  const transitionTargetInfo = chapterTransition
+  const transitionTargetInfoRaw = chapterTransition
     ? chapters.find((c) => c.id === chapterTransition.targetChapter)
     : undefined;
+  const transitionTargetInfo = transitionTargetInfoRaw
+    ? getLocalizedChapter(transitionTargetInfoRaw, language)
+    : undefined;
+
+  const ch1TaskGuides = language === 'pt' ? CH1_TASK_GUIDES_PT : CH1_TASK_GUIDES;
+  const ch1TutorialSteps = language === 'pt' ? CH1_TUTORIAL_STEPS_PT : CH1_TUTORIAL_STEPS;
 
   return (
     <div className="relative flex min-h-[100dvh] w-full flex-col items-center justify-center overflow-x-hidden bg-black sm:px-3 sm:py-4">
@@ -29230,7 +29253,7 @@ export default function App() {
           className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-medium text-indigo-300 transition-colors hover:bg-white/10 hover:text-white"
         >
           <ChevronLeft className="h-3.5 w-3.5" />
-          Chapters
+          {pickLang(language, 'Chapters', 'Capítulos')}
         </button>
         <span className="h-3.5 w-px bg-white/15" />
         <span className="inline-flex items-center gap-1.5 px-2 text-[12px] font-medium text-zinc-300">
@@ -29240,8 +29263,8 @@ export default function App() {
             }`}
           />
           {activePhoneOwner === 'minseok'
-            ? "Minseok's Phone · Ch. 9"
-            : `Lee S. · Ch. ${selectedChapter}`}
+            ? pickLang(language, "Minseok's Phone · Ch. 9", 'Celular de Minseok · Cap. 9')
+            : `Lee S. · ${pickLang(language, 'Ch.', 'Cap.')} ${selectedChapter}`}
         </span>
         {selectedChapter === 9 &&
           ch9LibrarySceneCompleted &&
@@ -29267,8 +29290,8 @@ export default function App() {
               }`}
             >
               {activePhoneOwner === 'minseok'
-                ? "Switch to Sanghyeok's Phone"
-                : "Inspect Minseok's Phone"}
+                ? pickLang(language, "Switch to Sanghyeok's Phone", 'Voltar ao Celular de Sanghyeok')
+                : pickLang(language, "Inspect Minseok's Phone", 'Inspecionar Celular de Minseok')}
             </button>
           </>
         )}
@@ -29283,7 +29306,7 @@ export default function App() {
             isLocked ? 'bg-white text-black' : 'text-zinc-300 hover:bg-white/10'
           }`}
         >
-          Lock Screen
+          {pickLang(language, 'Lock Screen', 'Bloqueio')}
         </button>
         <button
           type="button"
@@ -29297,7 +29320,7 @@ export default function App() {
               : 'text-zinc-300 hover:bg-white/10'
           }`}
         >
-          Home
+          {pickLang(language, 'Home', 'Início')}
         </button>
         <button
           type="button"
@@ -29316,12 +29339,22 @@ export default function App() {
         <span className="h-3.5 w-px bg-white/15" />
         <button
           type="button"
+          onClick={toggleLanguage}
+          title={pickLang(language, 'Switch to Portuguese', 'Mudar para inglês')}
+          className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-medium text-sky-300 transition-colors hover:bg-white/10 hover:text-white"
+        >
+          <Globe className="h-3 w-3" />
+          <span>{language === 'pt' ? 'PT-BR' : 'EN'}</span>
+        </button>
+        <span className="h-3.5 w-px bg-white/15" />
+        <button
+          type="button"
           onClick={handleResetDemo}
-          title="Reset phone state"
+          title={pickLang(language, 'Reset phone state', 'Reiniciar estado do celular')}
           className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[12px] font-medium text-zinc-400 hover:bg-white/10 hover:text-white"
         >
           <RotateCcw className="h-3 w-3" />
-          Reset
+          {pickLang(language, 'Reset', 'Reiniciar')}
         </button>
       </div>
 
@@ -29394,6 +29427,7 @@ export default function App() {
               <>
                 <HomeScreen
                   phoneOwner={activePhoneOwner}
+                  language={language}
                   weekdayLabel={weekdayLabel}
                   dayNumber={dayNumber}
                   monthLabel={
@@ -29427,8 +29461,12 @@ export default function App() {
                             return {
                               completedCount,
                               totalCount: chapterTasks.length,
-                              nextTaskTitle: 'All Chapter 1 tasks completed',
-                              nextAppLabel: 'Ch. 02',
+                              nextTaskTitle: pickLang(
+                                language,
+                                'All Chapter 1 tasks completed',
+                                'Todas as tarefas do Cap. 1 concluídas'
+                              ),
+                              nextAppLabel: pickLang(language, 'Ch. 02', 'Cap. 02'),
                               allDone: true,
                               onGoToNextTask: () => setChapterPromptOpen(true),
                               onOpenTutorial: () => {
@@ -29441,16 +29479,20 @@ export default function App() {
                           const waitingForArsonAlert =
                             nextTask.id === 't-arson' &&
                             !postedNewsIds.includes('burned-vehicle');
-                          const guideInfo = CH1_TASK_GUIDES[nextTask.id];
+                          const guideInfo = ch1TaskGuides[nextTask.id];
                           return {
                             completedCount,
                             totalCount: chapterTasks.length,
                             nextTaskTitle: waitingForArsonAlert
-                              ? 'Incoming breaking alert...'
+                              ? pickLang(
+                                  language,
+                                  'Incoming breaking alert...',
+                                  'Alerta urgente chegando...'
+                                )
                               : guideInfo?.title ?? nextTask.label,
                             nextAppLabel: waitingForArsonAlert
-                              ? 'Tasks'
-                              : guideInfo?.appLabel ?? 'Open',
+                              ? pickLang(language, 'Tasks', 'Tarefas')
+                              : guideInfo?.appLabel ?? pickLang(language, 'Open', 'Abrir'),
                             allDone: false,
                             onGoToNextTask: () =>
                               waitingForArsonAlert
@@ -29468,7 +29510,11 @@ export default function App() {
                   onOpenApp={handleOpenApp}
                   onOpenGame={(gameTitle) =>
                     setMinseokGameToast(
-                      `No time to play ${gameTitle}—Minseok will be back from the minimarket any second. Check his messages and gallery.`
+                      pickLang(
+                        language,
+                        `No time to play ${gameTitle}—Minseok will be back from the minimarket any second. Check his messages and gallery.`,
+                        `Sem tempo para jogar ${gameTitle} — Minseok volta do mercadinho a qualquer segundo. Confira as mensagens e a galeria dele.`
+                      )
                     )
                   }
                   onOpenSearch={() => setSearchOpen(true)}
@@ -29496,8 +29542,8 @@ export default function App() {
                       }`}
                     >
                       {activePhoneOwner === 'minseok'
-                        ? "Return to Sanghyeok's Phone"
-                        : "Inspect Minseok's Phone"}
+                        ? pickLang(language, "Return to Sanghyeok's Phone", 'Voltar ao Celular de Sanghyeok')
+                        : pickLang(language, "Inspect Minseok's Phone", 'Inspecionar Celular de Minseok')}
                     </button>
                   </div>
                 )}
@@ -29531,13 +29577,15 @@ export default function App() {
                   }
                   introHint={
                     selectedChapter === 1
-                      ? 'Tap a notification or swipe up to unlock'
+                      ? pickLang(
+                          language,
+                          'Tap a notification or swipe up to unlock',
+                          'Toque em uma notificação ou deslize para desbloquear'
+                        )
                       : null
                   }
                   onTapNotification={handleTapNotification}
-                  onToggleLanguage={() =>
-                    setLanguage((l) => (l === 'en' ? 'pt' : 'en'))
-                  }
+                  onToggleLanguage={toggleLanguage}
                   onToggleFlashlight={() => setFlashlightOn((v) => !v)}
                   onUnlock={handleUnlock}
                 />
@@ -30757,6 +30805,18 @@ export default function App() {
                                   viewedStoryIds[CH4_JAEHYUK_GRASS_STORY.id]
                                 ),
                               },
+                              {
+                                ...CH4_SIWOO_LIBRARY_STORY,
+                                seen: Boolean(
+                                  viewedStoryIds[CH4_SIWOO_LIBRARY_STORY.id]
+                                ),
+                              },
+                              {
+                                ...CH4_DOHYEON_CAT_STORY,
+                                seen: Boolean(
+                                  viewedStoryIds[CH4_DOHYEON_CAT_STORY.id]
+                                ),
+                              },
                             ];
                           }
                           if (selectedChapter === 5 && ch5LateNightDispatched) {
@@ -31207,6 +31267,7 @@ export default function App() {
             {searchOpen && !isLocked && (
               <SpotlightSearch
                 phoneOwner={activePhoneOwner}
+                language={language}
                 notes={
                   activePhoneOwner === 'minseok' ? MINSEOK_PHONE_NOTES : notes
                 }
@@ -31228,9 +31289,11 @@ export default function App() {
             {controlCenterOpen && (
               <ControlCenter
                 chapterNumber={selectedChapter}
+                language={language}
                 hasNextChapter={chapters.some((c) => c.id === selectedChapter + 1)}
                 chapterTasks={chapterTasks}
                 devCheatEnabled={devCheatEnabled}
+                onToggleLanguage={toggleLanguage}
                 onToggleDevCheat={() => setDevCheatEnabled((v) => !v)}
                 onSkipTask={handleDevSkipTask}
                 airplaneMode={airplaneMode}
@@ -31297,13 +31360,22 @@ export default function App() {
                 >
                   <div className="px-5 pt-5 pb-4">
                     <span className="inline-block rounded-full border border-emerald-400/30 bg-emerald-500/15 px-2.5 py-0.5 text-[10.5px] font-semibold tracking-wider text-emerald-300 uppercase">
-                      Chapter 0{selectedChapter} Complete
+                      {pickLang(language, 'Chapter', 'Capítulo')} 0{selectedChapter}{' '}
+                      {pickLang(language, 'Complete', 'Concluído')}
                     </span>
                     <h3 className="mt-2.5 text-[17px] font-bold tracking-tight text-white">
-                      Advance to Chapter {selectedChapter + 1}?
+                      {pickLang(
+                        language,
+                        `Advance to Chapter ${selectedChapter + 1}?`,
+                        `Avançar para o Capítulo ${selectedChapter + 1}?`
+                      )}
                     </h3>
                     <p className="mt-1.5 text-[12.5px] leading-relaxed text-zinc-300">
-                      All investigation tasks for this chapter are finished. You can advance now, or advance later if you want to see more things on the phone first.
+                      {pickLang(
+                        language,
+                        'All investigation tasks for this chapter are finished. You can advance now, or advance later if you want to see more things on the phone first.',
+                        'Todas as tarefas de investigação deste capítulo foram concluídas. Você pode avançar agora ou depois, se quiser explorar mais coisas no celular primeiro.'
+                      )}
                     </p>
                   </div>
                   <div className="grid grid-cols-2 divide-x divide-white/10 border-t border-white/10">
@@ -31320,14 +31392,14 @@ export default function App() {
                       }}
                       className="py-3 text-[14px] font-medium text-zinc-300 transition-colors hover:bg-white/5 hover:text-white"
                     >
-                      Not Yet
+                      {pickLang(language, 'Not Yet', 'Ainda Não')}
                     </button>
                     <button
                       type="button"
                       onClick={() => handleAdvanceWithTransition(selectedChapter + 1)}
                       className="py-3 text-[14px] font-semibold text-blue-400 transition-colors hover:bg-blue-500/15 hover:text-blue-300"
                     >
-                      Yes
+                      {pickLang(language, 'Yes', 'Sim')}
                     </button>
                   </div>
                 </motion.div>
@@ -31366,7 +31438,7 @@ export default function App() {
                             <Sparkles className="h-3 w-3" />
                           )}
                           <span>
-                            {CH1_TUTORIAL_STEPS[ch1TutorialStep]?.badge}
+                            {ch1TutorialSteps[ch1TutorialStep]?.badge}
                           </span>
                         </span>
                         <button
@@ -31377,19 +31449,19 @@ export default function App() {
                           }}
                           className="text-[11.5px] font-medium text-zinc-400 transition-colors hover:text-white"
                         >
-                          Skip
+                          {pickLang(language, 'Skip', 'Pular')}
                         </button>
                       </div>
 
                       <h3 className="mt-3 text-[17px] font-bold tracking-tight text-white">
-                        {CH1_TUTORIAL_STEPS[ch1TutorialStep]?.title}
+                        {ch1TutorialSteps[ch1TutorialStep]?.title}
                       </h3>
                       <p className="mt-1.5 text-[12.5px] leading-relaxed text-zinc-300">
-                        {CH1_TUTORIAL_STEPS[ch1TutorialStep]?.body}
+                        {ch1TutorialSteps[ch1TutorialStep]?.body}
                       </p>
 
                       <div className="mt-4 flex items-center justify-center gap-1.5">
-                        {CH1_TUTORIAL_STEPS.map((step, idx) => (
+                        {ch1TutorialSteps.map((step, idx) => (
                           <button
                             key={step.badge}
                             type="button"
@@ -31418,12 +31490,14 @@ export default function App() {
                         }}
                         className="min-h-[44px] text-[13.5px] font-medium text-zinc-300 transition-colors hover:bg-white/5 hover:text-white"
                       >
-                        {ch1TutorialStep > 0 ? 'Back' : 'Close'}
+                        {ch1TutorialStep > 0
+                          ? pickLang(language, 'Back', 'Voltar')
+                          : pickLang(language, 'Close', 'Fechar')}
                       </button>
                       <button
                         type="button"
                         onClick={() => {
-                          if (ch1TutorialStep < CH1_TUTORIAL_STEPS.length - 1) {
+                          if (ch1TutorialStep < ch1TutorialSteps.length - 1) {
                             setCh1TutorialStep((s) => s + 1);
                           } else {
                             setCh1TutorialOpen(false);
@@ -31432,9 +31506,9 @@ export default function App() {
                         }}
                         className="min-h-[44px] text-[13.5px] font-semibold text-sky-400 transition-colors hover:bg-sky-500/15 hover:text-sky-300"
                       >
-                        {ch1TutorialStep < CH1_TUTORIAL_STEPS.length - 1
-                          ? 'Next'
-                          : 'Start Investigation'}
+                        {ch1TutorialStep < ch1TutorialSteps.length - 1
+                          ? pickLang(language, 'Next', 'Próximo')
+                          : pickLang(language, 'Start Investigation', 'Iniciar Investigação')}
                       </button>
                     </div>
                   </motion.div>
@@ -31446,7 +31520,7 @@ export default function App() {
           <AnimatePresence>
             {selectedChapter === 1 &&
               ch1TaskPopupId &&
-              CH1_TASK_GUIDES[ch1TaskPopupId] &&
+              ch1TaskGuides[ch1TaskPopupId] &&
               !ch1TutorialOpen &&
               !isLocked &&
               !chapterTransition &&
@@ -31484,15 +31558,19 @@ export default function App() {
                         )}
                         <span className="text-[11px] font-bold tracking-[0.13em] uppercase">
                           {ch1TaskPopupId === 't-arson'
-                            ? 'Urgent Lead · Task 5 of 5'
-                            : `Chapter 01 · Task ${CH1_TASK_GUIDES[ch1TaskPopupId].stepNum} of 5`}
+                            ? pickLang(language, 'Urgent Lead · Task 5 of 5', 'Pista Urgente · Tarefa 5 de 5')
+                            : pickLang(
+                                language,
+                                `Chapter 01 · Task ${ch1TaskGuides[ch1TaskPopupId].stepNum} of 5`,
+                                `Capítulo 01 · Tarefa ${ch1TaskGuides[ch1TaskPopupId].stepNum} de 5`
+                              )}
                         </span>
                       </div>
                       <h3 className="mt-2.5 text-[16.5px] leading-snug font-bold text-white">
-                        {CH1_TASK_GUIDES[ch1TaskPopupId].title}
+                        {ch1TaskGuides[ch1TaskPopupId].title}
                       </h3>
                       <p className="mt-2 text-[12.5px] leading-relaxed text-zinc-300">
-                        {CH1_TASK_GUIDES[ch1TaskPopupId].description}
+                        {ch1TaskGuides[ch1TaskPopupId].description}
                       </p>
                     </div>
                     <div className="grid grid-cols-2 divide-x divide-white/10 border-t border-white/10">
@@ -31501,7 +31579,7 @@ export default function App() {
                         onClick={() => setCh1TaskPopupId(null)}
                         className="min-h-[44px] text-[13.5px] font-medium text-zinc-300 transition-colors hover:bg-white/5 hover:text-white"
                       >
-                        Later
+                        {pickLang(language, 'Later', 'Depois')}
                       </button>
                       <button
                         type="button"
@@ -31512,7 +31590,7 @@ export default function App() {
                             : 'text-sky-400 hover:bg-sky-500/15 hover:text-sky-300'
                         }`}
                       >
-                        {CH1_TASK_GUIDES[ch1TaskPopupId].ctaLabel}
+                        {ch1TaskGuides[ch1TaskPopupId].ctaLabel}
                       </button>
                     </div>
                   </motion.div>
@@ -31533,22 +31611,33 @@ export default function App() {
                 <div className="flex items-start justify-between gap-2.5">
                   <div className="min-w-0">
                     <p className="text-[12.5px] font-semibold text-white">
-                      Exploring freely
+                      {pickLang(language, 'Exploring freely', 'Explorando livremente')}
                     </p>
                     <p className="mt-0.5 text-[11.5px] leading-relaxed text-zinc-300">
-                      You can go to the next chapter anytime by swiping down the{' '}
-                      <span className="font-semibold text-white">Control Bar</span>{' '}
-                      and clicking on{' '}
-                      <span className="font-semibold text-amber-300">
-                        Skip Chapter
-                      </span>
-                      .
+                      {language === 'pt' ? (
+                        <>
+                          Você pode ir para o próximo capítulo a qualquer momento deslizando a{' '}
+                          <span className="font-semibold text-white">Central de Controle</span>{' '}
+                          e clicando em{' '}
+                          <span className="font-semibold text-amber-300">Pular Capítulo</span>.
+                        </>
+                      ) : (
+                        <>
+                          You can go to the next chapter anytime by swiping down the{' '}
+                          <span className="font-semibold text-white">Control Bar</span>{' '}
+                          and clicking on{' '}
+                          <span className="font-semibold text-amber-300">
+                            Skip Chapter
+                          </span>
+                          .
+                        </>
+                      )}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => setSkipChapterHintOpen(false)}
-                    aria-label="Close message"
+                    aria-label={pickLang(language, 'Close message', 'Fechar mensagem')}
                     className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-zinc-400 hover:bg-white/10 hover:text-white"
                   >
                     <X className="h-3.5 w-3.5" />
@@ -38347,8 +38436,8 @@ export default function App() {
                     >
                       <h2 className="font-special-elite text-[34px] tracking-tight text-white">
                         {chapterTransition.targetChapter === 15
-                          ? 'Epilogue'
-                          : `Chapter ${chapterTransition.targetChapter}`}
+                          ? pickLang(language, 'Epilogue', 'Epílogo')
+                          : `${pickLang(language, 'Chapter', 'Capítulo')} ${chapterTransition.targetChapter}`}
                       </h2>
                       {transitionTargetInfo && (
                         <p className="font-special-elite mt-1.5 text-[14px] text-zinc-400">
