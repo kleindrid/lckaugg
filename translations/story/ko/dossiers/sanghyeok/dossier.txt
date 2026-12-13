@@ -1,0 +1,10 @@
+id: sanghyeok
+name: 이상혁
+age: 26
+role: 정치학 석사 과정 · 파티 참석자
+residence: 기숙사 304호
+attendedParty: true
+status: alive
+alibi: 자정 이후까지 파티에 머물지 않았다고 진술. 기지국 기록에서도 자정 이전 거주지 부근으로 휴대전화 활동이 확인되어 진술과 일치함.
+interrogationSummary: 침착하고 협조적인 태도. 일찍 자리를 떠나 자정 전에 곧바로 집으로 돌아갔음을 강조함.
+detectiveNotes: -

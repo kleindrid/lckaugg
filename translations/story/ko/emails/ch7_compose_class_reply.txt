@@ -1,0 +1,12 @@
+id: ch7-mail-sanghyeok-class-reply
+type: compose
+to: kang.minhyeok@ggpd.gov.kr
+subject: Re: 긴급 — 지금 수업 중입니까?
+time: 10:01
+body: 강 경위님,
+
+지금 오전 강의실 맨 뒤에 앉아 있습니다. 곧 수업에서 빠져나오겠습니다.
+
+민석의 진술 녹음 파일을 즉시 보내주십시오.
+
+이상혁

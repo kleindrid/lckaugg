@@ -1,0 +1,115 @@
+id: republica
+chapter: 1, 2, 3
+order: 3
+name: 304호 기숙사 (단체)
+number: +82 10-3304-0000
+avatar: dorm304
+unread: 1
+date: Thursday, Oct 22
+
+# Dorm 304 carefree banter before Hyunjoon brings up the AllStar garage fire
+
+---
+sender: them
+senderName: 문
+time: 02:41
+initial: true
+text: 좋아 누가 마지막 우유 다 마시고 빈 곽만 냉장고에 도로 넣어놨냐
+
+---
+sender: them
+senderName: 현준
+time: 02:42
+initial: true
+text: 나 아니야아아아아
+
+---
+sender: them
+senderName: 이민형
+time: 02:42
+initial: true
+text: 엄밀히 말하면 세 방울쯤 남아 있었으니까 빈 건 아니지
+
+---
+sender: them
+senderName: 문
+time: 02:43
+initial: true
+text: 아 미쳤냐 진짜
+
+---
+sender: them
+senderName: 이민형
+time: 02:44
+initial: true
+text: 어차피 새벽 2시 40분에 아이스 커피 마시고 있으면서, 네 심장 생각해 준 거임
+
+---
+sender: them
+senderName: 현준
+time: 02:45
+initial: true
+text: 잠깐 너희 중 하나가 맨 위 칸 내 매운 컵라면도 훔쳐 먹었냐 아니면 내가 헛것 보는 거냐
+
+---
+sender: them
+senderName: 이민형
+time: 02:46
+initial: true
+text: ...아마도? 내 뇌에 나트륨이 필요했어
+
+---
+sender: them
+senderName: 문
+time: 02:47
+initial: true
+text: 어이가 없다.
+
+---
+sender: them
+senderName: 이민형
+time: 02:48
+initial: true
+text: 알았어 알았어, 오늘 밤 매운 순살 치킨 내가 쏜다.
+
+---
+sender: them
+senderName: 현준
+time: 02:51
+initial: true
+text: 잠깐... 야, 너희 방금 9월 20일 올스타 연습실 차고 화재 후속 스레드 새로 뜬 거 봤어?
+
+---
+sender: them
+senderName: 문
+time: 02:53
+initial: true
+text: ...응. 지난달에 사이렌 소리 그쪽으로 몰려가던 거 아직도 기억나.
+
+---
+sender: them
+senderName: 이민형
+time: 02:54
+initial: true
+text: 캠퍼스 애들 다 걔네 공연 보러 가곤 했는데. 화재 직전에 2008년 토끼 코스튬 없어진 걸 경찰은 왜 그렇게 늦게 인정했을까...
+
+---
+sender: them
+senderName: 현준
+time: 02:55
+initial: true
+text: 몰라, 9월 20일 이후로 한 달이 넘었는데 아직도 용의자 0명이래. 솔직히 좀 소름 돋아.
+
+---
+sender: them
+senderName: 문
+time: 02:57
+initial: true
+text: 자기 직전에 그런 얘기 하지 말자. 오늘 밤엔 복도 걸쇠만 잘 잠그고 자.
+
+---
+sender: them
+senderName: 이민형
+time: 02:58
+initial: true
+text: 그러게... 갑자기 편집할 기분 다 떨어졌네. 잘 자라 애들아.

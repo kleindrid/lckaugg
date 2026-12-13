@@ -1,0 +1,69 @@
+id: hyunjun
+chapter: 2
+order: 1
+name: 현준
+number: +82 10-8812-3041
+avatar: hyunjun
+unread: 1
+
+---
+sender: them
+time: 09:15
+initial: true
+text: 상혁아, 귀찮게 해서 미안한데 혹시 벌써 마트 갔어?
+
+---
+sender: them
+time: 09:15
+initial: true
+text: 현관 잠금장치를 자꾸 확인하게 되고 손도 좀 떨려서, 성남로로 혼자 나가기가 정말 무서웠어.
+
+---
+sender: them
+time: 09:15
+initial: true
+text: 가는 길이면 우유, 계란, 라면 한 묶음만 사다 줄 수 있어? 유통기한 두 번 확인하고 골목 말고 큰길로 다녀, 알았지?
+
+---
+sender: me
+time: 09:16
+text: 알겠어. 이미 큰길에 나와 있어. 여긴 다 조용해 보여.
+
+---
+sender: them
+time: 09:17
+delay: 6000
+text: 다행이다... 그래도 계속 조심해. 정문도 안에서 잠가두는 게 나을까? 아니면 무슨 일 생기면 나가기 더 힘들어질까?
+
+---
+sender: me
+time: 09:18
+text: 정문 잠가둬. 그게 더 안전해. 내 열쇠는 챙겨 나왔어.
+
+---
+sender: them
+time: 09:19
+delay: 6000
+text: 응, 지금 바로 잠글게. 우유랑 계란은 찾았어?
+
+---
+sender: me
+time: 09:20
+text: 다 챙겼어.
+
+---
+sender: them
+time: 09:21
+delay: 6000
+text: 진짜 고마워. 이 와중에 어떻게 그렇게 침착할 수 있어? 집 안 다른 애들은 다 정신 나가기 직전인데.
+
+---
+sender: me
+time: 09:22
+text: 내가 돌아올 때까지 문 꼭 잠그고 안에 있어.
+
+---
+sender: them
+time: 09:23
+delay: 3000
+text: 응... 다시 한번 고마워... 조심히 돌아와.

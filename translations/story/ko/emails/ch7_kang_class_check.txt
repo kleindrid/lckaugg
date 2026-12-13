@@ -1,0 +1,19 @@
+id: ch7-kang-class-check-mail
+type: inbox
+from: 강민혁 경위 · 경관경찰서
+email: kang.minhyeok@ggpd.gov.kr
+subject: 긴급 — 지금 수업 중입니까?
+preview: 지금 수업 중입니까?
+time: 10:00
+unread: true
+quickReplyLabel: 답장
+body: 이상혁 순경,
+
+지금 수업 중입니까? 맞다면 당장 집중해야 할 일이 있습니다.
+
+류민석이 일요일 밤부터 숲을 헤맨 끝에 엉망이 된 모습으로 방금 경찰서에 걸어 들어왔습니다. 다른 사람이 눈치채기 전에 그의 진술을 들어야 합니다.
+
+준비되는 대로 바로 답장하세요. 음성 파일을 곧장 보내겠습니다.
+
+강민혁 경위
+경관 특별수사팀

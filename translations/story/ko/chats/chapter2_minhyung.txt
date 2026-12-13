@@ -1,0 +1,25 @@
+id: minhyung
+chapter: 2
+order: 1
+name: 이민형
+number: +82 10-5590-3043
+avatar: minhyung
+unread: 1
+trigger: evening
+
+---
+sender: them
+time: 17:08
+initial: true
+text: 왜 날 조사하는 거야?
+
+---
+sender: me
+time: 17:09
+text: 누구 조사하는 거 아니야. 경관시 분위기가 이렇다 보니 누가 언제 들고 나는지만 신경 쓰고 있을 뿐이야.
+
+---
+sender: them
+time: 17:10
+delay: 2000
+text: 집어치워. 내 일에 신경 꺼.

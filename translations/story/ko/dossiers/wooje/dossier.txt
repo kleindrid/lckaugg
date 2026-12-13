@@ -1,0 +1,16 @@
+id: wooje
+name: 우제
+age: 22
+role: 컴퓨터공학과 3학년 · 파티 참석자
+residence: 경관 구시가지
+attendedParty: true
+status: alive
+alibi: 도현의 파티에 약 1시간가량 머물렀다가 분위기가 불안해 보여 일찍 걸어서 귀가함.
+interrogationSummary: 조사 중 조용하고 긴장한 모습. 떠나기 전 진입로 근처에서 기숙사 304호 학생들이 다투는 것을 보았다고 언급함. 파티 초반 재혁과 시우의 취중 다툼도 언급함.
+detectiveNotes: 한왕호와 가까움. 23:20경 쪽문 옆에 혼자 서 있던 민형을 목격함.
+
+---
+if_dead: minhyung
+time: Oct 24 · 20:10
+title: 정문 목격 진술
+text: 우제가 걸어서 귀가하기 직전인 23:50경 민형이 진입로 근처에서 휴대전화를 보며 동요한 모습이었다고 확인함.

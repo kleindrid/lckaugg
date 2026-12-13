@@ -1,0 +1,91 @@
+# WhatsApp Script — Chapter 9 Morning Dormitory Watch (08:37, after closing Inspector Kang's email)
+# Hyunjoon texts Sanghyeok unsettled about police guards patrolling the college dorms.
+
+id: hyunjun
+chapter: 9
+order: 1
+trigger: ch9_kang_mail_read
+name: 현준
+number: +82 10-8812-3041
+avatar: hyunjun
+unread: 1
+
+---
+sender: them
+time: 08:37
+initial: true
+text: 봤어?
+
+---
+sender: me
+time: 08:37
+text: 뭐?
+
+---
+sender: them
+time: 08:38
+delay: 2800
+text: 경찰이 기숙사 지키라고 경비들을 보냈나 봐. 모든 동을 순찰하고 있는데 특히 우리 동... 저 사람들 너무 소름 끼쳐.
+
+---
+sender: me
+time: 08:38
+text: 이제 더 안전하다고 느껴야지.
+
+---
+sender: them
+time: 08:39
+delay: 2600
+text: 솔직히 하루 종일 감시당하는 기분이야.
+
+---
+sender: them
+time: 08:39
+delay: 2500
+text: 모퉁이마다 경비들이 서성이는 거 진짜 싫어. 잠깐 밖에 나가려고 해도 누가 등 뒤를 노려봐서 숨 막혀.
+
+---
+sender: me
+time: 08:40
+text: 그동안 있었던 일들 때문에 그냥 자기 할 일 하는 거야.
+
+---
+sender: them
+time: 08:40
+delay: 2700
+text: 응, 알아. 그래도 계속 주변에 있으니까 신경이 곤두서.
+
+---
+sender: them
+time: 08:41
+delay: 2900
+text: 요즘 몸도 진짜 안 좋아... 속이 계속 뒤틀리고 뭘 먹어도 거의 못 넘기겠어.
+
+---
+sender: them
+time: 08:41
+delay: 2600
+text: 며칠 동안 잠도 제대로 못 잤어. 밖에서 작은 소리만 나도 깜짝깜짝 놀라.
+
+---
+sender: them
+time: 08:41
+delay: 2400
+text: 진짜 저 사람들 좀 갔으면 좋겠어, 우리 문 바로 밖에 저렇게 서 있는 게 솔직히 무섭다고.
+
+---
+sender: me
+time: 08:42
+text: 정말 괜찮은 거 맞아? 오늘은 좀 쉬어야 할 것 같은데.
+
+---
+sender: them
+time: 08:42
+delay: 2800
+text: 머릿속이 안 조용해지고 어딜 봐도 제복 입은 눈들이 있는데 어떻게 쉬어.
+
+---
+sender: them
+time: 08:43
+delay: 2400
+text: 어쨌든... 신경 쓰지 마. 여기서 미쳐버리기 전에 그냥 하소연 좀 하고 싶었어.

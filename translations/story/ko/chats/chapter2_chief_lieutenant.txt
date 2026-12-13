@@ -1,0 +1,26 @@
+id: tenente
+chapter: 2, 3
+order: 2
+name: 수사과장 (경감)
+number: +82 10-4402-0100
+avatar: police
+unread: 0
+date: 10월 22일 (목)
+
+---
+sender: them
+time: 04:00
+initial: true
+text: 상혁아, 기숙사에서 나온 단서 아직 없어?
+
+---
+sender: me
+time: 04:01
+initial: true
+text: 지금까지는 특이사항 없습니다.
+
+---
+sender: them
+time: 04:01
+initial: true
+text: 알았어. 계속 기록하고 이상 징후 있는지 SNS도 확인해 봐.

@@ -1,0 +1,78 @@
+# WhatsApp Script — Chapter 8 Noon Breaking News (12:00)
+# Hyunjoon messages Sanghyeok terrified after the TwinSkulls livestream murders behind campus.
+
+id: hyunjun
+chapter: 8
+order: 1
+trigger: ch8_twinskulls
+name: 현준
+number: +82 10-8812-3041
+avatar: hyunjun
+unread: 2
+
+---
+sender: them
+time: 12:00
+initial: true
+text: 봤어?!
+
+---
+sender: them
+time: 12:00
+initial: true
+articleId: twinskulls-influencers-murder
+articleTitle: 트윈스컬즈 인플루언서들, 캠퍼스 숲 생방송 중 텐트 안에서 잔혹하게 피살
+articleSource: gyeonggwan-herald.kr · 속보
+articleUrl: https://gyeonggwan-herald.kr/news/twinskulls-campus-woods
+text: https://gyeonggwan-herald.kr/news/twinskulls-campus-woods
+
+---
+sender: me
+time: 12:01
+text: 지금 링크 열어보는 중이야—무슨 일이야?
+
+---
+sender: them
+time: 12:01
+delay: 2600
+text: 세상에, 이 잔인함 좀 봐...
+
+---
+sender: them
+time: 12:01
+delay: 3200
+text: 적어도 저놈들이 쓰레기 같은 거 또 올리진 않겠지만... 그래도 세상에...
+
+---
+sender: them
+time: 12:02
+delay: 3800
+text: 생방송 중이었어. 텐트 안에서 둘 다 죽였다고.
+
+---
+sender: them
+time: 12:02
+delay: 3800
+text: 토끼 살인마 이제 숨는 것조차 안 무서워해... 이 도시 전체를 박살 낼 거야, 상혁아.
+
+---
+sender: me
+time: 12:03
+text: 뉴스 피드 닫고 인터넷 보지 마. 침착하게 네 방에만 있어.
+
+---
+sender: them
+time: 12:03
+delay: 2800
+text: 어떻게 침착하라는 거야?! 말 그대로 방송 중에 대학교 바로 뒤에서 사람들을 공격했다고! 이제 여기 아무도 안전하지 않아!
+
+---
+sender: me
+time: 12:04
+text: 나 벌써 기숙사로 돌아가는 길이야. 몇 분이면 도착해. 내가 갈 때까지만 진정하고 있어, 알았지?
+
+---
+sender: them
+time: 12:04
+delay: 2600
+text: 알겠어...

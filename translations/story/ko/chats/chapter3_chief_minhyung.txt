@@ -1,0 +1,42 @@
+id: tenente
+chapter: 3
+order: 1
+trigger: minhyung_news
+name: 수사과장 (경감)
+number: +82 10-4402-0100
+avatar: police
+unread: 1
+
+---
+sender: them
+time: 10:22
+initial: true
+text: 상혁아, 이민형 기사 봤지. 파티 직후 도현이 집 뒤 숲에 시신이 유기됐다.
+
+---
+sender: them
+time: 10:22
+initial: true
+text: 오늘 너를 포함해 도현이 파티에 참석했던 전원에게 정식 조사를 진행할 거다.
+
+---
+sender: me
+time: 10:23
+text: 알겠습니다. 경찰서에서 신분을 드러낼까요, 아니면 신호를 기다릴까요?
+
+---
+sender: them
+time: 10:24
+delay: 5000
+text: 철저히 편입생 신분을 유지해. 다른 애들과 같이 출석해야 자연스럽다. 너만 조사를 빠지면 토끼 살인마가 곧바로 의심할 거다.
+
+---
+sender: me
+time: 10:25
+text: 알겠습니다. 다른 학생들과 같이 가서 똑같이 충격받은 척 진술하겠습니다.
+
+---
+sender: them
+time: 10:26
+delay: 5500
+text: 좋아. 오늘 밤 조사가 끝나는 대로 전원 신문 조서가 담긴 기밀 파일을 네 휴대폰으로 직접 보낼게. 그때까지 눈에 띄지 마.

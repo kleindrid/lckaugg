@@ -1,0 +1,67 @@
+# WhatsApp Script — Chapter 6 (10:45, after checking Wangho's social media & returning to Home Screen)
+# Han Wangho talks about the police call, the neighbor trying to file a report, and his conviction that Geumjae is his brother.
+
+id: unknown
+chapter: 6
+order: 1
+trigger: ch6_wangho_social_checked
+name: 한왕호
+number: +82 10-0000-0404
+avatar: wangho
+unread: 1
+
+---
+sender: them
+time: 10:45
+initial: true
+text: 상혁 씨, 잠깐 시간 괜찮아요? 방금 무슨 일이 있었어요.
+
+---
+sender: me
+time: 10:46
+text: 마침 왕호 씨 생각하고 있었는데. 무슨 일입니까?
+
+---
+sender: them
+time: 10:46
+delay: 3000
+text: 방금 경찰서에서 전화 왔어요. 그 이웃이 저한테 접근금지 명령을 신청하려고 한대요. 솔직히 어떻게 해야 할지 모르겠어요.
+
+---
+sender: them
+time: 10:47
+delay: 3400
+text: 상혁 씨, 전 금재가 제 동생이라고 완전히 확신해요.
+
+---
+sender: me
+time: 10:48
+text: 진정하세요, 왕호 씨. 모든 게 맞아떨어진다 해도 그 친구의 결정을 존중해야 합니다.
+
+---
+sender: them
+time: 10:48
+delay: 3200
+text: 그 애가 결정하는 게 아니에요! 그 엄마가 모든 걸 막고 있는 거라고요, 미친 여자예요.
+
+---
+sender: me
+time: 10:49
+text: 그렇게 섣불리 단정 지으시면 안 됩니다. 자식을 보호하려는 것뿐이고, 완전히 정상적인 반응이에요.
+
+---
+sender: them
+time: 10:50
+delay: 3600
+text: 잠깐만요... 만약 그 여자라면요? 그 여자가 그동안 제 동생이랑 함께 있었던 거라면, 예전 진범이랑 관련이 있을지도 모르잖아요. 내 말... 일리가 있죠, 그렇죠?
+
+---
+sender: me
+time: 10:51
+text: 증거 없이 상상을 키우지 마세요. 제가 확인해 보긴 하겠지만, 만약 금재가 연락을 원치 않는다면 존중하셔야 합니다.
+
+---
+sender: them
+time: 10:52
+delay: 2800
+text: ...알겠어요. 진정해 볼게요. 도와주셔서 고마워요, 상혁 씨.

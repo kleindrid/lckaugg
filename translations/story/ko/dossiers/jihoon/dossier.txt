@@ -1,0 +1,10 @@
+id: jihoon
+name: 정지훈
+age: 25
+role: 공과대학 4학년 · 파티 참석자
+residence: 경관 이스트 아파트
+attendedParty: true
+status: alive
+alibi: 파티 내내 친구 수환 곁에 머무르며 수환이 관심 있는 사람과 대화할 수 있게 도와줌. 민형을 본 적 없으며 신경 쓰지 않았다고 주장함.
+interrogationSummary: 협조적이고 집중된 태도. 밤새 다른 손님들이 아니라 온전히 수환에게만 신경을 쓰고 있었다고 반복적으로 강조함.
+detectiveNotes: 서로 떨어진 적이 없는지 수환의 진술과 대조 확인 필요.

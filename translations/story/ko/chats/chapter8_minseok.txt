@@ -1,0 +1,26 @@
+# Reference only — Chapter 8 Minseok conversation takes place on Instagram DM (see CH8_MINSEOK_IG_DM_OPENING & CH8_MINSEOK_IG_DM_SCRIPT in initialData.ts).
+id: minseok
+chapter: 8
+order: 2
+trigger: ig_dm_only
+name: 민석
+number: +82 10-6821-4900
+avatar: minseok
+unread: 0
+
+---
+sender: them
+time: 08:15
+initial: true
+text: 야 상혁아... 아침부터 미안해. 오늘 학교에 민형이 물건 좀 갖다줄 수 있어?
+
+---
+sender: me
+time: 08:16
+text: 응, 오늘 캠퍼스로 물건 좀 챙겨갈게. 문제없어.
+
+---
+sender: them
+time: 08:17
+delay: 2800
+text: 정말 고마워. 교문 근처에 오면 문자해 줘.

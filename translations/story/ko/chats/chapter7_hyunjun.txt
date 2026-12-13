@@ -1,0 +1,28 @@
+# WhatsApp Script — Chapter 7 Lunch Invite (10:07, after hearing Minseok's statement)
+# Hyunjoon asks Sanghyeok to get lunch together; Sanghyeok declines saying he has errands to run.
+
+id: hyunjun
+chapter: 7
+order: 1
+trigger: ch7_minseok_statement
+name: 현준
+number: +82 10-8812-3041
+avatar: hyunjun
+unread: 1
+
+---
+sender: them
+time: 10:07
+initial: true
+text: 야 상혁아, 수업 끝나면 같이 점심 먹을래?
+
+---
+sender: me
+time: 10:08
+text: 오늘은 안 돼, 미안. 수업 끝나고 바로 볼일이 좀 있어.
+
+---
+sender: them
+time: 10:08
+delay: 2000
+text: 응.

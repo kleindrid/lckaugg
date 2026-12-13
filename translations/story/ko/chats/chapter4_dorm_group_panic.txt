@@ -1,0 +1,43 @@
+id: republica
+chapter: 4
+order: 2
+trigger: ch4_chief_news
+name: 304호 기숙사 (단체)
+number: +82 10-3304-0000
+avatar: dorm304
+unread: 4
+
+---
+sender: them
+senderName: 현준
+time: 08:41
+initial: true
+text: 야 방금 뉴스 봤어?! 경찰 경위님이랑 사모님... 새벽에 자기 집에서 살해당하셨대.
+
+---
+sender: them
+senderName: 현준
+time: 08:42
+initial: true
+text: 더 이상 못 버티겠어. 이번엔 진심이야, 오늘 당장 여기 떠나야겠어.
+
+---
+sender: them
+senderName: 문
+time: 08:43
+initial: true
+text: 토끼 살인마가 경찰 경위 집까지 걸어 들어갔는데, 혼자 고속도로로 도망친다고 살 수 있을 것 같아?
+
+---
+sender: them
+senderName: 현준
+time: 08:44
+delay: 2800
+text: 넌 그냥 나 겁주고 싶은 거잖아! 그만해.
+
+---
+sender: them
+senderName: 문
+time: 08:45
+delay: 3500
+text: 겁주려는 게 아니야, 현준아. 나도 지금 너만큼 무섭다고.

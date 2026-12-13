@@ -1,0 +1,192 @@
+# WhatsApp Script — Chapter 8 Night Conversation with Han Wangho (22:04)
+# Triggered after Sanghyeok emails Inspector Kang at 22:02 and opens WhatsApp.
+
+id: unknown
+chapter: 8
+order: 0
+trigger: ch8_wangho_final
+name: 한왕호
+number: +82 10-0000-0404
+avatar: wangho
+unread: 0
+
+---
+sender: me
+time: 22:04
+text: 아직 안 주무셨나요? 잠깐 얘기할 수 있을까요?
+
+---
+sender: them
+time: 22:04
+delay: 1800
+text: 어, 네 아직 안 잤어요.
+
+---
+sender: them
+time: 22:04
+delay: 2200
+text: 사실 저도 정말 얘기하고 싶었어요. 하소연할 사람이 필요했거든요... 특히 형한테요.
+
+---
+sender: me
+time: 22:05
+text: 금재 유전자 검사 결과는 나왔습니까?
+
+---
+sender: them
+time: 22:05
+delay: 2200
+text: 아직이요, 아직 우편 기다리고 있어요.
+
+---
+sender: them
+time: 22:05
+delay: 2800
+text: 근데 오늘 낮에 무슨 일이 좀 있었어요.
+
+---
+sender: them
+time: 22:05
+delay: 3200
+text: 장 보러 마트 갔다가 집에 걸어오는 길에... 어떤 남자한테 강도를 당했어요.
+
+---
+sender: them
+time: 22:06
+delay: 3400
+text: 얼굴은 제대로 못 봤지만 목소리랑 몸짓을 보니까 젊은 남자였어요. 근데 맹세컨대 그 눈을 전에 본 적이 있어요. 거의 확실히 대학교 사람 같아요.
+
+---
+sender: me
+time: 22:06
+text: 뭐라고요?! 세상에, 왕호 씨... 괜찮으세요? 다친 데는 없습니까?
+
+---
+sender: them
+time: 22:06
+delay: 2600
+text: 네, 괜찮아요. 다치진 않았어요.
+
+---
+sender: them
+time: 22:07
+delay: 3000
+text: 시계랑 액세서리 몇 개만 가져갔어요. 폰이나 지갑은 원하지도 않고 장신구만 챙겨갔어요.
+
+---
+sender: them
+time: 22:07
+delay: 3200
+text: 솔직히 급하게 돈이 필요했던 것 같아요. 진짜 무기도 아니고 그냥 식칼이었거든요. 그래도 진짜 엄청 무서웠어요.
+
+---
+sender: them
+time: 22:07
+delay: 2400
+text: 그래도 폰이랑 신분증은 다 그대로 있어서 괜찮아요.
+
+---
+sender: me
+time: 22:08
+text: 경찰에 신고는 하셨습니까?
+
+---
+sender: them
+time: 22:08
+delay: 2600
+text: 아뇨... 가기 무섭기도 하고, 이미 시간도 늦었잖아요. 지금 무슨 생각을 해야 할지도 모르겠어요.
+
+---
+sender: me
+time: 22:08
+text: 돈이 급해 보였다 해도 경찰에는 꼭 신고하셔야 합니다.
+
+---
+sender: them
+time: 22:09
+delay: 3000
+text: 그냥 시계랑 액세서리 몇 개 때문에 지금 경찰이랑 엮이고 싶진 않아요.
+
+---
+sender: them
+time: 22:09
+delay: 3000
+text: 유전자 검사 결과 기다리는 동안 조금만 평화롭게 있고 싶어요... 그리고 솔직히 토끼 살인마가 우리 집에 침입할까 봐 너무 무서워요.
+
+---
+sender: them
+time: 22:09
+delay: 3200
+text: 학교 근처 친구들도 걱정돼요. 토끼 살인마가 계속 밖에 숨어 있어서 아무도 안전하지 않은 기분이에요.
+
+---
+sender: me
+time: 22:10
+text: 이해합니다. 모든 게 잘 풀리고 왕호 씨가 안전할 수 있도록 제가 할 수 있는 건 다 하겠다고 약속할게요.
+
+---
+sender: them
+time: 22:10
+delay: 2400
+text: 응 <3
+
+---
+sender: me
+time: 22:10
+text: 지금 정말 괜찮은 거죠?
+
+---
+sender: them
+time: 22:11
+delay: 2600
+image: /assets/media/image_feced896.png
+text: 네, 괜찮아요. 형이랑 얘기하니까 훨씬 나아졌어요.
+
+---
+sender: me
+time: 22:11
+text: 집에 안전하게 있는 걸 보니까 저도 훨씬 안심이 되네요. 솔직히 괜찮다는 걸 알게 된 게 오늘 하루 중 제일 좋은 일입니다.
+
+---
+sender: them
+time: 22:11
+delay: 2400
+text: 오늘 밤에 형 쪽에도 무슨 일 있었어요? 문자 보낼 때 좀 긴장한 것처럼 들렸어요.
+
+---
+sender: me
+time: 22:12
+text: 특별한 일은 아니고, 요즘 벌어지는 일들 때문에 좀 스트레스 받았을 뿐이에요. 내일은 또 다른 날이니까요. 다시 일과 일상으로 돌아가면 나아질 겁니다.
+
+---
+sender: me
+time: 22:12
+text: 그나저나 우제 생각을 좀 해봤는데. 두 분은 어떻게 만났고, 실제로 어떤 사이입니까?
+
+---
+sender: them
+time: 22:13
+delay: 2800
+text: 말했듯이 아는 친구들이 겹쳐서 지훈이 생일 때 만났어요. 가족이랑 사이가 안 좋다길래 제가 좀 챙겨줬고, 지금은 카페에서 일하면서 오피스텔에서 혼자 살아요.
+
+---
+sender: them
+time: 22:13
+delay: 3000
+text: 그냥 친동생 같은 사이예요. 가끔 저도 챙겨주고 같이 놀고, 모두한테 참 다정하고 재밌는 애예요. 왜 물어보세요?
+
+---
+sender: me
+time: 22:14
+text: 그냥 머릿속으로 조각들을 맞춰보고 있었을 뿐입니다. 지금은 다들 숨겨진 면이 있어 보여서요.
+
+---
+sender: them
+time: 22:14
+delay: 2600
+text: 그렇죠... 다들 그런가 봐요. 그래도 제 편에 형이 있어서 정말 다행이에요. 오늘 밤엔 좀 쉬어요, 알았죠? 잘 자요.
+
+---
+sender: me
+time: 22:14
+text: 잘 자요, 왕호 씨. 문 단단히 잠그고 푹 쉬세요.

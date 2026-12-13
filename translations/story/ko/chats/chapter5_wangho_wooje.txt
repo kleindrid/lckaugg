@@ -1,0 +1,40 @@
+# WhatsApp Script — Chapter 5 (23:10, after checking X & Instagram)
+# Han Wangho replies to Sanghyeok's 23:00 message explaining who Wooje is.
+
+id: unknown
+chapter: 5
+order: 1
+trigger: ch5_social_checked
+name: 한왕호
+number: +82 10-0000-0404
+avatar: wangho
+unread: 3
+
+---
+sender: them
+time: 23:09
+initial: true
+text: 답장 늦어서 미안해요, 방금 집에 도착했어요. 아까 그 애는 우제예요, 친한 친구니까 걱정하지 마세요.
+
+---
+sender: them
+time: 23:09
+initial: true
+text: 3년 전쯤 공부하러 이쪽으로 이사 왔어요. 가족들이랑은 전혀 안 친하고, 아는 친구들이 겹쳐서 가까워졌죠.
+
+---
+sender: them
+time: 23:10
+initial: true
+text: 솔직히 친형제처럼 뭐든 같이 해요. 가끔 좀 달라붙을 때가 있어서 아까처럼 불쑥 다가온 건데, 괜찮아요, 우리가 나눈 얘긴 아무것도 못 들었어요.
+
+---
+sender: me
+time: 23:11
+text: 잠깐, 3년 전에 근처 가족 연고도 없이 이사 왔다고요? 방금 전 분명히 연고 없이 나타난 사람들에 대해 저한테 말씀하셨던 거 기억하시죠?
+
+---
+sender: them
+time: 23:12
+delay: 3600
+text: 어떻게 들릴지 알아요, 상혁 씨. 하지만 우제는 그냥 저를 믿어주세요. 누구보다 잘 아는 애예요. 조심하세요.

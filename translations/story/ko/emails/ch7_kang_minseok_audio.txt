@@ -1,0 +1,17 @@
+id: ch7-kang-minseok-audio-mail
+type: inbox
+from: 강민혁 경위 · 경관경찰서
+email: kang.minhyeok@ggpd.gov.kr
+subject: 음성 파일: 류민석 공식 진술
+preview: 첨부: 류민석 — 경찰서 진술. 즉시 혼자서 들으세요. 화면 근처에 아무도 오지 못하게 하십시오.
+time: 10:02
+unread: true
+audioAttachment: chapter7_minseok_statement
+body: 이상혁 순경,
+
+좋습니다. 아래 첨부 파일은 방금 전 이곳 경찰서에서 진행된 류민석의 원본 진술 녹음입니다.
+
+지치고 멍든 데다 크게 충격받은 상태이니 처음부터 끝까지 주의 깊게 들으세요. 그의 말에 따르면 일요일 밤에 또 다른 희생자가 발생한 것으로 보입니다.
+
+강민혁 경위
+경관 특별수사팀
