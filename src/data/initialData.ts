@@ -10099,9 +10099,9 @@ export const INITIAL_TWEETS: SocialPost[] = loadProfileXPosts(CHARACTER_ACCOUNTS
 export const INITIAL_IG_POSTS: IgPost[] = loadProfileIgPosts(CHARACTER_ACCOUNTS);
 
 export const INITIAL_ALARMS: AlarmItem[] = [
-  { id: 'a1', time: '06:25', label: 'Watch dorm morning routines', enabled: true },
-  { id: 'a2', time: '22:00', label: 'Dorm main gate lock check', enabled: true },
-  { id: 'a3', time: '23:15', label: 'Hallway perimeter check', enabled: true },
+  { id: 'a1', time: '07:25', label: '', enabled: true },
+  { id: 'a2', time: '22:00', label: '', enabled: false },
+  { id: 'a3', time: '23:15', label: '', enabled: false },
 ];
 
 const RAW_MINSEOK_PHONE_CHATS: WhatsAppChat[] = [
