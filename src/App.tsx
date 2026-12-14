@@ -33,6 +33,9 @@ import { getChapterDayLabel } from './utils/chatDates';
 import { getChatOnlineStatus } from './utils/chatStatus';
 import {
   CH1_MINHYUNG_ALLSTAR_STORY,
+  CH2_DOHYEON_DRINKS_STORY,
+  CH2_MINHYUNG_CAMERA_STORY,
+  CH2_SIWOO_SOJU_STORY,
   CH3_MINSEOK_4EVER_STORY,
   CH4_DOHYEON_CAT_STORY,
   CH4_JAEHYUK_GRASS_STORY,
@@ -30708,6 +30711,28 @@ export default function App() {
                                 ...CH1_MINHYUNG_ALLSTAR_STORY,
                                 seen: Boolean(
                                   viewedStoryIds[CH1_MINHYUNG_ALLSTAR_STORY.id]
+                                ),
+                              },
+                            ];
+                          }
+                          if (selectedChapter === 2) {
+                            return [
+                              {
+                                ...CH2_DOHYEON_DRINKS_STORY,
+                                seen: Boolean(
+                                  viewedStoryIds[CH2_DOHYEON_DRINKS_STORY.id]
+                                ),
+                              },
+                              {
+                                ...CH2_SIWOO_SOJU_STORY,
+                                seen: Boolean(
+                                  viewedStoryIds[CH2_SIWOO_SOJU_STORY.id]
+                                ),
+                              },
+                              {
+                                ...CH2_MINHYUNG_CAMERA_STORY,
+                                seen: Boolean(
+                                  viewedStoryIds[CH2_MINHYUNG_CAMERA_STORY.id]
                                 ),
                               },
                             ];

@@ -622,6 +622,30 @@ export const CH1_MINHYUNG_ALLSTAR_STORY: IgStoryItem = {
   time: '3h',
 };
 
+export const CH2_DOHYEON_DRINKS_STORY: IgStoryItem = {
+  id: 'ig-story-dohyeon-ch2',
+  accountId: 'dohyeon',
+  imageUrl: resolveAssetUrl('/assets/media/image_a147cbcb.png')!,
+  caption: '',
+  time: '1h',
+};
+
+export const CH2_SIWOO_SOJU_STORY: IgStoryItem = {
+  id: 'ig-story-siwoo-ch2',
+  accountId: 'siwoo',
+  imageUrl: resolveAssetUrl('/assets/media/image_886f37b9.png')!,
+  caption: '',
+  time: '2h',
+};
+
+export const CH2_MINHYUNG_CAMERA_STORY: IgStoryItem = {
+  id: 'ig-story-minhyung-ch2',
+  accountId: 'minhyung',
+  imageUrl: resolveAssetUrl('/assets/media/image_fd2ddf4e.png')!,
+  caption: '',
+  time: '3h',
+};
+
 export const CH3_MINSEOK_4EVER_STORY: IgStoryItem = {
   id: 'ig-story-minseok-ch3',
   accountId: 'minseok',
