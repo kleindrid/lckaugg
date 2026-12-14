@@ -18105,7 +18105,7 @@ export default function App() {
           },
           {
             id: 't2-social',
-            label: "Check tonight's party posts on X (17:00)",
+            label: "Check tonight's posts on X and Instagram (17:00)",
             completed: exploredApps.has('x'),
           },
           {
