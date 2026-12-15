@@ -30648,6 +30648,20 @@ export default function App() {
                               selectedChapter === 15 && ch15Dec12Dispatched
                                 ? 16
                                 : selectedChapter;
+                            if (
+                              p.accountId === 'minseok' &&
+                              p.caption
+                                .toLowerCase()
+                                .includes('did you like my photos, detective')
+                            ) {
+                              const hasAccessedMinseokPhone =
+                                effectiveSocialChapter >= 10 ||
+                                ch9MinseokReturnSceneCompleted ||
+                                activeTriggers.includes('ch9_minseok_return');
+                              if (!hasAccessedMinseokPhone) {
+                                return false;
+                              }
+                            }
                             if (!p.chapters || p.chapters.length === 0) {
                               return p.createdChapter !== undefined
                                 ? effectiveSocialChapter >= p.createdChapter

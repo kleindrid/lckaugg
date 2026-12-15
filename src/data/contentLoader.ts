@@ -1437,11 +1437,26 @@ export function loadRecordingScript(idKey: string): VoiceRecordingItem | null {
   const lineBlocks = hasHeaderMeta ? parsed.slice(1) : parsed;
 
   const lines: VoiceRecordingLine[] = [];
+  let prevRawAt: number | null = null;
+  let prevScaledAt = 0;
+
   lineBlocks.forEach((fields, idx) => {
     const speaker = (fields.speaker ?? fields.falante ?? 'Unknown').trim();
     const text = (fields.text ?? fields.texto ?? '').trim();
-    const atSeconds = parseNumber(fields.atseconds ?? fields.at ?? fields.time, idx * 4 + 1);
+    const rawAt = parseNumber(fields.atseconds ?? fields.at ?? fields.time, idx * 4 + 1);
     if (!text) return;
+
+    let atSeconds: number;
+    if (prevRawAt === null) {
+      atSeconds = rawAt;
+    } else {
+      const rawGap = Math.max(1, rawAt - prevRawAt);
+      const scaledGap = Math.max(rawGap + 3, Math.round(rawGap * 1.65));
+      atSeconds = prevScaledAt + scaledGap;
+    }
+    prevRawAt = rawAt;
+    prevScaledAt = atSeconds;
+
     lines.push({
       id: `${idKey}-line-${idx + 1}`,
       speaker,
@@ -1455,7 +1470,7 @@ export function loadRecordingScript(idKey: string): VoiceRecordingItem | null {
     id: idKey,
     title: (header.title ?? header.titulo ?? 'Voice Recording').trim(),
     date: (header.date ?? header.data ?? 'Oct 24 · 20:52').trim(),
-    durationSeconds: lastAt + 3,
+    durationSeconds: lastAt + 5,
     lines,
   };
 }
