@@ -8381,12 +8381,11 @@ export default function App() {
     );
   }, [selectedChapter, ch10MinseokDmCompleted, ch10CheckedX]);
 
-  // Reset dismissed sleep thought if player navigates to another app before sleeping
+  // Reset dismissed sleep thought if player navigates to any app before sleeping
   useEffect(() => {
     if (
       selectedChapter === 10 &&
       activeApp !== null &&
-      activeApp !== 'x' &&
       !ch10SleepThoughtDone &&
       !ch10SleepFadeTriggeredRef.current
     ) {
@@ -8394,7 +8393,7 @@ export default function App() {
     }
   }, [selectedChapter, activeApp, ch10SleepThoughtDone]);
 
-  // Chapter 10 Step 7: After checking X -> prompt "I need to sleep, this is a mess. My head hurts."
+  // Chapter 10 Step 7: After checking X and returning to the Home Screen -> prompt "I need to sleep, this is a mess. My head hurts."
   useEffect(() => {
     if (
       selectedChapter !== 10 ||
@@ -8415,16 +8414,15 @@ export default function App() {
       return;
     }
 
-    if (activeApp !== null && activeApp !== 'x') {
+    if (activeApp !== null) {
       return;
     }
 
-    const delayMs = activeApp === 'x' ? 5200 : 600;
     const timer = setTimeout(() => {
       if (ch10SleepThoughtShownRef.current) return;
       ch10SleepThoughtShownRef.current = true;
       setCh10SleepThoughtOpen(true);
-    }, delayMs);
+    }, 600);
 
     return () => clearTimeout(timer);
   }, [
