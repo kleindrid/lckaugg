@@ -29787,6 +29787,15 @@ export default function App() {
                             )
                           )
                         }
+                        hasCh15TrialPdf={
+                          (selectedChapter === 15 &&
+                            (ch15SuhwanCompleted || ch15Dec12Dispatched)) ||
+                          chats.some((c) =>
+                            c.messages.some(
+                              (m) => m.pdfAttachment?.id === 'ch15-jaehyuk-trial-pdf'
+                            )
+                          )
+                        }
                         onInspectDossier={() => {
                           if (selectedChapter === 3) {
                             setCheckedDossierInCh3(true);
@@ -29799,6 +29808,7 @@ export default function App() {
                           setCh10MinseokPdfOpen(true);
                         }}
                         onOpenDnaPdf={(pageId) => setWanghoDnaPdfPage(pageId)}
+                        onOpenCh15TrialPdf={() => setCh15TrialPdfOpen(true)}
                       />
                     )}
                     {activeApp === 'pdfs' && (
@@ -29815,6 +29825,16 @@ export default function App() {
                           (selectedChapter === 11 && ch11WanghoAfternoonCompleted)
                         }
                         onOpenDnaPdf={(pageId) => setWanghoDnaPdfPage(pageId)}
+                        showCh15TrialPdf={
+                          (selectedChapter === 15 &&
+                            (ch15SuhwanCompleted || ch15Dec12Dispatched)) ||
+                          chats.some((c) =>
+                            c.messages.some(
+                              (m) => m.pdfAttachment?.id === 'ch15-jaehyuk-trial-pdf'
+                            )
+                          )
+                        }
+                        onOpenCh15TrialPdf={() => setCh15TrialPdfOpen(true)}
                       />
                     )}
                     {activeApp === 'photos' && (
@@ -30392,7 +30412,7 @@ export default function App() {
                           ch11SuhwanXThoughtDone &&
                           !ch11SuhwanTweetCaptured
                         }
-                        screenshotPreviewUrl="/assets/media/image_05f27885.png"
+                        screenshotPreviewUrl={resolveAssetUrl('/assets/media/image_05f27885.png')}
                         onProfileViewChange={setXActiveProfileId}
                         onTweetAnimationChange={setXTweetAnimating}
                         onAttemptLeaveBlockedProfile={() => {
@@ -30416,7 +30436,9 @@ export default function App() {
                                     date: 'Saturday, Oct 31 · 11:09',
                                     location: 'Screenshot · X',
                                     palette: ['#f4f4f5', '#cfd6ff', '#18181b'],
-                                    dataUrl: '/assets/media/image_05f27885.png',
+                                    dataUrl:
+                                      resolveAssetUrl('/assets/media/image_05f27885.png') ??
+                                      '/assets/media/image_05f27885.png',
                                     favorite: true,
                                     caption:
                                       "Suhwan (@suhwan_gg): 'just found out I was registered way later because my grandma LOST my birth certificate??? no bro how does that even happen'",

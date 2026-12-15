@@ -11,6 +11,7 @@ import {
   RotateCcw,
 } from 'lucide-react';
 import { MinseokFriendProfile } from '../../types/phone';
+import { resolveAssetUrl } from '../../utils/assets';
 
 interface PdfViewerModalProps {
   title: string;
@@ -558,7 +559,7 @@ export const ImagePdfViewerModal: React.FC<ImagePdfViewerModalProps> = ({
           className="flex max-h-full w-full items-center justify-center"
         >
           <img
-            src={activePage.imageUrl}
+            src={resolveAssetUrl(activePage.imageUrl) ?? activePage.imageUrl}
             alt={activePage.fileName}
             draggable={false}
             className="max-h-[470px] w-full rounded-lg border border-white/15 bg-white object-contain shadow-[0_18px_45px_rgba(0,0,0,0.7)]"

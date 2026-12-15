@@ -3577,13 +3577,17 @@ export const WANGHO_DNA_PDF_PAGES = [
     id: 'wangho-dna-pdf-1',
     label: 'Page 1',
     fileName: 'GGUH_DNA_Report_Page1.pdf',
-    imageUrl: '/assets/media/Prancheta_1-100_bba633b9.jpg',
+    imageUrl:
+      resolveAssetUrl('/assets/media/Prancheta_1-100_bba633b9.jpg') ??
+      '/assets/media/Prancheta_1-100_bba633b9.jpg',
   },
   {
     id: 'wangho-dna-pdf-2',
     label: 'Page 2',
     fileName: 'GGUH_DNA_Report_Page2.pdf',
-    imageUrl: '/assets/media/Prancheta_2-100_53c691e6.jpg',
+    imageUrl:
+      resolveAssetUrl('/assets/media/Prancheta_2-100_53c691e6.jpg') ??
+      '/assets/media/Prancheta_2-100_53c691e6.jpg',
   },
 ];
 
@@ -6529,6 +6533,7 @@ export const CH14_MINSEOK_HOSPITAL_SCRIPT: ScriptedChatStep[] = [
 ];
 
 export const CH14_PARK_BACKGROUND_IMAGE =
+  resolveAssetUrl('/assets/media/image_8546b89e.png') ??
   '/assets/media/image_8546b89e.png';
 
 export const CH14_PARK_SUBTITLES: BlackScreenSubtitleBeat[] = [
@@ -8352,6 +8357,7 @@ export const CH15_MINSEOK_SCRIPT: ScriptedChatStep[] = [
 ];
 
 export const CH15_GRAD_BACKGROUND_IMAGE =
+  resolveAssetUrl('/assets/media/image_c4aa35ad.png') ??
   '/assets/media/image_c4aa35ad.png';
 
 export const CH15_GRAD_SUBTITLES: BlackScreenSubtitleBeat[] = [
@@ -8910,6 +8916,7 @@ export const CH15_HYUNJUN_SCRIPT: ScriptedChatStep[] = [
 ];
 
 export const CH15_DEC23_CAR_BACKGROUND_IMAGE =
+  resolveAssetUrl('/assets/media/image_65ce1bad.png') ??
   '/assets/media/image_65ce1bad.png';
 
 export const CH15_DEC23_CAR_SUBTITLES: BlackScreenSubtitleBeat[] = [

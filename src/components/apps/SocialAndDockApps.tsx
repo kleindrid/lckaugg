@@ -58,6 +58,7 @@ import {
   getSpeakerColorClass,
 } from '../../utils/speakerColors';
 import { playPageTurnSound } from '../../utils/sounds';
+import { resolveAssetUrl } from '../../utils/assets';
 
 const SANGHYEOK_ACCOUNT = CHARACTER_ACCOUNTS.find((a) => a.id === 'sanghyeok');
 
@@ -289,7 +290,7 @@ export const XApp: React.FC<{
   highlightPostNeedle,
   tweetCaptured = false,
   blockLeaveProfile = false,
-  screenshotPreviewUrl = '/assets/media/image_05f27885.png',
+  screenshotPreviewUrl = resolveAssetUrl('/assets/media/image_05f27885.png'),
   onTweetCaptured,
   onProfileViewChange,
   onAttemptLeaveBlockedProfile,

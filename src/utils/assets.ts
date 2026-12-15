@@ -15,9 +15,13 @@ export function resolveAssetUrl(url: string | undefined): string | undefined {
     return url;
   }
 
-  const cleanPath = url.replace(/^(?:\.\/|\/)+/, '');
   const base = import.meta.env.BASE_URL || './';
   const cleanBase = base.endsWith('/') ? base : `${base}/`;
+  if (url.startsWith(cleanBase)) {
+    return url;
+  }
+
+  const cleanPath = url.replace(/^(?:\.\/|\/)+/, '');
 
   return `${cleanBase}${cleanPath}`;
 }
